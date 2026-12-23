@@ -1,0 +1,155 @@
+{
+ "s5": {
+  "src": "audio/s5.mp3",
+  "script": [
+   [
+    "Sprecher",
+    "Es ist achtzehn Uhr. Sie hören die Nachrichten."
+   ],
+   [
+    "Sprecherin",
+    "Freiburg. Ein Erdbeben der Stärke vier Komma eins hat in der vergangenen Nacht viele Menschen im Südwesten Deutschlands aus dem Schlaf gerissen. Verletzt wurde nach bisherigen Erkenntnissen niemand. Bei Polizei und Feuerwehr gingen jedoch über dreihundert Anrufe ein. Zahlreiche Anwohner berichteten von Rissen in den Wänden und von herabgefallenen Dachziegeln. Fachleute rechnen in den kommenden Tagen mit leichten Nachbeben."
+   ],
+   [
+    "Sprecher",
+    "Berlin. In vielen Kindertagesstätten hat das neue Betreuungsjahr begonnen. Das Gesundheitsministerium erinnert daran, dass Eltern vor der Aufnahme ihres Kindes eine ärztliche Beratung zum Impfschutz nachweisen müssen. Diese Vorschrift gilt bereits seit mehreren Jahren. Neu ist lediglich, dass der Nachweis nun auch in digitaler Form eingereicht werden kann."
+   ],
+   [
+    "Sprecherin",
+    "Hannover. Autofahrer müssen sich in den nächsten Wochen auf Staus rund um die Landeshauptstadt einstellen. Wegen Bauarbeiten steht auf der Autobahn A zwei nur ein Fahrstreifen pro Richtung zur Verfügung. Betroffen ist vor allem der Berufsverkehr von Montag bis Freitag. An den Wochenenden ruhen die Arbeiten, und alle Fahrstreifen werden freigegeben."
+   ],
+   [
+    "Sprecher",
+    "Kiel. Die Pipelines in Schleswig-Holstein belasten die Umwelt deutlich weniger als bisher angenommen. Das geht aus einer Untersuchung hervor, die heute vorgestellt wurde. Demnach spielen die Leitungen bei der Verschmutzung von Böden und Gewässern kaum eine Rolle. Als Hauptursachen nennen die Forscher die Landwirtschaft und den Straßenverkehr."
+   ],
+   [
+    "Sprecherin",
+    "Und nun zum Wetter. Morgen und am Sonntag bleibt es sonnig und trocken, bei Temperaturen bis zu einunddreißig Grad. Zu Wochenbeginn wird es noch heißer. Ab Montag werden deshalb in weiten Teilen des Landes erhöhte Ozonwerte erwartet. Empfindliche Personen sollten dann am Nachmittag auf körperliche Anstrengungen im Freien verzichten."
+   ],
+   [
+    "Sprecher",
+    "Das waren die Nachrichten."
+   ]
+  ],
+  "why": [
+   "„Bei Polizei und Feuerwehr gingen über dreihundert Anrufe ein“ – viele berichteten von Rissen und kaputten Dächern.",
+   "Die Beratungspflicht gilt „bereits seit mehreren Jahren“. Neu ist nur der digitale Nachweis.",
+   "Betroffen ist der Verkehr von Montag bis Freitag. Am Wochenende ruhen die Arbeiten.",
+   "Pipelines spielen „kaum eine Rolle“. Hauptursachen sind Landwirtschaft und Straßenverkehr.",
+   "Ab Montag werden erhöhte Ozonwerte erwartet."
+  ]
+ },
+ "s83": {
+  "src": "audio/s83.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Herzlich willkommen, liebe Hörerinnen und Hörer, zu unserer Sendung „Beruf und Leben“. Heute spreche ich mit einer Frau, die ihren sicheren Arbeitsplatz im Büro gegen eine Küche auf vier Rädern getauscht hat. Guten Tag, Frau Eisenberg."
+   ],
+   [
+    "Frau Eisenberg",
+    "Guten Tag, und vielen Dank für die Einladung."
+   ],
+   [
+    "Moderator",
+    "Frau Eisenberg, Sie haben zwölf Jahre lang bei einer Versicherung gearbeitet. Heute verkaufen Sie Essen aus einem Imbisswagen, einem sogenannten Foodtruck. Angefangen hat alles in den USA. Hat Ihre Firma Sie dorthin geschickt?"
+   ],
+   [
+    "Frau Eisenberg",
+    "Nein, nein, mit der Firma hatte das gar nichts zu tun. Ich hatte noch viel Resturlaub und bin mit einer Freundin fünf Wochen lang mit dem Auto durch Kalifornien gefahren. Und dort standen an jeder Ecke diese bunten Wagen, mit richtig gutem, frisch gekochtem Essen. Das hat mich sofort begeistert."
+   ],
+   [
+    "Moderator",
+    "Und da haben Sie gedacht: Das mache ich auch?"
+   ],
+   [
+    "Frau Eisenberg",
+    "Ja, tatsächlich. Eines Abends saßen wir am Strand, und ich habe zu meiner Freundin gesagt: Wenn ich zurück bin, kündige ich und fange noch einmal ganz neu an. Sie hat gelacht, aber für mich stand die Entscheidung in diesem Moment fest."
+   ],
+   [
+    "Moderator",
+    "Wie haben denn Ihre Familie und Ihre Freunde zu Hause reagiert?"
+   ],
+   [
+    "Frau Eisenberg",
+    "Na ja, begeistert war kaum jemand. Meine Eltern haben sich Sorgen um meine Rente gemacht, und viele Freunde meinten, das könne auf Dauer nicht funktionieren. Heute sind sie allerdings meine treuesten Gäste."
+   ],
+   [
+    "Moderator",
+    "Was kann man bei Ihnen essen? Hamburger, wie in Amerika?"
+   ],
+   [
+    "Frau Eisenberg",
+    "Nein, Hamburger gibt es wirklich schon genug. Ich komme aus Schwaben, und genau das koche ich auch: Maultaschen, Käsespätzle, Linsen mit Saiten. Die Zutaten kaufe ich bei Bauern aus der Umgebung. Das kommt sehr gut an."
+   ],
+   [
+    "Moderator",
+    "Dann ist bei Ihnen mittags bestimmt am meisten los. Verdienen Sie da auch das meiste Geld?"
+   ],
+   [
+    "Frau Eisenberg",
+    "Das glauben alle. Mittags stehe ich vor Bürogebäuden, und die Schlange ist oft lang. Aber die Leute geben dann nur sieben oder acht Euro aus. Den größten Teil meiner Einnahmen mache ich mit privaten Feiern, also mit Hochzeiten, Geburtstagen und Sommerfesten."
+   ],
+   [
+    "Moderator",
+    "Und wie kommen Sie an solche Aufträge? Machen Sie viel Werbung?"
+   ],
+   [
+    "Frau Eisenberg",
+    "Am Anfang schon. Da habe ich Zettel verteilt und ständig telefoniert. Inzwischen ist das nicht mehr nötig. Die Leute empfehlen mich weiter und rufen von selbst an. Für den nächsten Sommer bin ich schon fast ausgebucht."
+   ],
+   [
+    "Moderator",
+    "Sie beliefern auch Firmen. Können die Sie jeden Tag buchen, auch für den Abend?"
+   ],
+   [
+    "Frau Eisenberg",
+    "Mittags ja, von Montag bis Freitag. Abends biete ich das für Firmen aber nur donnerstags an. An den anderen Abenden brauche ich die Zeit zum Einkaufen und Vorbereiten, und ein bisschen Freizeit möchte ich auch noch haben."
+   ],
+   [
+    "Moderator",
+    "Viele Hörer fragen sich jetzt sicher, wie man überhaupt an so einen Wagen kommt. Ist das schwierig?"
+   ],
+   [
+    "Frau Eisenberg",
+    "Überhaupt nicht. Es gibt inzwischen viele Händler, die sich darauf spezialisiert haben, und im Internet werden ständig gebrauchte Wagen angeboten. Ich hatte meinen nach zwei Wochen. Viel komplizierter waren die Genehmigungen vom Amt."
+   ],
+   [
+    "Moderator",
+    "Hatten Sie eigentlich schon Erfahrung in der Gastronomie? Haben Sie vielleicht während des Studiums gekellnert?"
+   ],
+   [
+    "Frau Eisenberg",
+    "Nein, das denken viele. Als Studentin habe ich nebenbei Nachhilfe in Mathematik gegeben. Kochen habe ich von meiner Großmutter gelernt, und alles andere musste ich mir selbst beibringen. In den ersten Wochen ist deshalb auch einiges schiefgegangen."
+   ],
+   [
+    "Moderator",
+    "Zum Schluss ein Blick in die Zukunft. Das Geschäft läuft gut. Sehen wir bald einen zweiten Wagen von Ihnen?"
+   ],
+   [
+    "Frau Eisenberg",
+    "Ich werde oft danach gefragt. Aber in nächster Zeit ganz sicher nicht. Dann müsste ich Personal einstellen und säße wieder die meiste Zeit im Büro. Und genau das wollte ich ja nicht mehr. Vielleicht denke ich in ein paar Jahren noch einmal darüber nach."
+   ],
+   [
+    "Moderator",
+    "Frau Eisenberg, vielen Dank für das Gespräch, und weiterhin viel Erfolg."
+   ],
+   [
+    "Frau Eisenberg",
+    "Ich danke Ihnen."
+   ]
+  ],
+  "why": [
+   "Sie war im Urlaub dort: „Mit der Firma hatte das gar nichts zu tun.“",
+   "Am Strand in Kalifornien entschied sie, zu kündigen und neu anzufangen.",
+   "„Begeistert war kaum jemand“ – Eltern und Freunde hatten Zweifel.",
+   "Sie kocht schwäbische Gerichte mit Zutaten aus der Umgebung.",
+   "Den größten Teil verdient sie mit privaten Feiern, nicht mittags.",
+   "Werbung ist nicht mehr nötig, die Leute rufen von selbst an.",
+   "Abends bietet sie das für Firmen nur donnerstags an.",
+   "„Überhaupt nicht“ schwierig – sie hatte ihren Wagen nach zwei Wochen.",
+   "Als Studentin hat sie Nachhilfe in Mathematik gegeben.",
+   "Ein zweiter Wagen kommt „in nächster Zeit ganz sicher nicht“."
+  ]
+ }
+}

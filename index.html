@@ -168,6 +168,9 @@ h1.part{font-family:'Newsreader',serif;font-weight:500;font-size:29px;margin:6px
 .rf button.wrong{background:var(--red-tint);border-color:var(--red);color:var(--red)}
 .locked .rf button{pointer-events:none}
 .audio-note{display:flex;gap:10px;align-items:center;background:#eef3fb;border:1px solid #cdd9ef;border-radius:11px;padding:11px 15px;margin-bottom:16px;font-size:13.5px;color:#34507f}
+.hoer-script{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:12px 16px;margin-bottom:16px;font-size:15px}
+.hoer-script summary{cursor:pointer;font-weight:600;color:var(--hoeren)}
+.hoer-why{margin-top:10px;font-size:14px;color:var(--ink-soft)}
 .audio-note .code{font-family:'IBM Plex Mono',monospace;font-weight:600;background:var(--hoeren);color:#fff;border-radius:7px;padding:2px 9px}
 
 .expl{margin-top:9px}
@@ -20468,7 +20471,7 @@ const BANK =
           "items": [
             "Nach dem Erdbeben meldeten viele Bürger Schäden bei Polizei und Feuerwehr.",
             "Eltern müssen sich neuerdings über den Impfschutz für ihre Kinder beraten lassen.",
-            "Verkehrsbehinderungen drohen in den nächsten Wochen besonders samstags und sonn.",
+            "Verkehrsbehinderungen drohen in den nächsten Wochen besonders samstags und sonntags.",
             "Pipelines tragen maßgeblich zur Umweltverschmutzung in Schleswig- Holstein bei.",
             "Anfang nächster Woche ist mit einer erhöhten Ozonbelastung zu rechnen."
           ],
@@ -23690,10 +23693,19 @@ function revealGapList(p,prefix){
       <span class="qstem" style="font-size:14.5px">${markHTML(true,key,g.answer)}</span></div>${explHTML(true,g)}</div>`;
   }).join('')+`</div>`;
 }
+/* Hörtexte (audio, transcript, explanations) live in hoertexte.json, keyed by set id */
+let HOERTEXT={};
+fetch('hoertexte.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
+  .then(d=>{HOERTEXT=d;if(curView==='hoeren')renderView();}).catch(e=>console.warn('hoertexte.json',e));
 function renderHoeren(set,prefix,reveal,base,showCode=true){
   let h = showCode
     ? `<div class="audio-note">🎧 Audio läuft separat — spiele die passende Aufnahme ab. <span class="code">Code ${set.code||'—'}</span> · „${esc(set.title)}“. Du hörst den Text nur einmal.</div>`
     : `<div class="audio-note">🎧 Audio läuft separat — spiele die Aufnahme ab. Du hörst den Text nur einmal. <span style="opacity:.7">(Code wird erst in der Auswertung angezeigt.)</span></div>`;
+  const ht=HOERTEXT[set.id];
+  if(ht){
+    h=`<div class="audio-note" style="flex-wrap:wrap"><span>🎧 Du hörst den Text nur einmal. Zuerst hast du Zeit, die Aussagen zu lesen.${showCode?` <span class="code">Code ${set.code||'—'}</span>`:''} <span style="opacity:.7">(KI-Stimmen)</span></span><audio controls preload="none" src="${ht.src}" style="width:100%"></audio></div>`;
+    if(reveal)h+=`<details class="hoer-script"><summary>Hörtext lesen · Show transcript</summary>${ht.script.map(([w,t])=>`<p><b>${esc(w)}:</b> ${esc(t)}</p>`).join('')}</details>`;
+  }
   h+=set.items.map((it,i)=>{
     const key=`${prefix}:${i}`,sel=ANS[key],ans=set.answers[i],n=base+i;
     let rOk='',fOk='';
@@ -23702,7 +23714,7 @@ function renderHoeren(set,prefix,reveal,base,showCode=true){
     return `<div class="q ${reveal?(sel===ans?'correct':'wrong'):''}">
       <div class="qhead"><span class="qno">${n}</span><span class="qstem">${esc(it)}</span>${markHTML(reveal,key,ans)}</div>
       <div class="rf"><button class="${rOk}" data-key="${key}" data-val="R">richtig (+)</button>
-      <button class="${fOk}" data-key="${key}" data-val="F">falsch (–)</button></div></div>`;
+      <button class="${fOk}" data-key="${key}" data-val="F">falsch (–)</button></div>${reveal&&ht?`<div class="hoer-why">${esc((ht.why||[])[i]||'')}</div>`:''}</div>`;
   }).join('');
   return h;
 }
