@@ -170,6 +170,11 @@ h1.part{font-family:'Newsreader',serif;font-weight:500;font-size:29px;margin:6px
 .audio-note{display:flex;gap:10px;align-items:center;background:#eef3fb;border:1px solid #cdd9ef;border-radius:11px;padding:11px 15px;margin-bottom:16px;font-size:13.5px;color:#34507f}
 .hoer-script{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:12px 16px;margin-bottom:16px;font-size:15px}
 .hoer-script summary{cursor:pointer;font-weight:600;color:var(--hoeren)}
+.tts{background:#eef3fb;border:1px solid #cdd9ef;border-radius:11px;padding:14px 15px;margin-bottom:16px;color:#34507f}
+.tts-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.tts label{display:flex;flex-direction:column;gap:3px;font-size:12.5px;flex:1 1 130px;min-width:0}
+.tts select{font:inherit;font-size:16px;padding:8px;border:1px solid #cdd9ef;border-radius:8px;background:#fff;color:var(--ink);width:100%;min-width:0}
+.tts-stat{font-size:14px;font-weight:600}.tts-note,.tts-more{font-size:13px}.tts-more summary{cursor:pointer;margin-bottom:8px}
 .hoer-why{margin-top:10px;font-size:14px;color:var(--ink-soft)}
 .audio-note .code{font-family:'IBM Plex Mono',monospace;font-weight:600;background:var(--hoeren);color:#fff;border-radius:7px;padding:2px 9px}
 
@@ -23697,6 +23702,107 @@ function revealGapList(p,prefix){
 let HOERTEXT={};
 fetch('hoertexte.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
   .then(d=>{HOERTEXT=d;if(curView==='hoeren')renderView();}).catch(e=>console.warn('hoertexte.json',e));
+/* ===================== read-aloud (device voices) for texts without a recording ===================== */
+const TTS=(()=>{
+  const syn=window.speechSynthesis, ok=!!(syn&&window.SpeechSynthesisUtterance);
+  const KEY='telcb2_tts', SP={who:'mix',rate:1,gap:2,read:30,f:'',m:''};
+  try{Object.assign(SP,JSON.parse(localStorage.getItem(KEY)||'{}'));}catch(e){}
+  const FEM=/anna|petra|katja|hedda|marlene|vicki|helena|seraphina|amala|elke|klara|louisa|maja|tanja|gisela|ingrid|jonna|leni|lena|sandy|shelley|grandma|google deutsch|female|frau|-(dea|nfh)-/i;
+  const MAL=/markus|yannick|viktor|stefan|conrad|killian|martin|hans|florian|bernd|christoph|kasper|klaus|ralf|jonas|michael|daniel|reed|rocko|eddy|grandpa|\bmale|mann|-(deb|deg)-/i;
+  let queue=[],pos=0,state='idle',timer=null,run=0,left=0;
+  const voices=()=>ok?syn.getVoices().filter(v=>/^de/i.test(v.lang)):[];
+  const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(SP));}catch(e){}};
+  function pick(g){
+    const V=voices(), chosen=V.find(v=>v.voiceURI===SP[g]); if(chosen)return {v:chosen,pitch:1};
+    const want=g==='f'?FEM:MAL, other=g==='f'?MAL:FEM;
+    const hit=V.filter(v=>want.test(v.name)&&!other.test(v.name));
+    if(hit.length)return {v:hit.find(v=>/natural|premium|enhanced|erweitert/i.test(v.name))||hit[0],pitch:1};
+    const rest=V.filter(v=>!other.test(v.name));
+    return {v:rest[0]||V[0]||null,pitch:g==='f'?1.15:0.7};   // same voice: lower pitch for the man
+  }
+  const sentences=t=>(t.replace(/[„“”]/g,'').match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[t]).map(s=>s.trim()).filter(Boolean);
+  // the text itself decides how each sentence is spoken
+  const NUM=/\d|zwanzig|dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig|hundert|tausend|Million|Milliarde|Prozent/i;
+  function style(s,talk){
+    const words=s.split(/\s+/).length; let r=talk?1:0.95,p=0,after=0.3;
+    if(words<=2&&!talk){ r=0.88; after=0.6; }              // place name: "Frankfurt."
+    else if(NUM.test(s)) r-=0.06;                           // numbers: slower
+    else if(words>18) r-=0.03;                              // long sentence: a little slower
+    if(/\?$/.test(s)){ p=0.08; after=0.6; }                 // question: higher, then a pause
+    else if(/!$/.test(s)){ p=0.05; r+=0.03; }               // exclamation: livelier
+    return {r,p,after};
+  }
+  function build(script){
+    const talk=script.some(([w])=>/^(Frau|Mann|Moderator)/.test(w));
+    const q=[];
+    if(SP.read>0){ q.push({g:'m',t:'Lesen Sie zuerst die Aussagen. Sie haben '+SP.read+' Sekunden Zeit.'}); q.push({wait:SP.read,label:'Aussagen lesen'}); }
+    script.forEach(([w,t],i)=>{
+      const g=SP.who==='mix'?(/^(Sprecherin|Frau)/.test(w)?'f':'m'):SP.who;
+      if(i)q.push({wait:SP.gap});
+      sentences(t).forEach((s,k)=>{ const y=style(s,talk); if(k)q.push({wait:q[q.length-1].after,n:i+1,of:script.length}); q.push({g,t:s,n:i+1,of:script.length,...y}); });
+    });
+    return q;
+  }
+  function ui(){
+    const b=document.getElementById('ttsPlay'),s=document.getElementById('ttsStat'); if(!b)return;
+    b.textContent=state==='play'?'⏸ Pause':state==='pause'?'▶ Weiter':'▶ Abspielen';
+    const q=queue[pos];
+    s.textContent=state==='idle'?'':state==='pause'?'Pause':q&&q.label?q.label+' … '+left+' s':q&&q.n?'Text '+q.n+' von '+q.of:'…';
+  }
+  function next(){
+    const me=run; if(state!=='play')return;
+    const q=queue[pos]; if(!q){state='idle';pos=0;ui();return;}
+    if(q.wait!=null){
+      if(!left)left=q.wait; ui();
+      const tick=()=>{ if(me!==run||state!=='play')return; left--; if(left<=0){left=0;pos++;next();} else {ui();timer=setTimeout(tick,1000);} };
+      if(q.wait<1){ timer=setTimeout(()=>{ if(me!==run||state!=='play')return; left=0;pos++;next(); },q.wait*1000); return; }
+      timer=setTimeout(tick,1000); return;
+    }
+    ui();
+    const u=new SpeechSynthesisUtterance(q.t),p=pick(q.g);
+    u.lang='de-DE'; if(p.v)u.voice=p.v; u.pitch=p.pitch+(q.p||0); u.rate=+((q.r||0.95)*SP.rate).toFixed(3);
+    const done=()=>{ if(me!==run||state!=='play')return; pos++; next(); };
+    u.onend=done;
+    u.onerror=e=>{ if(me!==run)return; if(e.error==='interrupted'||e.error==='canceled')return; stop(); const s=document.getElementById('ttsStat'); if(s)s.textContent='Keine Stimme verfügbar – bitte eine deutsche Stimme auf dem Gerät installieren.'; };
+    window._ttsU=u; syn.speak(u);
+  }
+  function halt(){ run++; clearTimeout(timer); if(ok)syn.cancel(); }
+  function stop(){ if(state==='idle'&&!pos)return; halt(); state='idle'; pos=0; left=0; ui(); }
+  function toggle(script){
+    if(state==='play'){ halt(); state='pause'; ui(); return; }
+    if(state==='idle'){ halt(); queue=build(script); pos=0; left=0; }
+    state='play'; next();
+  }
+  const opt=(list,cur)=>list.map(([v,l])=>`<option value="${esc(v)}" ${String(v)===String(cur)?'selected':''}>${esc(l)}</option>`).join('');
+  function voiceOpts(g){ return opt([['','automatisch'],...voices().map(v=>[v.voiceURI,v.name])],SP[g]); }
+  function html(){
+    return `<div class="tts"><div class="tts-row"><button class="btn btn-primary" id="ttsPlay" style="background:var(--hoeren)">▶ Abspielen</button>
+      <button class="btn btn-ghost" id="ttsStop">⏹ Stopp</button><span id="ttsStat" class="tts-stat" aria-live="polite"></span></div>
+      <details class="tts-more"><summary>⚙️ Einstellungen · settings</summary>
+      <div class="tts-row">
+      <label>Stimme<select data-tts="who">${opt([['mix','automatisch (Frau + Mann)'],['f','nur Frau'],['m','nur Mann']],SP.who)}</select></label>
+      <label>Tempo<select data-tts="rate">${opt([[1,'automatisch'],[0.75,'sehr langsam'],[0.85,'langsam'],[1.15,'schnell']],SP.rate)}</select></label>
+      <label>Lesezeit<select data-tts="read">${opt([[0,'keine'],[15,'15 s'],[30,'30 s'],[60,'60 s']],SP.read)}</select></label>
+      <label>Pause<select data-tts="gap">${opt([[1,'1 s'],[2,'2 s'],[4,'4 s']],SP.gap)}</select></label></div>
+      <div class="tts-row">
+      <label>Frau<select data-tts="f">${voiceOpts('f')}</select></label><label>Mann<select data-tts="m">${voiceOpts('m')}</select></label></div></details>
+      <div class="tts-note">🔊 Vorlese-Stimme deines Geräts, bis die Aufnahme fertig ist.</div></div>`;
+  }
+  let script=null;
+  document.addEventListener('click',e=>{
+    if(e.target.closest('#ttsPlay')){ const w=e.target.closest('[data-ttsid]'); script=(HOERTEXT[w.dataset.ttsid]||{}).script; if(script)toggle(script); }
+    else if(e.target.closest('#ttsStop'))stop();
+  });
+  document.addEventListener('change',e=>{
+    const s=e.target.closest('[data-tts]'); if(!s)return; const k=s.dataset.tts;
+    SP[k]=['rate','gap','read'].includes(k)?+s.value:s.value; save();
+    document.querySelectorAll(`[data-tts="${k}"]`).forEach(x=>{x.value=s.value;});
+    if(k==='who'||k==='gap'||k==='read')stop();
+  });
+  if(ok&&syn.addEventListener)syn.addEventListener('voiceschanged',()=>['f','m'].forEach(g=>document.querySelectorAll(`[data-tts="${g}"]`).forEach(x=>{x.innerHTML=voiceOpts(g);})));
+  window.addEventListener('pagehide',stop);
+  return {ok,html,stop,pick};
+})();
 function renderHoeren(set,prefix,reveal,base,showCode=true){
   let h = showCode
     ? `<div class="audio-note">🎧 Audio läuft separat — spiele die passende Aufnahme ab. <span class="code">Code ${set.code||'—'}</span> · „${esc(set.title)}“. Du hörst den Text nur einmal.</div>`
@@ -23708,6 +23814,8 @@ function renderHoeren(set,prefix,reveal,base,showCode=true){
     if(ht.src){
       h=`<div class="audio-note" style="flex-wrap:wrap"><span>🎧 Du hörst den Text nur einmal. Zuerst hast du Zeit, die Aussagen zu lesen.${code} <span style="opacity:.7">(KI-Stimmen)</span></span><audio controls preload="none" src="${ht.src}" style="width:100%"></audio></div>`;
       if(reveal)h+=script;
+    }else if(TTS.ok){
+      h=`<div data-ttsid="${set.id}">${code?`<div style="margin-bottom:8px" class="audio-note">${code}</div>`:''}${TTS.html()}</div>`+script;
     }else{
       h=`<div class="audio-note"><span>📄 Für dieses Thema gibt es noch keine Aufnahme. Lies den Text und löse dann die Aufgaben.${code}</span></div>`+script;
     }
@@ -23761,6 +23869,7 @@ function go(view){
 }
 
 function renderView(){
+  TTS.stop();
   const m=$('#main');
   $('#footbar').classList.remove('show');
   if(curView==='home'){ m.innerHTML=homeHTML(); bindHome(); return; }
@@ -23845,11 +23954,11 @@ function renderSkillPanel(m,skill){
   // topic picker — ALL sets in this Teil, by name
   h+=`<div class="pickhead"><span class="pickhead-t">Wähle ein Thema</span><span class="pickhead-c">${sets.length} Prüfungen · choose a topic</span></div>`;
   const hrank=s=>{const t=isHoeren&&HOERTEXT[s.id];return t?(t.src?0:1):2;};
-  if(isHoeren)h+=`<div class="part-sub" style="margin:0 0 10px">🎧 mit Audio · 📄 mit Text zum Lesen</div>`;
+  if(isHoeren)h+=`<div class="part-sub" style="margin:0 0 10px">🎧 mit Aufnahme · 🔊 mit Vorlese-Stimme</div>`;
   h+=`<div class="setpick">`+sets.map((s,i)=>[s,i]).sort((a,b)=>hrank(a[0])-hrank(b[0])||a[1]-b[1]).map(([s,i])=>{
     const pr=progress[`${skill}:${teil}:${i}`];
     const badge=pr?`<span class="sppct ${pr.pct>=60?'good':'bad'}">${pr.pct}%</span>`:(checked[`${skill}:${teil}:${i}`]?'<span class="spok">✓</span>':'');
-    return `<button class="sp ${i===si?'active':''}" data-set="${i}" style="--skill:${SKILLC[skill]}" title="${esc(s.title)}"><span class="spn">${i+1}</span><span class="spt">${['🎧 ','📄 ',''][hrank(s)]}${esc(s.title)}</span>${badge}</button>`;
+    return `<button class="sp ${i===si?'active':''}" data-set="${i}" style="--skill:${SKILLC[skill]}" title="${esc(s.title)}"><span class="spn">${i+1}</span><span class="spt">${['🎧 ','🔊 ',''][hrank(s)]}${esc(s.title)}</span>${badge}</button>`;
   }).join('')+`</div>`;
   const _tp=teilProg(skill,teil);
   h+=`<div class="teilprog"><div class="tp-bar"><span style="width:${_tp.total?Math.round(_tp.done/_tp.total*100):0}%;background:${SKILLC[skill]}"></span></div><div class="tp-meta">Bearbeitet ${_tp.done}/${_tp.total}${_tp.done?` · Ø ${_tp.avg}%`:''}</div></div>`;
