@@ -407,6 +407,11 @@ header::before{content:'';display:block;height:4px;background:linear-gradient(90
 .credit span{font:500 16px/1 'Newsreader',serif}.credit b{font-size:44px;font-weight:600}
 .credit i{font-style:normal;color:#d5232b;font-size:28px;margin:0 6px;display:inline-block}
 @media (prefers-reduced-motion:no-preference){.credit i{animation:beat 1.6s ease-in-out infinite}@keyframes beat{50%{transform:scale(1.18)}}}
+.why{margin-top:10px}.why-btn{border:1.5px solid #c9cdf5;background:#f0f1ff;color:#2b3190;border-radius:12px;padding:10px 14px;font:600 14px 'Inter',sans-serif;cursor:pointer;min-height:44px}
+.why .ex{display:block;font-size:14.5px;line-height:1.6;margin-top:7px}.why .ex .flag{margin-right:7px}
+.why [lang=ml],.codehelp [lang=ml]{font-family:'Noto Sans Malayalam','Malayalam Sangam MN',system-ui,sans-serif;line-height:1.75}
+.why-note,.why-err{font-size:12px;color:var(--muted);margin-top:6px}.why-err{color:var(--red)}
+.hoer-why .quote{border-left:3px solid var(--hoeren);padding-left:10px;margin-top:6px}
 </style>
 </head>
 <body>
@@ -22796,7 +22801,7 @@ const BANK =
         },
         {
           "title": "Demonstration",
-          "code": "24",
+          "code": "25",
           "items": [
             "Die Demonstration findet in Frankfurt vor der Alten Oper statt.",
             "In der kommenden Saison wird eine Symphonie von Mahler aufgeführt.",
@@ -23233,7 +23238,7 @@ const BANK =
         },
         {
           "title": "Heute kann man vormittags",
-          "code": "13",
+          "code": "135",
           "items": [
             "Heute kann man vormittags das Fest besuchen.",
             "Der Verkauf auf der Wiese beginnt um 8 Uhr.",
@@ -23679,10 +23684,56 @@ function markHTML(reveal,key,answer){
   const ok=ANS[key]===answer;
   return `<span class="mk ${ok?'ok':'no'}">${ok?'✓':'✗ '+answer}</span>`;
 }
+/* ===================== WHY? — explanations in English + Malayalam (app AI, cached on the device) ===================== */
+const hash=s=>{let x=5381;for(let i=0;i<s.length;i++)x=((x*33)^s.charCodeAt(i))>>>0;return x.toString(36);};
+const WHYP={}; let WHYC={}; try{WHYC=JSON.parse(localStorage.getItem('telcb2_why')||'{}')||{};}catch(e){WHYC={};}
+async function aiAsk(prompt){
+  if(AI_CONFIG.proxyUrl){
+    const r=await fetch(AI_CONFIG.proxyUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt})});
+    const j=await r.json(); const t=j.text||j.output||j.reply; if(!r.ok||!t)throw new Error((j.error&&(j.error.message||j.error))||'no answer'); return t;
+  }
+  if(!AI_CONFIG.geminiKey)throw new Error('AI not set up');
+  const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+AI_CONFIG.model+':generateContent?key='+encodeURIComponent(AI_CONFIG.geminiKey),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({contents:[{parts:[{text:prompt}]}]})});
+  const j=await r.json(); if(j.error)throw new Error(j.error.message); return (((j.candidates||[])[0]||{}).content.parts||[]).map(p=>p.text||'').join('');
+}
+const WHYF='\n\nUse very simple words. Do not use markdown. Answer in exactly this format, each part on its own line:\n';
+const whyRow=(f,t,l)=>`<div class="ex"><span class="flag">${f}</span><span lang="${l}">${esc(t)}</span></div>`;
+function whyHTML(t){
+  const p={}; t.replace(/\*\*/g,'').split(/\n?\s*(DE|EN|ML):\s*/).forEach((x,i,a)=>{if(i%2)p[x]=(a[i+1]||'').trim();});
+  if(!p.EN&&!p.ML)return whyRow('AI',t,'en');
+  return (p.DE?whyRow('Text',p.DE,'de'):'')+(p.EN?whyRow('EN',p.EN,'en'):'')+(p.ML?whyRow('മല',p.ML,'ml'):'')+'<div class="why-note">AI explanation, it can contain mistakes · AI വിശദീകരണം, തെറ്റുകൾ ഉണ്ടാകാം</div>';
+}
+function whyBtn(id,prompt,label){
+  WHYP[id]=prompt;
+  return `<div class="why">${WHYC[id]?whyHTML(WHYC[id]):`<button type="button" class="why-btn" data-why="${esc(id)}">💡 ${label||'Why? English + മലയാളം'}</button>`}</div>`;
+}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-why]'); if(!b)return; const id=b.dataset.why,box=b.parentElement,old=b.textContent;
+  b.disabled=true; b.textContent='⏳ …'; const er=box.querySelector('.why-err'); if(er)er.remove();
+  try{
+    const t=String(await aiAsk(WHYP[id])).trim(); WHYC[id]=t;
+    try{localStorage.setItem('telcb2_why',JSON.stringify(WHYC));}catch(x){}
+    box.innerHTML=whyHTML(t);
+  }catch(x){ b.disabled=false; b.textContent=old; box.insertAdjacentHTML('beforeend','<div class="why-err">The AI is not answering right now. Please try again later. · AI ഇപ്പോൾ ലഭ്യമല്ല, പിന്നീട് ശ്രമിക്കൂ.</div>'); }
+});
+function hoerWhy(set,ht,i,ans){
+  const one=set.items.length===5, src=one?(ht.script.length===5?ht.script[i][1]:''):'';
+  const text=src||ht.script.map(([w,t])=>w+': '+t).join('\n');
+  const de=(ht.why||[])[i];
+  return `<div class="hoer-why">${de?`<div><b>Warum?</b> ${esc(de)}</div>`:''}${src?`<div class="quote"><b>Im Text:</b> „${esc(src)}“</div>`:''}</div>`
+   +whyBtn('h:'+set.id+':'+i,`You help a Malayalam-speaking learner prepare for the telc Deutsch B2 listening test.\nGERMAN TEXT:\n${text}\n\nSTATEMENT: ${set.items[i]}\nCORRECT ANSWER: ${ans==='R'?'richtig (true)':'falsch (false)'}\n\nExplain why this answer is correct.`+WHYF+'DE: the short German words from the text that prove it\nEN: one or two English sentences\nML: the same explanation in one or two simple Malayalam sentences (Malayalam script)');
+}
+function codeHelp(set,base){
+  const d=set.answers.map((a,i)=>a==='R'?i:-1).filter(i=>i>=0);
+  return `<details class="hoer-script codehelp"><summary>🔢 Code ${esc(d.map(i=>(i+1)%10).join(''))} · What does it mean?</summary>
+   <p>Richtig (+): <b>${d.map(i=>base+i).join(', ')}</b></p>
+   <p><b>EN:</b> The code lists the statements that are true. 1 is the first statement, 2 the second${set.items.length>5?', and 0 is the tenth':''}. All the others are false. In the real exam the order can change, so always listen for the reason.</p>
+   <p lang="ml"><b>മലയാളം:</b> ശരിയായ (richtig) വാക്യങ്ങളുടെ നമ്പറുകളാണ് കോഡ്. 1 എന്നാൽ ഒന്നാമത്തെ വാക്യം, 2 എന്നാൽ രണ്ടാമത്തേത്${set.items.length>5?', 0 എന്നാൽ പത്താമത്തേത്':''}. ബാക്കിയെല്ലാം തെറ്റാണ് (falsch). യഥാർത്ഥ പരീക്ഷയിൽ ക്രമം മാറാം, അതുകൊണ്ട് കാരണം കേട്ട് മനസ്സിലാക്കുക.</p></details>`;
+}
 function explHTML(reveal,data){
   if(!reveal||!data.enEN)return '';
   return `<div class="expl"><div class="ex en"><span class="flag">EN</span>${esc(data.enEN)}</div>
-    <div class="ex de"><span class="flag">DE</span>${data.enDE}</div></div>`;
+    <div class="ex de"><span class="flag">DE</span>${data.enDE}</div>${whyBtn('x:'+hash(data.enEN+(data.stem||data.q||'')),'Translate this explanation about a German B2 exam question into simple Malayalam (Malayalam script). Keep German words in German.\n\n'+data.enEN+'\n\nDo not use markdown. Answer in exactly this format:\nML: the translation','മലയാളം')}</div>`;
 }
 
 function renderHeading(p,prefix,reveal){
@@ -23877,7 +23928,7 @@ function renderHoeren(set,prefix,reveal,base,showCode=true){
     const code=showCode?` <span class="code">Code ${set.code||'—'}</span>`:'';
     if(ht.src){
       h=`<div class="audio-note" style="flex-wrap:wrap"><span>🎧 Du hörst den Text nur einmal. Zuerst hast du Zeit, die Aussagen zu lesen.${code} <span style="opacity:.7">(KI-Stimmen)</span></span><audio controls preload="none" src="${ht.src}" style="width:100%"></audio></div>`;
-      if(reveal)h+=script;
+      if(reveal)h+=codeHelp(set,base)+script;
     }else if(TTS.ok){
       h=`<div data-ttsid="${set.id}">${code?`<div style="margin-bottom:8px" class="audio-note">${code}</div>`:''}${TTS.html()}</div>`+script;
     }else{
@@ -23892,7 +23943,7 @@ function renderHoeren(set,prefix,reveal,base,showCode=true){
     return `<div class="q ${reveal?(sel===ans?'correct':'wrong'):''}">
       <div class="qhead"><span class="qno">${n}</span><span class="qstem">${esc(it)}</span>${markHTML(reveal,key,ans)}</div>
       <div class="rf"><button class="${rOk}" data-key="${key}" data-val="R">richtig (+)</button>
-      <button class="${fOk}" data-key="${key}" data-val="F">falsch (–)</button></div>${reveal&&ht?`<div class="hoer-why">${esc((ht.why||[])[i]||'')}</div>`:''}</div>`;
+      <button class="${fOk}" data-key="${key}" data-val="F">falsch (–)</button></div>${reveal&&ht?hoerWhy(set,ht,i,ans):''}</div>`;
   }).join('');
   return h;
 }
@@ -24005,6 +24056,7 @@ function renderSprechen(m){
    <div class="spk"><div class="eyebrow">Thema S${T[1]}-${i+1}</div><h2>${esc(x.title)}</h2>${x.text?`<p>${esc(x.text)}</p>`:''}
      ${x.points?`<h3>${T==='T1'?'Darüber kannst du sprechen':'Das müsst ihr klären'}</h3><ul>${x.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
      ${x.pro?`<div class="cols"><div class="pro"><h3>👍 Dafür</h3><ul>${x.pro.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div><div class="con"><h3>👎 Dagegen</h3><ul>${x.con.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></div>`:''}</div>
+   <div class="spk"><h3>💡 Topic in English + മലയാളം</h3>${whyBtn('s:'+T+':'+hash(x.title),`You help a Malayalam-speaking learner prepare for the telc Deutsch B2 speaking exam.\nPART: ${M.t}\nTOPIC: ${x.title}\n${x.text||''}\n${(x.points||[]).join('; ')}\n\nExplain what the learner has to do and give two ideas for what to say.`+WHYF+'DE: five useful German words or phrases for this topic, separated by commas\nEN: three short English sentences\nML: the same explanation in three simple Malayalam sentences (Malayalam script)','Explain this topic')}</div>
    <div class="spk"><h3>🎙️ Jetzt sprichst du</h3><div class="steps"><button class="btn btn-primary" id="sprGo" style="background:${C}">● Aufnahme starten</button><span class="clock" id="sprClock" aria-live="off">${mmss(M.time)}</span></div>
      <div id="sprOut"></div><p class="hint">Die Aufnahme bleibt nur auf deinem Gerät und wird nicht gespeichert. Hör sie dir an und vergleiche sie mit dem Beispiel.</p></div>
    <div class="spk"><h3>💬 Hilfe</h3>
