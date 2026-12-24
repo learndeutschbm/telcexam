@@ -24232,13 +24232,13 @@ async function trChunk(part,run,tries=0){
     const raw=await aiOnce('Translate each numbered line from a German B2 exam into simple English and simple, natural Malayalam (in Malayalam letters like മലയാളം, never in Latin letters). Translate every line completely, do not explain, do not give answers. If a line has a gap "___", translate the meaning of the whole sentence naturally without the gap.\n\n'+part.map((u,i)=>(i+1)+'. '+u).join('\n')+'\n\nDo not use markdown, no introduction. One line per number, exactly in this format:\nnumber | English | Malayalam\nWhen all lines are done, write one last line with only: END');
     const rows=tableRows(raw); if(!/(^|\n)\W*END\W*$/.test(raw.trim()))rows.pop(); /* cut off: the last line is not complete */
     const ok=new Set();
-    rows.forEach(r=>{const i=parseInt(r[0])-1,u=part[i],ml=r.slice(2).join(' '); if(u&&r[1]&&ml&&(trGood(u,ml)||(tries>1&&mlOK(ml)))){TRC[hash(u)]=[r[1],ml];ok.add(i);}});
+    rows.forEach(r=>{const i=parseInt(r[0])-1,u=part[i],ml=r.slice(2).join(' '); if(u&&r[1]&&ml&&(trGood(u,ml)||(tries>0&&mlOK(ml)))){TRC[hash(u)]=[r[1],ml];ok.add(i);}});
     got=ok.size; rest=part.filter((_,i)=>!ok.has(i));
     if(got){try{localStorage.setItem('telcb2_tr2',JSON.stringify(TRC));}catch(x){} if(run===TR.run)trPaint();}
   }catch(e){err=e;}
   if(!rest.length)return;
   if(rest.length>1&&!got){const m=rest.length>>1; await new Promise(r=>setTimeout(r,600)); await trChunk(rest.slice(0,m),run); await trChunk(rest.slice(m),run); return;}
-  if(rest.length<2&&tries>=4)throw err;
+  if(rest.length<2&&tries>=6)throw err;
   await new Promise(r=>setTimeout(r,500*(tries+1))); await trChunk(rest,run,tries+1);
 }
 async function trGo(){
