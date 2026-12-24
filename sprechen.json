@@ -1,0 +1,808 @@
+{
+ "T1": [
+  {
+   "title": "Ein Buch, das ich gelesen habe",
+   "points": [
+    "Titel, Autor, Thema",
+    "Worum geht es?",
+    "Was hat Ihnen gefallen oder nicht gefallen?",
+    "Wem würden Sie es empfehlen?"
+   ],
+   "answer": "Ich möchte Ihnen heute ein Buch vorstellen, das mich sehr beeindruckt hat. Es ist ein Roman über eine Familie, die in ein fremdes Land zieht. Die Hauptfigur ist ein vierzehnjähriges Mädchen, das am Anfang kein Wort versteht. Schritt für Schritt findet sie Freunde und lernt, sich in zwei Kulturen wohlzufühlen. Besonders gut hat mir gefallen, dass die Geschichte ernst und trotzdem lustig ist. Außerdem konnte ich mich gut in das Mädchen hineinversetzen, weil ich Ähnliches erlebt habe. Weniger gelungen fand ich das Ende, denn es kommt sehr plötzlich. Trotzdem würde ich das Buch allen empfehlen, die sich für das Thema Migration interessieren. Vielen Dank fürs Zuhören. Haben Sie Fragen dazu?",
+   "src": "audio/sp1_0.mp3"
+  },
+  {
+   "title": "Ein Film, den ich gesehen habe",
+   "points": [
+    "Titel, Genre, wann und wo gesehen",
+    "Handlung",
+    "Schauspieler, Bilder, Musik",
+    "Ihre Meinung"
+   ],
+   "answer": "Ich spreche heute über einen Film, den ich letzten Winter mit Freunden im Kino gesehen habe. Es handelt sich um eine Komödie. Sie erzählt von einem alten Mann, der sich ein Fahrrad kauft und damit durch ganz Deutschland fährt. Unterwegs lernt er die unterschiedlichsten Menschen kennen. Die Landschaftsaufnahmen waren wunderschön, und auch die Musik passte perfekt. Am besten hat mir der Hauptdarsteller gefallen, weil er so natürlich spielt. Meiner Meinung nach zeigt der Film, dass es nie zu spät ist, etwas Neues anzufangen. Deshalb hat er mich noch lange beschäftigt. Wenn Sie einen schönen Abend verbringen möchten, kann ich Ihnen diesen Film nur empfehlen.",
+   "src": "audio/sp1_1.mp3"
+  },
+  {
+   "title": "Eine Reise, die ich gemacht habe",
+   "points": [
+    "Wohin, wann, mit wem?",
+    "Was haben Sie erlebt?",
+    "Was war besonders schön oder schwierig?",
+    "Würden Sie wieder hinfahren?"
+   ],
+   "answer": "Ich möchte von einer Reise erzählen, die ich vor zwei Jahren gemacht habe. Zusammen mit meiner Schwester bin ich eine Woche lang durch die Alpen gewandert. Übernachtet haben wir in einfachen Hütten. Am dritten Tag gab es ein starkes Gewitter, und wir mussten vier Stunden in einer kleinen Schutzhütte warten. Zuerst hatten wir Angst, aber dann haben wir mit anderen Wanderern Tee getrunken und viel gelacht. Das war eigentlich der schönste Moment der ganzen Reise. Was mich gestört hat, waren die hohen Preise in manchen Hütten. Insgesamt war es aber eine wunderbare Erfahrung, und ich würde sofort wieder hinfahren.",
+   "src": "audio/sp1_2.mp3"
+  },
+  {
+   "title": "Ein Konzert oder eine Musikveranstaltung",
+   "points": [
+    "Wer, wo, wann?",
+    "Wie war die Atmosphäre?",
+    "Was war besonders?",
+    "Welche Rolle spielt Musik für Sie?"
+   ],
+   "answer": "Mein Thema ist ein Konzert, das ich im letzten Sommer besucht habe. Es fand unter freiem Himmel in einem Park statt, und es kamen etwa dreitausend Leute. Gespielt hat ein junges Orchester, das klassische Musik mit moderner Musik verbindet. Die Atmosphäre war einmalig: Die Menschen saßen auf Decken, aßen Picknick und hörten zu. Als es dunkel wurde, zündeten viele Kerzen an. Leider hat es kurz vor Schluss angefangen zu regnen, aber fast niemand ist gegangen. Musik ist für mich sehr wichtig, weil sie mir nach einem stressigen Tag hilft, mich zu entspannen. Dieses Konzert werde ich bestimmt nicht vergessen.",
+   "src": "audio/sp1_3.mp3"
+  },
+  {
+   "title": "Eine Sportveranstaltung oder mein Sport",
+   "points": [
+    "Welche Sportart?",
+    "Wie sind Sie dazu gekommen?",
+    "Vor- und Nachteile",
+    "Tipps für Anfänger"
+   ],
+   "answer": "Ich möchte Ihnen meinen Lieblingssport vorstellen, nämlich das Schwimmen. Angefangen habe ich damit vor fünf Jahren, weil ich oft Rückenschmerzen hatte. Mein Arzt hatte mir dazu geraten. Inzwischen gehe ich zweimal pro Woche ins Hallenbad. Der große Vorteil ist, dass man den ganzen Körper trainiert und sich dabei kaum verletzt. Ein Nachteil ist natürlich, dass die Eintrittspreise gestiegen sind und das Bad am Wochenende sehr voll ist. Anfängern rate ich, langsam zu beginnen und vielleicht einen Kurs zu besuchen. Für mich ist Schwimmen viel mehr als Sport, denn im Wasser kann ich alle Sorgen vergessen.",
+   "src": "audio/sp1_4.mp3"
+  },
+  {
+   "title": "Eine Person, die mich beeindruckt hat",
+   "points": [
+    "Wer ist die Person?",
+    "Woher kennen Sie sie?",
+    "Was ist besonders an ihr?",
+    "Was haben Sie von ihr gelernt?"
+   ],
+   "answer": "Ich möchte über meine frühere Nachbarin sprechen, denn sie hat mich sehr beeindruckt. Als ich nach Deutschland kam, war sie schon achtundsiebzig Jahre alt. Sie hat mir mit Briefen vom Amt geholfen und jeden Sonntag mit mir Deutsch gesprochen. Dabei war sie immer geduldig, auch wenn ich denselben Fehler zum zehnten Mal gemacht habe. Beeindruckt hat mich vor allem, wie neugierig sie noch war. Mit fünfundsiebzig hat sie angefangen, Klavier zu spielen. Von ihr habe ich gelernt, dass man nie zu alt ist, um etwas Neues auszuprobieren. Wir telefonieren heute noch jede Woche.",
+   "src": "audio/sp1_5.mp3"
+  },
+  {
+   "title": "Ein Fest in meinem Heimatland",
+   "points": [
+    "Wann und warum wird gefeiert?",
+    "Essen, Kleidung, Bräuche",
+    "Persönliche Erinnerung",
+    "Vergleich mit Deutschland"
+   ],
+   "answer": "Ich stelle Ihnen ein Fest vor, das in meiner Heimat sehr wichtig ist, nämlich das Erntefest. Es dauert mehrere Tage und wird im Spätsommer gefeiert. Die ganze Familie kommt zusammen, und vor den Häusern liegen Teppiche aus bunten Blumen. Zum Essen gibt es über zwanzig kleine Gerichte, die traditionell auf einem Bananenblatt serviert werden. Als Kind habe ich mich immer auf die neuen Kleider gefreut, die wir an diesem Tag bekommen haben. In Deutschland lässt es sich am ehesten mit Weihnachten vergleichen, weil auch dort die Familie im Mittelpunkt steht. Seit ich hier lebe, feiere ich es mit Freunden.",
+   "src": "audio/sp1_6.mp3"
+  },
+  {
+   "title": "Meine Erfahrungen am Arbeitsplatz",
+   "points": [
+    "Welche Arbeit?",
+    "Was war am Anfang schwierig?",
+    "Was gefällt Ihnen?",
+    "Was würden Sie ändern?"
+   ],
+   "answer": "Ich berichte heute von meinen Erfahrungen am Arbeitsplatz. Seit zwei Jahren arbeite ich in einem Krankenhaus. Am Anfang war vor allem die Sprache schwierig, denn viele Kollegen sprachen schnell oder im Dialekt. Mir hat geholfen, dass ich immer nachgefragt habe, wenn ich etwas nicht verstanden hatte. An meiner Arbeit gefällt mir besonders der Kontakt mit den Menschen. Wenn sich ein Patient bedankt, weiß ich, warum ich diesen Beruf gewählt habe. Anstrengend finde ich dagegen die Schichtarbeit. Wenn ich etwas ändern könnte, würde ich mehr Personal einstellen, damit wir mehr Zeit für jeden Einzelnen haben.",
+   "src": "audio/sp1_7.mp3"
+  },
+  {
+   "title": "Eine wichtige Erfahrung in meinem Leben",
+   "points": [
+    "Was ist passiert, wann und wo?",
+    "Wie haben Sie sich gefühlt?",
+    "Was hat sich verändert?",
+    "Was haben Sie daraus gelernt?"
+   ],
+   "answer": "Ich möchte über eine Erfahrung sprechen, die mein Leben verändert hat, nämlich meinen Umzug nach Deutschland. Vor vier Jahren bin ich mit zwei Koffern in Frankfurt angekommen. Ich kannte niemanden, und mein Deutsch war noch sehr schwach. In den ersten Wochen war ich oft traurig und hatte Heimweh. Dann habe ich einen Sprachkurs begonnen und dort Freunde gefunden, denen es genauso ging. Schritt für Schritt wurde ich selbstständiger. Heute gehe ich allein zu Behörden und helfe sogar anderen dabei. Ich habe daraus gelernt, dass man viel mehr schaffen kann, als man denkt. Diese Zeit war schwer, aber ich würde es wieder tun.",
+   "src": "audio/sp1_8.mp3"
+  }
+ ],
+ "T2": [
+  {
+   "title": "Handyverbot in der Schule",
+   "text": "Immer mehr Schulen verbieten Smartphones, und zwar auch in den Pausen. Lehrer berichten, dass die Kinder seitdem wieder mehr miteinander reden und sich besser konzentrieren. Kritiker halten das Verbot für altmodisch: Schüler müssten lernen, mit digitalen Medien vernünftig umzugehen, und das gehe nur mit dem Gerät in der Hand.",
+   "pro": [
+    "weniger Ablenkung im Unterricht",
+    "mehr Gespräche in der Pause",
+    "weniger Mobbing über Chats"
+   ],
+   "con": [
+    "Umgang mit Medien muss man üben",
+    "Eltern können ihr Kind nicht erreichen",
+    "Handys sind nützlich, z. B. als Wörterbuch"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Also, in dem Text geht es um ein Handyverbot in der Schule. Ich bin der Meinung, dass so ein Verbot sinnvoll ist, weil die Kinder sonst ständig abgelenkt sind."
+    ],
+    [
+     "B",
+     "Da bin ich nicht ganz deiner Meinung. Kinder sollten lernen, vernünftig mit dem Handy umzugehen. Das schaffen sie nicht, wenn es verboten ist."
+    ],
+    [
+     "A",
+     "Das ist ein gutes Argument. Aber in der Pause könnten sie doch miteinander reden, statt auf den Bildschirm zu schauen."
+    ],
+    [
+     "B",
+     "Da gebe ich dir recht. Wie wäre es mit einem Kompromiss? In der Pause bleibt das Handy aus, im Unterricht darf man es benutzen, wenn der Lehrer es erlaubt."
+    ],
+    [
+     "A",
+     "Damit könnte ich gut leben."
+    ]
+   ],
+   "src": "audio/sp2_0.mp3"
+  },
+  {
+   "title": "Homeoffice für alle?",
+   "text": "Viele Angestellte möchten nicht mehr jeden Tag ins Büro fahren. Sie sparen Zeit und können Familie und Beruf besser verbinden. Manche Firmen holen ihre Mitarbeiter jedoch zurück. Sie sagen, dass neue Ideen vor allem im direkten Gespräch entstehen und sich viele zu Hause allein gelassen fühlen.",
+   "pro": [
+    "kein Arbeitsweg, mehr Zeit",
+    "Familie und Beruf besser vereinbar",
+    "ruhiges Arbeiten"
+   ],
+   "con": [
+    "weniger Kontakt zu Kollegen",
+    "Arbeit und Freizeit vermischen sich",
+    "nicht in jedem Beruf möglich"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Meiner Meinung nach sollte jeder selbst entscheiden dürfen, wo er arbeitet. Ich spare zum Beispiel jeden Tag zwei Stunden Fahrt."
+    ],
+    [
+     "B",
+     "Das verstehe ich. Trotzdem sehe ich auch Nachteile. Mir persönlich würden die Kollegen fehlen, und man arbeitet zu Hause oft länger."
+    ],
+    [
+     "A",
+     "Stimmt, die Grenze zwischen Arbeit und Freizeit verschwindet leicht. Man braucht feste Zeiten."
+    ],
+    [
+     "B",
+     "Außerdem darf man nicht vergessen, dass Pflegekräfte oder Verkäufer gar nicht zu Hause arbeiten können. Ist das nicht ungerecht?"
+    ],
+    [
+     "A",
+     "Daran habe ich noch nicht gedacht. Vielleicht wären zwei oder drei Tage pro Woche die beste Lösung."
+    ]
+   ],
+   "src": "audio/sp2_1.mp3"
+  },
+  {
+   "title": "Autofreie Innenstadt",
+   "text": "Einige Städte wollen Autos ganz aus dem Zentrum verbannen. Anwohner freuen sich über saubere Luft, weniger Lärm und Platz für Cafés und Spielplätze. Viele Geschäftsleute sind dagegen, weil sie befürchten, dass Kunden wegbleiben und lieber in Einkaufszentren am Stadtrand fahren.",
+   "pro": [
+    "bessere Luft, weniger Lärm",
+    "mehr Platz für Menschen",
+    "sicherer für Kinder und Radfahrer"
+   ],
+   "con": [
+    "Geschäfte verlieren Kunden",
+    "schwierig für ältere Menschen",
+    "Busse und Bahnen reichen oft nicht aus"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich finde die Idee einer autofreien Innenstadt sehr gut. Die Luft wird besser, und man kann in Ruhe einkaufen."
+    ],
+    [
+     "B",
+     "Einerseits hast du recht. Andererseits denke ich an ältere Leute, die nicht gut laufen können. Wie sollen sie ins Zentrum kommen?"
+    ],
+    [
+     "A",
+     "Für sie könnte es Ausnahmen geben, oder kleine Elektrobusse, die kostenlos fahren."
+    ],
+    [
+     "B",
+     "Das wäre eine Möglichkeit. Aber das muss auch jemand bezahlen. Und die Geschäfte haben Angst um ihre Kunden."
+    ],
+    [
+     "A",
+     "Vielleicht sollte man es erst einmal an einem Sonntag im Monat ausprobieren."
+    ]
+   ],
+   "src": "audio/sp2_2.mp3"
+  },
+  {
+   "title": "Soziales Pflichtjahr für junge Leute",
+   "text": "Sollen alle jungen Menschen nach der Schule ein Jahr lang in einem Altersheim, einem Krankenhaus oder im Umweltschutz arbeiten? Befürworter glauben, dass sie dabei Verantwortung lernen und die Gesellschaft stärker zusammenhält. Gegner sagen, Hilfe müsse freiwillig sein, und junge Leute verlören ein wichtiges Jahr.",
+   "pro": [
+    "Verantwortung und Erfahrung",
+    "Hilfe für Pflege und Umwelt",
+    "Orientierung vor der Berufswahl"
+   ],
+   "con": [
+    "Zwang ist der falsche Weg",
+    "ein Jahr weniger Verdienst",
+    "Fachkräfte werden dadurch nicht ersetzt"
+   ],
+   "dialog": [
+    [
+     "A",
+     "In dem Artikel geht es um ein soziales Pflichtjahr. Ich halte das für eine gute Idee, denn junge Leute lernen dabei fürs Leben."
+    ],
+    [
+     "B",
+     "Ich sehe das anders. Wer zum Helfen gezwungen wird, macht das nicht mit Freude. Das spüren auch die alten Menschen."
+    ],
+    [
+     "A",
+     "Da ist etwas dran. Aber viele entdecken vielleicht erst dadurch, dass ihnen ein sozialer Beruf gefällt."
+    ],
+    [
+     "B",
+     "Das könnte man auch mit einem freiwilligen Jahr erreichen, wenn es besser bezahlt würde."
+    ],
+    [
+     "A",
+     "Ein höheres Taschengeld wäre auf jeden Fall ein guter Anfang. Darauf können wir uns einigen."
+    ]
+   ],
+   "src": "audio/sp2_3.mp3"
+  },
+  {
+   "title": "Einkaufen am Sonntag",
+   "text": "In Deutschland bleiben die meisten Geschäfte am Sonntag geschlossen. Viele Berufstätige wünschen sich, auch an diesem Tag einkaufen zu können. Gewerkschaften und Kirchen sind dagegen. Der Sonntag solle ein Ruhetag für alle bleiben, auch für die Beschäftigten im Handel.",
+   "pro": [
+    "praktisch für Berufstätige",
+    "kleine Läden können mit dem Internet mithalten",
+    "zusätzliche Arbeitsplätze"
+   ],
+   "con": [
+    "weniger Zeit für die Familie",
+    "Druck auf die Beschäftigten",
+    "ein ruhiger Tag tut allen gut"
+   ],
+   "dialog": [
+    [
+     "A",
+     "In meinem Heimatland sind die Läden auch sonntags offen, und ich fand das immer sehr praktisch. Wie ist das bei dir?"
+    ],
+    [
+     "B",
+     "Bei uns auch. Aber inzwischen gefällt mir der ruhige Sonntag in Deutschland. Man hat endlich Zeit für die Familie."
+    ],
+    [
+     "A",
+     "Das mag sein. Wer aber die ganze Woche arbeitet, muss samstags alles auf einmal erledigen."
+    ],
+    [
+     "B",
+     "Man muss auch an die Verkäuferinnen denken. Sie haben ebenfalls Kinder."
+    ],
+    [
+     "A",
+     "Das ist ein wichtiger Punkt. Vielleicht genügt es, wenn die Geschäfte an einigen Sonntagen im Jahr öffnen."
+    ]
+   ],
+   "src": "audio/sp2_4.mp3"
+  },
+  {
+   "title": "Praktikum ohne Lohn",
+   "text": "Viele junge Leute machen nach dem Studium ein Praktikum, für das sie kaum oder gar kein Geld bekommen. Firmen erklären, Praktikanten müssten erst angelernt werden und kosteten Zeit. Kritiker sprechen von Ausnutzung: Wer keine reichen Eltern habe, könne sich ein unbezahltes Praktikum nicht leisten.",
+   "pro": [
+    "Berufserfahrung sammeln",
+    "Kontakte für später",
+    "Firma investiert Zeit in die Betreuung"
+   ],
+   "con": [
+    "Arbeit muss bezahlt werden",
+    "ungerecht für ärmere Familien",
+    "manche Firmen sparen so feste Stellen"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich finde es nicht in Ordnung, wenn Praktikanten kein Geld bekommen. Sie arbeiten schließlich mit."
+    ],
+    [
+     "B",
+     "Das kommt darauf an. In einem kurzen Praktikum lernt man viel, und die Firma hat am Anfang nur Arbeit damit."
+    ],
+    [
+     "A",
+     "Bei zwei Wochen gebe ich dir recht. Aber manche arbeiten sechs Monate lang wie normale Angestellte."
+    ],
+    [
+     "B",
+     "Das ist wirklich unfair. Dann sollte es wenigstens Geld für Miete und Essen geben."
+    ],
+    [
+     "A",
+     "Genau. Also könnten wir sagen: Kurze Praktika ohne Lohn sind möglich, lange müssen bezahlt werden."
+    ]
+   ],
+   "src": "audio/sp2_5.mp3"
+  },
+  {
+   "title": "Trinkgeld geben",
+   "text": "In deutschen Restaurants ist es üblich, etwa zehn Prozent Trinkgeld zu geben. Immer häufiger schlagen Kartengeräte sogar feste Beträge vor. Manche Gäste fühlen sich dadurch unter Druck gesetzt. Kellner sagen dagegen, dass sie auf das Trinkgeld angewiesen sind, weil ihr Lohn niedrig ist.",
+   "pro": [
+    "Dank für guten Service",
+    "wichtig für niedrige Löhne",
+    "motiviert das Personal"
+   ],
+   "con": [
+    "der Chef sollte besser bezahlen",
+    "Gäste fühlen sich gezwungen",
+    "Köche und Putzkräfte gehen oft leer aus"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich gebe eigentlich immer Trinkgeld, wenn der Service freundlich war. Wie machst du das?"
+    ],
+    [
+     "B",
+     "Ich auch, aber ich finde es unangenehm, wenn das Gerät mir schon zwanzig Prozent vorschlägt."
+    ],
+    [
+     "A",
+     "Das stört mich auch. Trotzdem brauchen viele Kellner das Geld."
+    ],
+    [
+     "B",
+     "Dafür ist doch eigentlich der Chef zuständig. Bessere Löhne wären gerechter, auch für die Leute in der Küche."
+    ],
+    [
+     "A",
+     "Da stimme ich dir zu. Trinkgeld sollte ein Dankeschön sein und keine Pflicht."
+    ]
+   ],
+   "src": "audio/sp2_6.mp3"
+  },
+  {
+   "title": "Einkaufen im Internet",
+   "text": "Mit einem Klick bestellen und am nächsten Tag auspacken: Online-Shopping ist bequem und oft günstiger. Gleichzeitig schließen in den Innenstädten immer mehr Geschäfte. Dazu kommen Berge von Verpackungen und viele Pakete, die wieder zurückgeschickt werden.",
+   "pro": [
+    "bequem, rund um die Uhr",
+    "große Auswahl, Preise vergleichen",
+    "praktisch auf dem Land"
+   ],
+   "con": [
+    "kleine Läden schließen",
+    "viel Müll und Verkehr",
+    "keine persönliche Beratung"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich bestelle fast alles im Internet, weil ich nach der Arbeit keine Lust mehr auf volle Läden habe."
+    ],
+    [
+     "B",
+     "Das kann ich verstehen. Aber denkst du dabei auch an die Umwelt? Der ganze Verpackungsmüll macht mir Sorgen."
+    ],
+    [
+     "A",
+     "Ja, das ist ein Nachteil. Andererseits fahre ich dafür nicht mit dem Auto in die Stadt."
+    ],
+    [
+     "B",
+     "Kleidung kaufe ich trotzdem lieber im Geschäft. Dort kann ich alles anprobieren und schicke nichts zurück."
+    ],
+    [
+     "A",
+     "Das ist vernünftig. Am besten nutzt man beides, je nachdem, was man braucht."
+    ]
+   ],
+   "src": "audio/sp2_7.mp3"
+  },
+  {
+   "title": "Mit fünfundzwanzig noch bei den Eltern wohnen",
+   "text": "Hohe Mieten und lange Ausbildungen führen dazu, dass viele junge Erwachsene noch im Elternhaus leben. Einige Familien genießen das und unterstützen sich gegenseitig. Andere finden, dass junge Menschen erst selbstständig werden, wenn sie ausziehen.",
+   "pro": [
+    "spart viel Geld",
+    "gegenseitige Hilfe",
+    "nicht allein sein"
+   ],
+   "con": [
+    "man wird später selbstständig",
+    "weniger Freiheit",
+    "Streit im Alltag"
+   ],
+   "dialog": [
+    [
+     "A",
+     "In meiner Heimat ist es ganz normal, bis zur Hochzeit bei den Eltern zu wohnen. In Deutschland ist das anders."
+    ],
+    [
+     "B",
+     "Ja, ich bin mit neunzehn ausgezogen. Dadurch habe ich gelernt, zu kochen und mit Geld umzugehen."
+    ],
+    [
+     "A",
+     "Das kann man auch zu Hause lernen, wenn die Eltern nicht alles für einen machen."
+    ],
+    [
+     "B",
+     "Vielleicht, aber es ist schwieriger. Allerdings sind die Mieten heute so hoch, dass viele gar keine Wahl haben."
+    ],
+    [
+     "A",
+     "Eben. Ich denke, es ist in Ordnung, solange alle im Haushalt mithelfen."
+    ]
+   ],
+   "src": "audio/sp2_8.mp3"
+  },
+  {
+   "title": "Roboter im Alltag",
+   "text": "Roboter saugen Staub, mähen den Rasen und werden inzwischen sogar in Pflegeheimen getestet. Dort bringen sie Getränke oder erinnern an Medikamente. Einige sehen darin eine große Hilfe, weil Personal fehlt. Andere warnen: Eine Maschine könne menschliche Nähe niemals ersetzen.",
+   "pro": [
+    "nehmen schwere Arbeit ab",
+    "helfen bei Personalmangel",
+    "werden nicht müde"
+   ],
+   "con": [
+    "kein Mitgefühl",
+    "Arbeitsplätze fallen weg",
+    "teuer und fehleranfällig"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Einen Roboter zum Staubsaugen finde ich super. Aber in der Pflege? Da habe ich Zweifel."
+    ],
+    [
+     "B",
+     "Wieso? Er könnte doch schwere Dinge tragen, dann hätten die Pflegekräfte mehr Zeit für Gespräche."
+    ],
+    [
+     "A",
+     "So gesehen hast du recht. Ich habe nur Angst, dass man am Ende Personal einspart."
+    ],
+    [
+     "B",
+     "Diese Gefahr besteht. Deshalb müsste klar geregelt sein, was ein Roboter machen darf."
+    ],
+    [
+     "A",
+     "Einverstanden. Er soll helfen, aber den Menschen nicht ersetzen."
+    ]
+   ],
+   "src": "audio/sp2_9.mp3"
+  }
+ ],
+ "T3": [
+  {
+   "title": "Abschiedsfeier für eine Kollegin",
+   "text": "Eine Kollegin verlässt nach zehn Jahren die Firma. Sie möchten zusammen eine Abschiedsfeier organisieren.",
+   "points": [
+    "Wann und wo?",
+    "Essen und Getränke",
+    "Geschenk",
+    "Programm, Rede, Musik",
+    "Wer übernimmt was?"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Du hast sicher gehört, dass Frau Klein uns verlässt. Wollen wir eine Feier für sie organisieren?"
+    ],
+    [
+     "B",
+     "Gute Idee! Ich schlage vor, dass wir am letzten Freitag des Monats feiern. Da haben die meisten Zeit."
+    ],
+    [
+     "A",
+     "Einverstanden. Sollen wir ein Restaurant reservieren oder lieber in der Firma bleiben?"
+    ],
+    [
+     "B",
+     "In der Firma wäre es günstiger. Jeder könnte etwas zu essen mitbringen."
+    ],
+    [
+     "A",
+     "Dann kümmere ich mich um die Getränke. Könntest du Geld für ein Geschenk einsammeln?"
+    ],
+    [
+     "B",
+     "Ja, das übernehme ich. Wie wäre es mit einem Fotoalbum, in das alle etwas schreiben?"
+    ],
+    [
+     "A",
+     "Das finde ich toll. Dann fassen wir zusammen: Freitag um sechzehn Uhr, in der Firma, mit Buffet und Fotoalbum."
+    ]
+   ],
+   "src": "audio/sp3_0.mp3"
+  },
+  {
+   "title": "Ausflug mit dem Deutschkurs",
+   "text": "Ihr Deutschkurs endet bald. Sie sollen mit Ihrer Partnerin oder Ihrem Partner einen Tagesausflug planen.",
+   "points": [
+    "Ziel",
+    "Verkehrsmittel und Kosten",
+    "Essen unterwegs",
+    "Was tun bei Regen?",
+    "Aufgaben verteilen"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Wir sollen einen Ausflug planen. Hast du schon eine Idee, wohin wir fahren könnten?"
+    ],
+    [
+     "B",
+     "Wie wäre es mit einer kleinen Stadt am Fluss? Dort könnten wir ein Schloss besichtigen."
+    ],
+    [
+     "A",
+     "Klingt gut. Ich würde mit dem Zug fahren, weil es Gruppenkarten gibt. Was hältst du davon?"
+    ],
+    [
+     "B",
+     "Ja, das ist am billigsten. Und mittags machen wir ein Picknick."
+    ],
+    [
+     "A",
+     "Und wenn es regnet? Wir brauchen einen Plan B."
+    ],
+    [
+     "B",
+     "Dann gehen wir ins Museum. Ich schaue nach den Öffnungszeiten, wenn du dich um die Fahrkarten kümmerst."
+    ],
+    [
+     "A",
+     "Abgemacht. Am Montag sagen wir den anderen Bescheid."
+    ]
+   ],
+   "src": "audio/sp3_1.mp3"
+  },
+  {
+   "title": "Straßenfest in der Nachbarschaft",
+   "text": "In Ihrer Straße kennen sich viele Nachbarn kaum. Sie möchten gemeinsam ein Straßenfest organisieren.",
+   "points": [
+    "Termin und Genehmigung",
+    "Einladung der Nachbarn",
+    "Essen, Tische, Stühle",
+    "Angebote für Kinder",
+    "Aufräumen"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich finde es schade, dass sich hier kaum jemand kennt. Was hältst du von einem Straßenfest?"
+    ],
+    [
+     "B",
+     "Sehr viel! Allerdings müssen wir dafür zuerst eine Genehmigung bei der Stadt beantragen."
+    ],
+    [
+     "A",
+     "Stimmt. Das kann ich machen. Welcher Termin wäre am besten?"
+    ],
+    [
+     "B",
+     "Ich würde einen Samstag im Juni vorschlagen, bevor die Ferien beginnen."
+    ],
+    [
+     "A",
+     "Gut. Und wie laden wir die Leute ein?"
+    ],
+    [
+     "B",
+     "Mit Zetteln im Briefkasten. Darauf können wir auch fragen, wer Tische oder einen Kuchen mitbringt."
+    ],
+    [
+     "A",
+     "Für die Kinder könnten wir Spiele organisieren. Und zum Schluss räumen alle zusammen auf."
+    ]
+   ],
+   "src": "audio/sp3_2.mp3"
+  },
+  {
+   "title": "Hilfe für neue Mitarbeiter",
+   "text": "In Ihrer Firma fangen im Herbst fünf neue Kolleginnen und Kollegen aus dem Ausland an. Sie sollen ein Programm für die erste Woche planen.",
+   "points": [
+    "Begrüßung am ersten Tag",
+    "Rundgang und Informationen",
+    "Ansprechpartner",
+    "Hilfe bei Wohnung und Ämtern",
+    "gemeinsame Aktivität"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Im Herbst kommen fünf neue Kollegen. Wie können wir ihnen den Anfang erleichtern?"
+    ],
+    [
+     "B",
+     "Am ersten Tag sollten wir sie mit einem gemeinsamen Frühstück begrüßen. Danach zeigen wir ihnen die Firma."
+    ],
+    [
+     "A",
+     "Außerdem fände ich es gut, wenn jeder einen festen Ansprechpartner hätte."
+    ],
+    [
+     "B",
+     "Da stimme ich dir zu. Am besten jemanden, der selbst einmal neu in Deutschland war."
+    ],
+    [
+     "A",
+     "Und was ist mit den Behörden? Das war für mich damals am schwierigsten."
+    ],
+    [
+     "B",
+     "Wir könnten eine Liste mit allen wichtigen Adressen und Formularen vorbereiten. Das mache ich gern."
+    ],
+    [
+     "A",
+     "Dann plane ich für Freitag ein gemeinsames Abendessen. So lernt man sich am besten kennen."
+    ]
+   ]
+  },
+  {
+   "title": "Gesundheitstag im Betrieb",
+   "text": "Viele Kollegen klagen über Rückenschmerzen und Stress. Sie sollen zusammen einen Gesundheitstag organisieren.",
+   "points": [
+    "Themen und Angebote",
+    "Experten einladen",
+    "Raum und Termin",
+    "Gesundes Essen",
+    "Werbung in der Firma"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Wir sollen einen Gesundheitstag planen. Welche Angebote wären deiner Meinung nach sinnvoll?"
+    ],
+    [
+     "B",
+     "Auf jeden Fall etwas für den Rücken. Ich kenne eine Trainerin, die solche Kurse gibt."
+    ],
+    [
+     "A",
+     "Super, kannst du sie fragen? Ich dachte auch an einen Vortrag über Stress."
+    ],
+    [
+     "B",
+     "Ja, aber er sollte nicht zu lang sein, höchstens eine halbe Stunde. Wo könnte das stattfinden?"
+    ],
+    [
+     "A",
+     "Der große Besprechungsraum wäre ideal. Ich reserviere ihn für den zweiten Mittwoch im Mai."
+    ],
+    [
+     "B",
+     "Und in der Kantine gibt es an diesem Tag nur gesunde Gerichte. Ich spreche mit dem Koch."
+    ],
+    [
+     "A",
+     "Prima. Dann schreibe ich noch eine Einladung für alle Abteilungen."
+    ]
+   ]
+  },
+  {
+   "title": "Einer Freundin beim Umzug helfen",
+   "text": "Eine gemeinsame Freundin zieht nächsten Monat in eine andere Stadt. Sie möchten ihr helfen und den Umzug zusammen planen.",
+   "points": [
+    "Termin und Transporter",
+    "Wer hilft mit?",
+    "Kisten packen",
+    "Essen für die Helfer",
+    "Was fehlt in der neuen Wohnung?"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Lena zieht bald um und hat wenig Zeit. Wollen wir ihr beim Umzug helfen?"
+    ],
+    [
+     "B",
+     "Auf jeden Fall. Wir brauchen zuerst einen Transporter. Soll ich nach Preisen schauen?"
+    ],
+    [
+     "A",
+     "Ja, gern. Ich würde einen Samstag vorschlagen, dann können mehr Leute mithelfen."
+    ],
+    [
+     "B",
+     "Gut. Ich kann meinen Bruder fragen, er ist stark und hat einen Führerschein."
+    ],
+    [
+     "A",
+     "Super. Dann besorge ich Kisten und komme am Abend vorher zum Packen."
+    ],
+    [
+     "B",
+     "Vergiss das Essen nicht! Vielleicht machen wir einen großen Topf Suppe."
+    ],
+    [
+     "A",
+     "Gute Idee. Und als Geschenk bringen wir Brot und Salz mit."
+    ]
+   ]
+  },
+  {
+   "title": "Eine Blutspendeaktion organisieren",
+   "text": "In Ihrer Stadt werden dringend Blutspenden gebraucht. Sie möchten in Ihrer Firma oder Sprachschule eine Aktion organisieren.",
+   "points": [
+    "Kontakt zum Roten Kreuz",
+    "Raum und Termin",
+    "Werbung",
+    "Getränke und Imbiss",
+    "Informationen über die Voraussetzungen"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Hast du gelesen, dass Blutspenden fehlen? Wir könnten hier in der Schule eine Aktion machen."
+    ],
+    [
+     "B",
+     "Das finde ich sinnvoll. Zuerst sollten wir beim Roten Kreuz anrufen und fragen, wie das funktioniert."
+    ],
+    [
+     "A",
+     "Das übernehme ich. Welcher Raum wäre geeignet?"
+    ],
+    [
+     "B",
+     "Die Turnhalle ist groß genug. Am Donnerstagnachmittag ist sie frei."
+    ],
+    [
+     "A",
+     "Prima. Viele haben aber Angst oder wissen nicht, ob sie spenden dürfen."
+    ],
+    [
+     "B",
+     "Dann laden wir vorher eine Ärztin ein, die Fragen beantwortet. Ich mache außerdem ein Plakat."
+    ],
+    [
+     "A",
+     "Und nach der Spende bekommt jeder etwas zu trinken und ein belegtes Brot."
+    ]
+   ]
+  },
+  {
+   "title": "Den Innenhof schöner machen",
+   "text": "Der Innenhof Ihres Wohnhauses ist grau und wird kaum genutzt. Sie wollen ihn zusammen mit den Nachbarn neu gestalten.",
+   "points": [
+    "Erlaubnis des Vermieters",
+    "Pflanzen und Möbel",
+    "Kosten",
+    "Platz für Kinder",
+    "Pflege: wer gießt?"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Unser Innenhof sieht wirklich traurig aus. Was hältst du davon, wenn wir ihn schöner machen?"
+    ],
+    [
+     "B",
+     "Da bin ich dabei! Ich könnte mir Blumenkästen und eine Bank vorstellen."
+    ],
+    [
+     "A",
+     "Schön. Wir müssen aber zuerst den Vermieter fragen. Ich schreibe ihm eine E-Mail."
+    ],
+    [
+     "B",
+     "Und wie bezahlen wir das? Vielleicht gibt jede Familie zehn Euro."
+    ],
+    [
+     "A",
+     "Oder wir fragen, wer noch Pflanzen und alte Gartenmöbel hat. Das wäre billiger."
+    ],
+    [
+     "B",
+     "Noch besser. Für die Kinder hätte ich gern einen Sandkasten."
+    ],
+    [
+     "A",
+     "Einverstanden. Und fürs Gießen hängen wir einen Plan in den Hausflur."
+    ]
+   ]
+  }
+ ]
+}
