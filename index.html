@@ -420,8 +420,8 @@ header::before{content:'';display:block;height:4px;background:linear-gradient(90
 .help2 .why-btn{background:#fff}
 .wlist{list-style:none;margin:0!important;padding:0!important}.wlist li{display:grid;grid-template-columns:1.1fr 1fr 1.1fr;gap:4px 12px;padding:9px 0;margin:0!important;border-top:1px solid rgba(90,100,150,.18);font-size:14.5px;line-height:1.5}
 .wlist li:first-child{border-top:0}.wlist li>*{overflow-wrap:anywhere;min-width:0}.wlist [lang=ml]{font-family:'Noto Sans Malayalam','Malayalam Sangam MN',system-ui,sans-serif}
-.help2 .wlist li{grid-template-columns:minmax(26px,auto) 1fr 1fr}
-@media(max-width:560px){.wlist li{grid-template-columns:1fr 1fr}.wlist li>b{grid-column:1/-1}.help2 .wlist li{grid-template-columns:1fr 1fr}}
+.wlist.num li{grid-template-columns:30px 1fr 1fr}
+@media(max-width:560px){.wlist li{grid-template-columns:1fr 1fr}.wlist li>b{grid-column:1/-1}}
 html.dark .help2{background:linear-gradient(135deg,#372f4a,#1f2a52);border-color:var(--line)}
 /* ===================== SETTINGS + DARK THEME ===================== */
 .gear{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:13px;width:44px;height:44px;font-size:20px;cursor:pointer;flex:none}
@@ -23753,7 +23753,14 @@ function markHTML(reveal,key,answer){
 /* ===================== WHY? — explanations in English + Malayalam (app AI, cached on the device) ===================== */
 const hash=s=>{let x=5381;for(let i=0;i<s.length;i++)x=((x*33)^s.charCodeAt(i))>>>0;return x.toString(36);};
 const WHYP={}; let WHYC={}; try{WHYC=JSON.parse(localStorage.getItem('telcb2_why')||'{}')||{};}catch(e){WHYC={};}
-async function aiAsk(prompt){
+const aiEmpty=t=>!String(t||'').trim()||/^\(?\s*(no answer|keine antwort)/i.test(String(t).trim());
+Object.keys(WHYC).forEach(k=>{if(aiEmpty(WHYC[k]))delete WHYC[k];});
+async function aiAsk(prompt,ok){
+  let err; for(let i=0;i<4;i++){ if(i)await new Promise(r=>setTimeout(r,900*i));
+    try{const t=await aiOnce(prompt); if(!aiEmpty(t)&&(!ok||ok(t)))return t; err=new Error('empty answer');}catch(e){err=e;} }
+  throw err;
+}
+async function aiOnce(prompt){
   if(AI_CONFIG.proxyUrl){
     const r=await fetch(AI_CONFIG.proxyUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt})});
     const j=await r.json(); const t=j.text||j.output||j.reply; if(!r.ok||!t)throw new Error((j.error&&(j.error.message||j.error))||'no answer'); return t;
@@ -23777,7 +23784,7 @@ document.addEventListener('click',async e=>{
   const b=e.target.closest('[data-why]'); if(!b)return; const id=b.dataset.why,box=b.parentElement,old=b.textContent;
   b.disabled=true; b.textContent='⏳ …'; const er=box.querySelector('.why-err'); if(er)er.remove();
   try{
-    const t=String(await aiAsk(WHYP[id])).trim(); WHYC[id]=t;
+    const t=String(await aiAsk(WHYP[id],x=>/ML:/.test(x))).trim(); WHYC[id]=t;
     try{localStorage.setItem('telcb2_why',JSON.stringify(WHYC));}catch(x){}
     box.innerHTML=whyHTML(t);
   }catch(x){ b.disabled=false; b.textContent=old; box.insertAdjacentHTML('beforeend','<div class="why-err">The AI is not answering right now. Please try again later. · AI ഇപ്പോൾ ലഭ്യമല്ല, പിന്നീട് ശ്രമിക്കൂ.</div>'); }
@@ -23799,20 +23806,23 @@ function helpBox(skill,teil,set,si){
   const words=ht?ht.script.map(x=>x[1]).join('\n'):(src||q), id=skill+':'+teil+':'+(set.id||hash(set.title+si));
   const fmt='\n\nDo not use markdown, no introduction. One entry per line, exactly in this format:\n';
   const f=(k,p,l)=>{WHYP[k]=p;return WHYC[k]?tableHTML(WHYC[k]):`<button type="button" class="why-btn" data-table="${esc(k)}">${l}</button>`;};
+  WHYN['t:'+id]=hoer?set.items.length:3; WHYN['w:'+id]=6;
   return `<div class="help2"><h3>🌐 English + മലയാളം</h3><div class="help2-b"><div>${f('t:'+id,hoer
       ?'Translate these statements from a German B2 listening test into simple English and simple Malayalam (Malayalam script). Do not say if they are true or false.\n\n'+q+fmt+'number | English | Malayalam'
       :'A Malayalam-speaking learner does this German B2 exercise. Do not reveal answers. Explain in simple English and simple Malayalam (Malayalam script) what the text or texts are about, in 4 to 8 short entries that follow the order of the text.\n\n'+src+fmt+'number | English | Malayalam',hoer?'Translate the questions':'What is the text about?')}</div>
     <div>${f('w:'+id,'Choose the 12 most important and difficult words from this German B2 text. Give nouns with article and verbs in the infinitive.\n\n'+words+fmt+'German word | English | Malayalam (Malayalam script)','Important words of this text')}</div></div></div>`;
 }
+const WHYN={};
+function tableRows(t){ return t.replace(/\*\*/g,'').split('\n').map(l=>l.replace(/^\s*\|/,'').replace(/\|\s*$/,'').split('|').map(x=>x.trim())).filter(x=>x.length>=3&&!/^[-: ]+$/.test(x[0])&&!/^(number|german( word)?)$/i.test(x[0])); }
 function tableHTML(t){
-  const L=t.replace(/\*\*/g,'').split('\n').map(l=>l.replace(/^\s*\|/,'').replace(/\|\s*$/,'').split('|').map(x=>x.trim())).filter(x=>x.length>=3&&!/^[-: ]+$/.test(x[0])&&!/^(number|german( word)?)$/i.test(x[0]));
+  const L=tableRows(t);
   if(!L.length)return whyRow('AI',t,'en');
-  return `<ul class="wlist">${L.map(x=>wordRow(x[0],x[1],x.slice(2).join(' | '))).join('')}</ul><div class="why-note">AI, can contain mistakes · AI, തെറ്റുകൾ ഉണ്ടാകാം</div>`;
+  return `<ul class="wlist${/^\d/.test(L[0][0])?' num':''}">${L.map(x=>wordRow(x[0],x[1],x.slice(2).join(' | '))).join('')}</ul><div class="why-note">AI, can contain mistakes · AI, തെറ്റുകൾ ഉണ്ടാകാം</div>`;
 }
 document.addEventListener('click',async e=>{
   const b=e.target.closest('[data-table]'); if(!b)return; const id=b.dataset.table,box=b.parentElement,old=b.textContent;
   b.disabled=true;b.textContent='⏳ …';const er=box.querySelector('.why-err');if(er)er.remove();
-  try{const t=String(await aiAsk(WHYP[id])).trim();WHYC[id]=t;try{localStorage.setItem('telcb2_why',JSON.stringify(WHYC));}catch(x){}box.innerHTML=tableHTML(t);}
+  try{const t=String(await aiAsk(WHYP[id],x=>tableRows(x).length>=(WHYN[id]||3))).trim();WHYC[id]=t;try{localStorage.setItem('telcb2_why',JSON.stringify(WHYC));}catch(x){}box.innerHTML=tableHTML(t);}
   catch(x){b.disabled=false;b.textContent=old;box.insertAdjacentHTML('beforeend','<div class="why-err">The AI is not answering right now. Please try again later. · AI ഇപ്പോൾ ലഭ്യമല്ല, പിന്നീട് ശ്രമിക്കൂ.</div>');}
 });
 function hoerWhy(set,ht,i,ans){
