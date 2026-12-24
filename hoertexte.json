@@ -1051,5 +1051,905 @@
     "Sport. Die Schwimmerin Ingrid Thieme wird bei der Weltmeisterschaft im Sommer nicht starten. Die Ärzte haben ihr nach einer Schulterverletzung zu einer längeren Pause geraten. An den Olympischen Spielen im nächsten Jahr will sie aber teilnehmen."
    ]
   ]
+ },
+ "s93": {
+  "src": "audio/s93.mp3",
+  "script": [
+   [
+    "Frau",
+    "Willkommen bei der Deutschen Telefon KG. Bitte beachten Sie: Wir geben ausschließlich Auskunft zu Telefonapparaten aus unserem eigenen Haus. Bei Fragen zu Geräten anderer Hersteller wenden Sie sich bitte an Ihren Händler."
+   ],
+   [
+    "Mann",
+    "Sommer, Sonne, Musik! An allen drei Tagen gibt es beim BR3 Aquarena Weekend in Starnberg Konzerte direkt am See. Und als Höhepunkt am Samstagabend: unser großes Feuerwerk über dem Wasser. Der Eintritt ist frei."
+   ],
+   [
+    "Frau",
+    "Musikfreunde aufgepasst: Am sechsten Juli spielt in der Stadtkirche in Michelstadt das Leipziger Orgelduo. Die Trierer Domorganisten, die ursprünglich angekündigt waren, mussten leider absagen. Karten behalten ihre Gültigkeit."
+   ],
+   [
+    "Mann",
+    "Am Wochenende steigt wieder das Festival „Sound of Frankfurt“. Lassen Sie Ihr Auto stehen! Für alle U- und S-Bahnen gibt es ein verbilligtes Festivalticket für vier Euro. Sie erhalten es an jedem Automaten."
+   ],
+   [
+    "Frau",
+    "Diese Servicenummer ist nicht mehr gültig. Eine automatische Weiterleitung ist leider nicht möglich. Bitte legen Sie auf und wählen Sie die neue Nummer. Sie finden sie auf Ihrer letzten Rechnung."
+   ]
+  ]
+ },
+ "s94": {
+  "src": "audio/s94.mp3",
+  "script": [
+   [
+    "Frau",
+    "Am Wochenende steigt wieder das Festival „Sound of Frankfurt“. Kommen Sie mit Bus oder Bahn! Für alle öffentlichen Verkehrsmittel gibt es an beiden Tagen ermäßigte Fahrkarten. Sie bekommen sie an allen Automaten."
+   ],
+   [
+    "Mann",
+    "Und hier unser Konzerttipp: Am dritten Juli spielen im Kurhaus zwei junge Klaviervirtuosen aus Dresden. Das Leipziger Duo, das im letzten Jahr so begeistert hat, kommt erst wieder im Oktober zu uns."
+   ],
+   [
+    "Frau",
+    "Haben Ihre Apfelbäume braune Flecken oder Pilze? Am Samstag und Sonntag zeigen Fachleute im Stadtgarten Naumburg, was man gegen Krankheiten bei Apfelbäumen tun kann. Bringen Sie gern ein krankes Blatt mit."
+   ],
+   [
+    "Mann",
+    "Das Handwerksmuseum lädt zu einer neuen Ausstellung ein. Zu sehen sind alte Werkzeuge von Schneidern und Schuhmachern. Die historischen Kleider, die Sie vielleicht vom letzten Jahr kennen, sind jetzt im Stadtmuseum."
+   ],
+   [
+    "Frau",
+    "Eine Verkehrsmeldung: Auf der Autobahn A fünf ist zwischen Baden-Baden und Rastatt nach einem Unfall die Fahrbahn in Richtung Norden gesperrt. In Richtung Süden fließt der Verkehr ohne Behinderungen."
+   ]
+  ]
+ },
+ "s95": {
+  "src": "audio/s95.mp3",
+  "script": [
+   [
+    "Frau",
+    "Ein Hinweis für unsere Fluggäste: Geschäftsreisende, die einen Mietwagen benötigen, buchen diesen bitte telefonisch unter der Nummer drei zwei zwei drei. Alle anderen Reisenden wenden sich an den Schalter in Halle B."
+   ],
+   [
+    "Mann",
+    "Und hier unser Konzerttipp: Am dritten Juli spielen im Kurhaus zwei junge Klaviervirtuosen aus Dresden. Das Leipziger Duo, das im letzten Jahr so begeistert hat, kommt erst wieder im Oktober zu uns."
+   ],
+   [
+    "Frau",
+    "Haben Ihre Apfelbäume braune Flecken oder Pilze? Am Samstag und Sonntag zeigen Fachleute im Stadtgarten Naumburg, was man gegen Krankheiten bei Apfelbäumen tun kann. Bringen Sie gern ein krankes Blatt mit."
+   ],
+   [
+    "Mann",
+    "Das Handwerksmuseum lädt zu einer neuen Ausstellung ein. Zu sehen sind alte Werkzeuge von Schneidern und Schuhmachern. Die historischen Kleider, die Sie vielleicht vom letzten Jahr kennen, sind jetzt im Stadtmuseum."
+   ],
+   [
+    "Frau",
+    "Eine Verkehrsmeldung: Auf der Autobahn A fünf ist zwischen Baden-Baden und Rastatt nach einem Unfall die Fahrbahn in Richtung Norden gesperrt. In Richtung Süden fließt der Verkehr ohne Behinderungen."
+   ]
+  ]
+ },
+ "s96": {
+  "src": "audio/s96.mp3",
+  "script": [
+   [
+    "Frau",
+    "Fahrschule Krüger, guten Tag. Unser Büro ist zurzeit nicht besetzt. Für unsere Kurse können Sie sich aber jederzeit auf unserer Internetseite anmelden. Der nächste Theoriekurs beginnt am Montag um achtzehn Uhr."
+   ],
+   [
+    "Frau",
+    "Hallo Peter, hier ist Sabine. Du nimmst mich doch morgen im Auto mit nach Köln. Ich muss unbedingt um neun Uhr dort sein, also müssen wir spätestens um sieben los. Später geht es bei mir auf keinen Fall. Ruf mich bitte an!"
+   ],
+   [
+    "Frau",
+    "Am Sonntag startet der große Halbmarathon. Wer noch mitlaufen möchte, muss sich beeilen: Die Anmeldung ist nur bis Samstag um achtzehn Uhr möglich. Am Tag des Laufs nehmen wir keine Teilnehmer mehr an."
+   ],
+   [
+    "Mann",
+    "Achtung, eine Information für alle Passagiere nach Mallorca: Ihr Flug startet nicht wie geplant um elf Uhr zwanzig, sondern erst um zwölf Uhr zehn. Wir bitten um Ihr Verständnis."
+   ],
+   [
+    "Frau",
+    "Liebe Messebesucher, in Halle D beginnt in wenigen Minuten ein Vortrag über E-Books. Fachleute erklären, welches Lesegerät zu Ihnen passt. Die Autorenlesungen finden wie immer in Halle A statt."
+   ]
+  ]
+ },
+ "s97": {
+  "src": "audio/s97.mp3",
+  "script": [
+   [
+    "Frau",
+    "Und nun das Wetter. Im Norden bleibt es heute sonnig. Im Süden ist es am Vormittag noch trocken, am Nachmittag ziehen dann dichte Wolken auf, und es beginnt zu regnen."
+   ],
+   [
+    "Mann",
+    "Verehrte Fahrgäste, wegen Bauarbeiten fahren heute zwischen Fulda und Gießen Busse statt der Regionalzüge. Die Abfahrtszeiten bleiben unverändert. Die Haltestelle befindet sich direkt vor dem Bahnhof."
+   ],
+   [
+    "Frau",
+    "Achtung, Autofahrer: Auf der A drei von Würzburg nach Frankfurt hat es einen Unfall gegeben. Der rechte Fahrstreifen ist gesperrt. Auf den anderen Spuren kommen Sie langsam vorbei."
+   ],
+   [
+    "Mann",
+    "Willkommen bei der Nordstern-Versicherung. Möchten Sie über Ihre Autoversicherung sprechen, drücken Sie die Eins. Bei Fragen zur Hausratversicherung drücken Sie die Zwei. Für alles andere bleiben Sie bitte in der Leitung."
+   ],
+   [
+    "Mann",
+    "Hallo, hier ist Jan. Ich bin ab morgen auf Dienstreise und sitze den ganzen Tag in Besprechungen. Telefonieren kann ich nur abends nach acht. Schreib mir sonst einfach eine Nachricht. Bis bald!"
+   ]
+  ]
+ },
+ "s98": {
+  "src": "audio/s98.mp3",
+  "script": [
+   [
+    "Frau",
+    "Das Wetter für morgen: Von Westen kommt kalte Luft zu uns. Im Süden Deutschlands fällt Schnee, teilweise bis zu zehn Zentimeter. Im Norden bleibt es trocken, aber windig."
+   ],
+   [
+    "Mann",
+    "Achtung, eine Durchsage der Polizei: Seit heute Mittag werden zwei Jungen im Alter von acht und neun Jahren vermisst. Sie haben bei einem Schulausflug im Zoo ihre Gruppe verloren. Beide tragen blaue Jacken."
+   ],
+   [
+    "Frau",
+    "Guten Tag, Sie sind verbunden mit der Firma Elektro Baumann. Unsere Mitarbeiter sind von Montag bis Freitag zwischen acht und siebzehn Uhr für Sie da. Am Wochenende können Sie uns eine E-Mail schreiben."
+   ],
+   [
+    "Mann",
+    "Hinweis für Autofahrer in Nürnberg: Heute Nachmittag zieht eine Demonstration durch die Altstadt. Rechnen Sie dort mit Staus. Die Zufahrt bleibt zwar offen, wir empfehlen aber, einen Umweg zu nehmen."
+   ],
+   [
+    "Frau",
+    "Gute Nachricht für alle Fans der historischen elektrischen Eisenbahn: Trotz der Reparaturen im Herbst fährt sie auch in diesem Dezember wie gewohnt. Los geht es an jedem Adventssonntag um elf Uhr."
+   ]
+  ]
+ },
+ "s99": {
+  "src": "audio/s99.mp3",
+  "script": [
+   [
+    "Frau",
+    "Willkommen beim Versandhaus Berger. Möchten Sie wissen, ob Ihre Bestellung schon auf dem Weg zu Ihnen ist? Das können Sie auf unserer Internetseite prüfen. Geben Sie dort einfach Ihre Bestellnummer ein."
+   ],
+   [
+    "Mann",
+    "Am Samstag lädt der Zoo zur Nacht der Tiere ein. Im Internet sind alle Karten bereits verkauft. An der Abendkasse gibt es ab neunzehn Uhr noch eine kleine Anzahl von Eintrittskarten."
+   ],
+   [
+    "Frau",
+    "Party im Burghof! Am Freitag ab einundzwanzig Uhr legen drei DJs für Sie auf. Der Eintritt kostet acht Euro, ein Getränk ist schon dabei. Bei Regen feiern wir im Rittersaal."
+   ],
+   [
+    "Mann",
+    "Runter vom Sofa! Noch bis Sonntag bieten die Bamberger Sportvereine eine Mitgliedschaft zum halben Preis an. Ab nächster Woche gelten dann wieder die normalen Beiträge. Also schnell anmelden!"
+   ],
+   [
+    "Frau",
+    "Hier ist die Praxis Doktor Lang. Wir sind bis zum zehnten Mai im Urlaub. In dringenden Fällen wählen Sie bitte die Nummer unserer Vertretung, Doktor Weber: drei vier fünf sechs sieben."
+   ]
+  ]
+ },
+ "s100": {
+  "src": "audio/s100.mp3",
+  "script": [
+   [
+    "Frau",
+    "Sie möchten anderen helfen, wissen aber nicht, wie? Am „Tag des Ehrenamts“ öffnen vierzig Vereine ihre Türen. Sie können überall einen Tag lang mithelfen und ausprobieren, was Ihnen liegt."
+   ],
+   [
+    "Mann",
+    "Liebe Besucher des Stadtfests, wegen des Regens beginnt die Skateboard-Vorführung eine Stunde später und findet in der Sporthalle statt. Wir freuen uns auf viele Zuschauer!"
+   ],
+   [
+    "Frau",
+    "Unser Computertipp: Wer kann sich schon zwanzig Passwörter merken? Benutzen Sie am besten ein Passwort-Programm. Fachleute halten diese Programme für sicher und raten sogar dazu."
+   ],
+   [
+    "Mann",
+    "Zum Open-Air-Konzert im Volkspark erwarten wir heute zehntausend Gäste. Bitte kommen Sie mit der U-Bahn. Fahrräder dürfen nicht auf das Gelände, und Abstellplätze gibt es leider nicht."
+   ],
+   [
+    "Frau",
+    "Hier ist der Judoclub Süd. Unser Training findet dienstags um neunzehn Uhr statt. Möchten Sie es einmal ausprobieren? Gern, aber melden Sie sich bitte vorher kurz bei uns, per Telefon oder E-Mail."
+   ]
+  ]
+ },
+ "s101": {
+  "src": "audio/s101.mp3",
+  "script": [
+   [
+    "Frau",
+    "Eine Verkehrsinformation für Frankfurt: Um fünfzehn Uhr beginnt eine Demonstration am Hauptbahnhof. Sie endet dort auch wieder. Vor der Alten Oper, wo sie zuerst geplant war, bleibt der Verkehr frei."
+   ],
+   [
+    "Mann",
+    "Die Philharmonie stellt ihr neues Programm vor. In der kommenden Saison hören Sie unter anderem Werke von Brahms und Schubert sowie die zweite Symphonie von Gustav Mahler. Der Kartenverkauf beginnt im Mai."
+   ],
+   [
+    "Frau",
+    "Die Weltmeisterschaften im Eiskunstlauf sind in diesem Jahr in Dortmund zu Gast. Gelaufen wird in der Westfalenhalle. Die Helmut-Körnig-Halle nebenan ist nur für das Training der Sportler vorgesehen."
+   ],
+   [
+    "Mann",
+    "Achtung, Autofahrer im Allgäu: Die Autobahn A neunhundertachtzig ist wegen starken Schneefalls vollständig gesperrt. Auch mit Schneeketten dürfen Sie die Strecke nicht befahren. Eine Umleitung ist ausgeschildert."
+   ],
+   [
+    "Frau",
+    "Sie wollen günstig reisen? „Fahre mit“ verbindet Fahrer und Mitfahrer in ganz Deutschland. Unsere Vermittlung ist kostenlos. Sie zahlen nur Ihren Anteil am Benzin, und zwar direkt an den Fahrer."
+   ]
+  ]
+ },
+ "s102": {
+  "src": "audio/s102.mp3",
+  "script": [
+   [
+    "Frau",
+    "Theater unter freiem Himmel! Auch in diesem August spielen wir im Schlosspark den „Sommernachtstraum“, und zwar immer von Donnerstag bis Sonntag um zwanzig Uhr. An den übrigen Tagen ist die Bühne geschlossen."
+   ],
+   [
+    "Mann",
+    "Verehrte Fahrgäste, wegen eines technischen Defekts fährt die U-Bahn heute nicht bis zur Station Grünberg. Bitte nehmen Sie ab dem Rathausplatz den Bus Nummer achtundsechzig. Er bringt Sie direkt dorthin."
+   ],
+   [
+    "Frau",
+    "Hier ist der Schlüsseldienst Meier. Haben Sie sich ausgesperrt? Dann wählen Sie bitte unsere Notrufnummer. Wenn es nicht so eilig ist, sprechen Sie bitte nach dem Ton. Wir rufen Sie zurück."
+   ],
+   [
+    "Mann",
+    "Das Rote Kreuz bittet um Ihre Hilfe. Gesucht werden Decken, warme Kleidung und Spielzeug. Sie können Ihre Sachen am Mittwoch und Donnerstag von neun bis achtzehn Uhr im Gemeindehaus abgeben."
+   ],
+   [
+    "Frau",
+    "Die Ferien beginnen, und auf den Autobahnen wird es eng. Rechnen Sie nicht nur von Montag bis Freitag mit viel Verkehr. Auch am Samstag und Sonntag werden lange Staus erwartet."
+   ]
+  ]
+ },
+ "s103": {
+  "src": "audio/s103.mp3",
+  "script": [
+   [
+    "Frau",
+    "Eine Warnung des Wetterdienstes: Am Montag und Dienstag steigen die Ozonwerte stark an. Bleiben Sie an diesen Tagen möglichst im Haus und verzichten Sie auf Sport im Freien. Ab Mittwoch wird die Luft besser."
+   ],
+   [
+    "Mann",
+    "Achtung, Wild auf der Straße! Im Herbst passieren viele Unfälle mit Rehen und Wildschweinen. Am größten ist die Gefahr in den Abendstunden. Fahren Sie dann besonders in Waldgebieten langsam."
+   ],
+   [
+    "Frau",
+    "Am Samstag feiert die Altstadt ihr Sommerfest. Musik hören Sie auf dem Marktplatz, am Fluss und im Hof der alten Schule. Dazu gibt es Spezialitäten aus der Region."
+   ],
+   [
+    "Mann",
+    "Sie sind verbunden mit der Heizungsfirma Kolb. Unser Büro ist ab Montag wieder geöffnet. In dringenden Fällen sind wir aber auch jetzt für Sie da. Rufen Sie dazu bitte unsere Notdienstnummer an."
+   ],
+   [
+    "Frau",
+    "Hinweis für Autofahrer: Wegen eines Radrennens sind heute von acht bis vierzehn Uhr mehrere Straßen in der Innenstadt gesperrt. Ab dem Nachmittag läuft der Verkehr wieder normal."
+   ]
+  ]
+ },
+ "s104": {
+  "src": "audio/s104.mp3",
+  "script": [
+   [
+    "Frau",
+    "Fundbüro der Stadt, guten Tag. Haben Sie etwas verloren? Sie brauchen nicht extra vorbeizukommen. Auf unserer Internetseite können Sie eine Liste aller gefundenen Gegenstände ansehen und Ihr Eigentum online melden."
+   ],
+   [
+    "Mann",
+    "Sie hören Radio Seeland. Es ist gleich zwölf. Es folgen die Mittagsnachrichten, und im Anschluss daran erfahren Sie, wie das Wetter in den nächsten Tagen wird. Bleiben Sie dran!"
+   ],
+   [
+    "Frau",
+    "Verehrte Fahrgäste, in diesem Zug ist die Mitnahme von Fahrrädern nur mit Reservierung möglich. Reisende ohne Reservierung für ihr Rad bitten wir, den nächsten Regionalzug zu benutzen."
+   ],
+   [
+    "Mann",
+    "Handball im Fernsehen: Am Donnerstag zeigen wir ab zwanzig Uhr das Halbfinale zwischen Spanien und Dänemark. Die deutsche Mannschaft, die gestern ausgeschieden ist, spielt am Freitag nur noch um Platz fünf."
+   ],
+   [
+    "Frau",
+    "Information der Verkehrsbetriebe: Die Lindenstraße ist ab morgen für Autos gesperrt. Die Busse dürfen weiterhin durchfahren. Bitte benutzen Sie wie immer die gewohnten Haltestellen."
+   ]
+  ]
+ },
+ "s105": {
+  "src": "audio/s105.mp3",
+  "script": [
+   [
+    "Frau",
+    "Eine Durchsage für Frau Petra Winkler, gebucht nach Wien: Bitte kommen Sie umgehend zum Ausgang sechsundzwanzig. Ihr Flugzeug ist zum Abflug bereit. Frau Winkler, bitte zum Ausgang sechsundzwanzig."
+   ],
+   [
+    "Mann",
+    "Willkommen bei der Stadtverwaltung. Fragen zu Ausweisen und Pässen? Wählen Sie die Eins. Fragen zu Steuern? Wählen Sie die Zwei. Sind Sie nicht sicher, welche Abteilung zuständig ist? Dann bleiben Sie einfach in der Leitung."
+   ],
+   [
+    "Frau",
+    "Hier ist die Service-Nummer des Naturkundemuseums. Wir informieren Sie gern über unsere Führungen. Eintrittskarten können Sie telefonisch leider nicht bestellen. Diese gibt es nur an der Museumskasse."
+   ],
+   [
+    "Mann",
+    "Singen Sie gern? Unser Sender sucht neue Talente! Die Bewerbung ist ganz einfach: Kommen Sie am Sonntag um dreizehn Uhr ins Funkhaus und singen Sie uns etwas vor. Eine Anmeldung ist nicht nötig."
+   ],
+   [
+    "Frau",
+    "Achtung, Autofahrer: Wegen eines Wasserrohrbruchs ist die Bäckerstraße in beiden Richtungen für den gesamten Verkehr gesperrt. Bitte fahren Sie über die Gartenstraße. Die Arbeiten dauern bis zum Abend."
+   ]
+  ]
+ },
+ "s106": {
+  "src": "audio/s106.mp3",
+  "script": [
+   [
+    "Frau",
+    "Hallo, hier ist die Sportschule Aktiv. Ihre Tochter hatte nach einem Schnupperkurs gefragt. Am Freitag um fünfzehn Uhr kann sie bei uns Turnen, Judo und Basketball ausprobieren. Sie soll bitte Turnschuhe mitbringen."
+   ],
+   [
+    "Mann",
+    "Blut spenden rettet Leben! Kommen Sie am Dienstag zwischen vierzehn und neunzehn Uhr in die Stadthalle. Eine Anmeldung ist nicht möglich und auch nicht nötig. Weitere Informationen finden Sie im Internet."
+   ],
+   [
+    "Frau",
+    "Verehrte Fahrgäste, wegen eines Stromausfalls fährt die Straßenbahnlinie vier heute nicht. Bitte benutzen Sie die Ersatzbusse. Sie halten direkt neben den Haltestellen der Straßenbahn."
+   ],
+   [
+    "Mann",
+    "Liebe Badegäste, wegen einer technischen Störung schließen wir heute schon um achtzehn Uhr und nicht wie sonst um einundzwanzig Uhr. Bitte verlassen Sie jetzt die Becken und gehen Sie zu den Umkleiden."
+   ],
+   [
+    "Frau",
+    "Augenarztpraxis Doktor Sommer. Termine vergeben wir ausschließlich telefonisch, und zwar montags bis donnerstags von acht bis zwölf Uhr. Anfragen per E-Mail können wir leider nicht beantworten."
+   ]
+  ]
+ },
+ "s107": {
+  "src": "audio/s107.mp3",
+  "script": [
+   [
+    "Frau",
+    "Liebe Besucher des Reitturniers, auf dem Turniergelände gibt es nur wenige Parkplätze. Bitte stellen Sie Ihr Auto deshalb auf den Wiesen am Ortseingang ab. Von dort sind es nur fünf Minuten zu Fuß."
+   ],
+   [
+    "Mann",
+    "Gospel unter freiem Himmel! Am Samstag singen drei Chöre auf dem Domplatz. Wer nicht dabei sein kann, muss sich etwas gedulden: Im Radio senden wir eine Aufnahme des Konzerts am Sonntag in einer Woche."
+   ],
+   [
+    "Frau",
+    "Morgen ist die Berliner Museumsnacht! Sie wollen möglichst viel sehen? Dann steigen Sie in unsere Sonderbuslinie. Sie fährt alle zehn Minuten und hält direkt vor jedem Museum."
+   ],
+   [
+    "Mann",
+    "Vorsicht, Glätte! Auf der A fünf zwischen Mannheim und Frankfurt hat es mehrere Unfälle gegeben. In Richtung Frankfurt ist die Autobahn voll gesperrt. In der Gegenrichtung können Sie langsam weiterfahren."
+   ],
+   [
+    "Frau",
+    "Sie planen eine Reise nach Dresden? Die Tourist-Information hilft Ihnen gern, ein Hotelzimmer zu finden. Reservieren können Sie telefonisch, im Internet oder direkt bei uns am Altmarkt."
+   ]
+  ]
+ },
+ "s108": {
+  "src": "audio/s108.mp3",
+  "script": [
+   [
+    "Frau",
+    "Verehrte Kundinnen und Kunden, in unserer Lebensmittelabteilung finden Sie heute Delikatessen aus Frankreich, Italien und Griechenland. Der Verkauf beginnt um vierzehn Uhr und dauert bis zum Ladenschluss um zwanzig Uhr."
+   ],
+   [
+    "Mann",
+    "Meine Damen und Herren, herzlich willkommen an Bord. Bis zum Start dürfen Sie Ihr Mobiltelefon noch benutzen. Danach muss es während des gesamten Fluges ausgeschaltet bleiben."
+   ],
+   [
+    "Frau",
+    "Der Zirkus Fantasia ist in der Stadt! Freuen Sie sich auf Akrobaten, Clowns und Zauberer. Auf Nummern mit Tieren verzichten wir ganz bewusst. Vorstellungen sind täglich um sechzehn und zwanzig Uhr."
+   ],
+   [
+    "Mann",
+    "Musikfreunde kommen am Wochenende in Salzburg auf ihre Kosten. Am Samstag und Sonntag spielt das Kammerorchester im Marmorsaal von Schloss Mirabell Werke von Mozart. Beginn ist jeweils um zwanzig Uhr."
+   ],
+   [
+    "Frau",
+    "Guten Tag, hier ist Doktor Schneider. Ich habe Ihre Nachricht bekommen. Am Samstag bin ich nur bis mittags zu erreichen, abends bin ich im Theater. Am besten rufen Sie mich am Sonntag an."
+   ]
+  ]
+ },
+ "s109": {
+  "src": "audio/s109.mp3",
+  "script": [
+   [
+    "Frau",
+    "Herzlich willkommen zum Tag der offenen Tür. In Raum C dreiundzwanzig beginnt jetzt eine Lesung. Studierende des ersten Semesters tragen eigene Kurzgeschichten vor. Der Schriftsteller Paul Hagen liest erst heute Abend in der Aula."
+   ],
+   [
+    "Mann",
+    "Willkommen bei Softplus. Ihr Programm startet nicht oder zeigt Fehler an? Auf unserer Internetseite helfen Ihnen unsere Techniker im Chat, rund um die Uhr. Am Telefon können wir leider keine technischen Fragen beantworten."
+   ],
+   [
+    "Frau",
+    "In der Stadtbibliothek stellt sich heute um siebzehn Uhr die Hochschule für Technik vor. Die Veranstaltung richtet sich vor allem an Schülerinnen und Schüler der Abschlussklassen. Der Eintritt ist frei."
+   ],
+   [
+    "Mann",
+    "Reisebüro Sonnenschein, guten Tag. Unsere allgemeinen Angebote finden Sie im Internet. Reisen für besondere Gruppen, zum Beispiel für Senioren oder Alleinerziehende, stellen wir Ihnen nur persönlich im Büro vor."
+   ],
+   [
+    "Frau",
+    "Hier ist das Ausländeramt. Dienstags und donnerstags können Sie von acht bis zwölf Uhr ohne Anmeldung vorbeikommen. An allen anderen Tagen brauchen Sie einen Termin."
+   ]
+  ]
+ },
+ "s110": {
+  "src": "audio/s110.mp3",
+  "script": [
+   [
+    "Frau",
+    "Achtung, Autofahrer in Frankfurt: Nach dem Sturm der letzten Nacht liegen auf mehreren Straßen Äste und Mülltonnen. Bitte fahren Sie vorsichtig. Die für heute geplante Demonstration wurde übrigens abgesagt."
+   ],
+   [
+    "Mann",
+    "Der Wanderverein lädt am Sonntag zu einer Tour durch den Odenwald ein. Sie können sich gern selbst etwas mitnehmen. Wer keinen Rucksack tragen möchte, kann in zwei Gasthäusern am Weg etwas essen und trinken."
+   ],
+   [
+    "Frau",
+    "Volkshochschule Tübingen. Für die meisten Kurse können Sie sich per E-Mail anmelden. Für die Sprachkurse gilt das nicht: Hier müssen Sie persönlich vorbeikommen und vorher einen kurzen Test machen."
+   ],
+   [
+    "Mann",
+    "Sie hören den Klassikfunk. Um zwanzig Uhr fünfzehn übertragen wir die Oper „Aida“ von Giuseppe Verdi. Vorher, ab neunzehn Uhr, sprechen wir mit dem Dirigenten über sein neues Buch."
+   ],
+   [
+    "Frau",
+    "Ferien bei den Römern! In den Sommerferien bietet das Römerkastell Saalburg Programme für Kinder an. Sie backen Brot und basteln Schilde, jeden Tag von zehn bis sechzehn Uhr. Danach geht es wieder nach Hause."
+   ]
+  ]
+ },
+ "s111": {
+  "src": "audio/s111.mp3",
+  "script": [
+   [
+    "Frau",
+    "Konzerttipp für den Norden: Am dreiundzwanzigsten Juni kommt die Gruppe „Die Prinzen“ nach Kiel. Das Konzert beginnt um zwanzig Uhr in der Ostseehalle. Karten gibt es ab dreißig Euro."
+   ],
+   [
+    "Mann",
+    "In Frankfurt findet heute Abend der JPMorgan Chase Corporate Challenge Lauf statt. Anders als früher starten die Läufer nicht an der Alten Oper, sondern am Messegelände. Die Innenstadt ist ab siebzehn Uhr gesperrt."
+   ],
+   [
+    "Frau",
+    "Regensburg feiert die Prager Nacht! Tschechische Musiker und Köche verwandeln den Haidplatz in ein kleines Stück Prag. Der Dom ist an diesem Abend geschlossen. Los geht es um neunzehn Uhr."
+   ],
+   [
+    "Mann",
+    "Und nun der Verkehr. Auf der A drei von Frankfurt Richtung Würzburg gibt es zwischen Offenbach und Seligenstadt sieben Kilometer Stau. Bitte planen Sie dreißig Minuten mehr Zeit ein."
+   ],
+   [
+    "Frau",
+    "Willkommen bei „Call and Call“. Nennen Sie uns einen Namen, und wir verbinden Sie direkt mit Ihrem Gesprächspartner. Dieser Service kostet neunundneunzig Cent pro Minute."
+   ]
+  ]
+ },
+ "s112": {
+  "src": "audio/s112.mp3",
+  "script": [
+   [
+    "Frau",
+    "Meine Damen und Herren, dieser Zug wird in Hannover geteilt. Der vordere Zugteil endet dort. Wenn Sie weiter nach Hamburg fahren möchten, steigen Sie bitte spätestens in Hannover in den hinteren Zugteil um."
+   ],
+   [
+    "Mann",
+    "Unser Sender wird achtzehn, und das feiern wir mit einer großen Party! Schreiben Sie uns, was Sie an Ihrem eigenen achtzehnten Geburtstag erlebt haben. Wer uns eine Geschichte schickt, kommt kostenlos hinein."
+   ],
+   [
+    "Frau",
+    "Hallo, hier ist Marie. Wir wollten doch heute Abend ins Kino. Leider muss ich absagen, ich habe Fieber und starke Kopfschmerzen. Ich bleibe besser im Bett. Vielleicht klappt es nächste Woche. Tschüs!"
+   ],
+   [
+    "Mann",
+    "Am Freitag beginnt das Festival „Neue Töne“. Auf dem Programm steht ausschließlich Musik von lebenden Komponisten. Wer Beethoven oder Mozart hören möchte, muss sich bis zum Herbst gedulden."
+   ],
+   [
+    "Frau",
+    "Alle wollen das Eisbärbaby sehen! Liebe Zoobesucher, bitte beachten Sie: Der kleine Bär ist nur zweimal am Tag draußen, um elf und um fünfzehn Uhr, jeweils für eine Stunde. Danach braucht er Ruhe."
+   ]
+  ]
+ },
+ "s113": {
+  "src": "audio/s113.mp3",
+  "script": [
+   [
+    "Frau",
+    "Willkommen beim Software-Service von Macrohard. Leider rufen Sie außerhalb unserer Servicezeiten an. Unsere Mitarbeiter sind montags bis freitags von acht bis zwanzig Uhr für Sie da."
+   ],
+   [
+    "Mann",
+    "Für das Konzert mit Romano Castelli am Samstag haben wir eine gute Nachricht: Es gibt noch Karten, und zwar schon ab fünfundvierzig Euro. Die teuersten Plätze für zweihundert Euro sind bereits ausverkauft."
+   ],
+   [
+    "Frau",
+    "Vielen Dank für Ihren Anruf bei T-Upline. Zurzeit sind alle Leitungen besetzt. Informationen zu unserem neuen Tarif finden Sie auch auf unserer Internetseite. Dort können Sie ihn direkt bestellen."
+   ],
+   [
+    "Mann",
+    "Musik im Park des Museums für Völkerkunde! In diesem Sommer steht Japan im Mittelpunkt. Freuen Sie sich auf japanische Trommler. Außerdem treten Künstler aus Korea, Brasilien und Deutschland auf."
+   ],
+   [
+    "Frau",
+    "Beim Festival der Kulturen erleben Sie Volkstänze und Musik aus zwanzig Ländern. Und wer hungrig ist, probiert an den Ständen Spezialitäten aus Deutschland und der ganzen Welt. Der Eintritt ist frei."
+   ]
+  ]
+ },
+ "s114": {
+  "src": "audio/s114.mp3",
+  "script": [
+   [
+    "Frau",
+    "Hier spricht der Kartenservice der Stadthalle. Für das Konzert morgen Abend ist der Verkauf im Internet beendet. Restkarten erhalten Sie nur noch an der Abendkasse, ab achtzehn Uhr."
+   ],
+   [
+    "Mann",
+    "Auf zum Weinfest nach Oppenheim! Lassen Sie das Auto zu Hause. Vom Bahnhof bringen Sie unsere Busse alle fünfzehn Minuten direkt zum Festplatz. Die Fahrt ist kostenlos."
+   ],
+   [
+    "Frau",
+    "Das Filmfestival beginnt! Eine Woche lang zeigen wir Filme aus der ganzen Welt, von der Komödie bis zum Krimi. Das Programm richtet sich an Erwachsene. Kinderfilme laufen erst wieder im Winter."
+   ],
+   [
+    "Mann",
+    "Mit dem Busunternehmen Schneider reisen Sie bald noch weiter. Ab dem ersten Mai fahren unsere Fernbusse auch nach Prag, Wien und Zürich. Die Tickets sind ab sofort erhältlich."
+   ],
+   [
+    "Frau",
+    "Tanzschule Rhythmus, guten Tag. Sie möchten uns kennenlernen? Zur kostenlosen Probestunde können Sie einfach vorbeikommen, jeden Mittwoch um neunzehn Uhr. Anmelden kann man sich dafür nicht."
+   ]
+  ]
+ },
+ "s115": {
+  "src": "audio/s115.mp3",
+  "script": [
+   [
+    "Frau",
+    "Willkommen beim Informationsdienst der Telekom. Für das Wetter wählen Sie die Eins, für Sportergebnisse die Zwei. Aktuelle Aktienkurse hören Sie unter der Drei. Eine Minute kostet neunundvierzig Cent."
+   ],
+   [
+    "Mann",
+    "Karneval in Hanau! Heute Nachmittag zieht der große Umzug durch die Stadt. Der Maskenball für Kinder, der für heute geplant war, wird wegen Krankheit auf nächsten Samstag verschoben."
+   ],
+   [
+    "Frau",
+    "Haben Sie bei unserem Gewinnspiel mitgemacht? Die Namen der Gewinner finden Sie ab Montag im Internet. Außerdem lesen wir sie am Montagmorgen hier im Radio vor. Viel Glück!"
+   ],
+   [
+    "Mann",
+    "Der Pollenflug für Freitag: An der Küste sorgt der Wind für saubere Luft. In den Mittelgebirgen fliegen dagegen sehr viele Pollen, vor allem von Birken und Gräsern. Allergiker sollten vorsorgen."
+   ],
+   [
+    "Frau",
+    "Den Führerschein am Computer üben? Unsere Redaktion von Bayern Radio hat zwölf Lernprogramme für Fahrschüler getestet. Welche gut sind und welche nicht, erfahren Sie heute um siebzehn Uhr."
+   ]
+  ]
+ },
+ "s116": {
+  "src": "audio/s116.mp3",
+  "script": [
+   [
+    "Frau",
+    "Am Samstag zieht die Parade der Kulturen durch die Stadt. Um zwölf Uhr eröffnet die Bürgermeisterin den Umzug mit einer kurzen Rede. Am Abend endet das Fest dann mit einem großen Feuerwerk."
+   ],
+   [
+    "Mann",
+    "Skateboarder aufgepasst! Am einunddreißigsten Oktober ist Halloween, und wir treffen uns im Skatepark. Kommt als Hexe, Geist oder Vampir! Die drei besten Kostüme gewinnen ein neues Board."
+   ],
+   [
+    "Frau",
+    "Die Gartenausstellung KöGa ist wieder da. Bewundern Sie Tausende von Rosen, holen Sie sich Tipps vom Fachmann, und nehmen Sie eine Erinnerung mit nach Hause: An Stand zwölf verkaufen wir handbemalte Gartenzwerge."
+   ],
+   [
+    "Mann",
+    "Achtung, Autofahrer: Die A zwei in Richtung Hannover ist zwischen Rheda-Wiedenbrück und Oelde nach einem Lkw-Unfall gesperrt. Eine Umleitung ist eingerichtet. Die Arbeiten dauern voraussichtlich bis zum Abend."
+   ],
+   [
+    "Frau",
+    "Willkommen bei der Telefonauskunft. Nummern im Inland erfahren Sie unter der sechs eins drei, dreißig, dreißig. Für handvermittelte Gespräche ins Ausland wählen Sie bitte die sechs eins drei, vierzig, vierzig."
+   ]
+  ]
+ },
+ "s117": {
+  "src": "audio/s117.mp3",
+  "script": [
+   [
+    "Frau",
+    "Und hier der Pollenflug für Donnerstag. In Berlin ist die Belastung gering. Wer in der Uckermark unterwegs ist, muss sich dagegen auf Birkenpollen einstellen. Am Freitag bringt Regen Erleichterung."
+   ],
+   [
+    "Mann",
+    "Frankfurt von oben: Am Samstag zeigen wir Ihnen die schönsten Hochhäuser der Stadt. Wir treffen uns um vierzehn Uhr am Willy-Brandt-Platz. Die Führung endet nach zwei Stunden am Messeturm."
+   ],
+   [
+    "Frau",
+    "Was machen Elefanten eigentlich nachts? Am neunten Juli können Sie es erleben. An diesem Tag bleibt der Opel-Zoo bis Mitternacht geöffnet. Bringen Sie eine Taschenlampe mit!"
+   ],
+   [
+    "Mann",
+    "Kommen Sie mit zur Ronneburg! Die Wanderung dauert drei Stunden. Machen Sie sich keine Gedanken um das Essen: In der Burg wartet ein warmes Mittagessen auf Sie, das im Preis enthalten ist."
+   ],
+   [
+    "Frau",
+    "Verkehrshinweis: Auf der A sieben von Ulm nach Füssen ist wegen Bauarbeiten der rechte Fahrstreifen gesperrt. Bitte fahren Sie links und halten Sie die Höchstgeschwindigkeit von achtzig ein."
+   ]
+  ]
+ },
+ "s118": {
+  "src": "audio/s118.mp3",
+  "script": [
+   [
+    "Frau",
+    "Der Christkindlesmarkt in Nürnberg ist eröffnet! Neu in diesem Jahr: Kinder können in einer eigenen Bude Geschenke für ihre Eltern aussuchen. Unsere Helferinnen beraten sie und packen alles schön ein."
+   ],
+   [
+    "Mann",
+    "Am Sonntag ist deutsch-französischer Bauernmarkt in Hochspeyer. Es gibt Käse, Wein und frisches Brot. Außerdem stellen Schulen und Vereine aus beiden Ländern ihre Umweltprojekte vor."
+   ],
+   [
+    "Frau",
+    "Jodeln kann jeder! Das glauben Sie nicht? In Heilsheim beginnt am nächsten Dienstag ein Kurs für Anfänger. Heute Abend können Sie im Gasthof Krone schon einmal eine Jodelgruppe hören."
+   ],
+   [
+    "Mann",
+    "Auf der A fünf brauchen Sie heute Geduld. Hinter Karlsruhe gibt es erst eine Baustelle, dann fünf Kilometer Stau und kurz danach noch einen Unfall. Fahren Sie möglichst über die Bundesstraße."
+   ],
+   [
+    "Frau",
+    "Ihr Computer startet nicht mehr? Keine Panik! Computer World hilft Ihnen sofort. Rufen Sie an unter siebzig, siebzehn, siebzehn. Unsere Techniker sind täglich bis zweiundzwanzig Uhr für Sie da."
+   ]
+  ]
+ },
+ "s119": {
+  "src": "audio/s119.mp3",
+  "script": [
+   [
+    "Frau",
+    "Liebe Gäste, es ist zweiundzwanzig Uhr. Unser Restaurant schließt in dreißig Minuten. Letzte Bestellungen nehmen wir noch bis viertel nach zehn entgegen. Unsere Bar hat bis ein Uhr geöffnet."
+   ],
+   [
+    "Mann",
+    "Achtung, eine Information der Fluglinie AirMer: Wegen eines Streiks fallen heute und morgen alle unsere Flüge aus. Bitte wenden Sie sich an unseren Schalter. Wir buchen Sie gern um."
+   ],
+   [
+    "Frau",
+    "Sparen Sie im Möbelhaus Kaiser! Heute und morgen gibt es auf alle Sofas und Sessel bis zu siebzig Prozent Rabatt. Für Betten, Schränke und Tische gelten die normalen Preise."
+   ],
+   [
+    "Mann",
+    "Mode zu kleinen Preisen: Am Freitag eröffnet der Schickmarkt in der Bahnhofstraße. Ab vierzehn Uhr stehen die Türen für Sie offen. Die ersten hundert Kunden bekommen eine Tasche geschenkt."
+   ],
+   [
+    "Frau",
+    "Achtung an Bahnsteig fünf: Der Intercity nach Bregenz fährt heute wegen eines technischen Gebrechens mit einer Verspätung von etwa vierzig Minuten ab. Wir bitten um Entschuldigung."
+   ]
+  ]
+ },
+ "s120": {
+  "src": "audio/s120.mp3",
+  "script": [
+   [
+    "Frau",
+    "Achtung, Reisende nach Bruck an der Mur: Der Regionalzug um sieben Uhr fünfzehn fährt heute ausnahmsweise von Bahnsteig vier ab. Er hat außerdem fünf Minuten Verspätung."
+   ],
+   [
+    "Mann",
+    "Machen Sie mit bei unserem großen Sommerspiel! Bei jedem Einkauf bekommen Sie eine Gewinnzahl. Wer alle neun Zahlen gesammelt hat, kann ein nagelneues Auto gewinnen. Fragen Sie an der Kasse!"
+   ],
+   [
+    "Frau",
+    "Frisch und günstig! Nur noch heute und morgen kostet das Kilo Äpfel bei uns neunundneunzig Cent. Nächste Woche bezahlen Sie dafür wieder einen Euro neunundvierzig. Greifen Sie zu!"
+   ],
+   [
+    "Mann",
+    "Eine geänderte Abfahrt: Der Intercity nach München fährt heute von Bahnsteig zwei und nicht wie gewohnt von Bahnsteig sieben. Bitte beachten Sie auch die Anzeigen."
+   ],
+   [
+    "Frau",
+    "Am Samstag um zehn Uhr eröffnet das Kunterbunt-Kindermuseum. Zur Feier des Tages müssen weder Kinder noch Eltern Eintritt bezahlen. Ab Sonntag kostet die Karte dann sechs Euro."
+   ]
+  ]
+ },
+ "s121": {
+  "src": "audio/s121.mp3",
+  "script": [
+   [
+    "Frau",
+    "Entdecken Sie die Hauptstadt mit „Berlin auf zwei Rädern“! Unsere Touren eignen sich für Familien und Freunde, aber auch für Betriebsausflüge und Geschäftskunden. Wir machen Ihnen gern ein Angebot."
+   ],
+   [
+    "Mann",
+    "Nach dem schweren Unwetter in Passau sind die Aufräumarbeiten beendet. Seit vier Uhr früh sind alle Straßen wieder frei. Auch die Busse fahren nach Plan."
+   ],
+   [
+    "Frau",
+    "Meine Damen und Herren, willkommen im ICE nach Basel. Wegen einer technischen Störung werden die Reservierungen in den Wagen vierundzwanzig bis achtunddreißig leider nicht angezeigt. Sie sind aber weiterhin gültig."
+   ],
+   [
+    "Frau",
+    "Hallo, hier ist Selma. Am Freitag schaffe ich es leider nicht, ich muss länger arbeiten. Samstag geht bei mir auch nicht. Wie wäre es mit Sonntagnachmittag? Sag mir bitte Bescheid!"
+   ],
+   [
+    "Frau",
+    "Einmal hinter die Türen schauen: Bei der langen Nacht der Architektur öffnen achtzig Gebäude. Wenn Sie sich vorher online anmelden, bezahlen Sie nichts. Ohne Anmeldung kostet der Eintritt zehn Euro."
+   ]
+  ]
+ },
+ "s122": {
+  "src": "audio/s122.mp3",
+  "script": [
+   [
+    "Frau",
+    "Bücher abseits der großen Verlage: Schon zum fünften Mal findet am Wochenende die Literaturmesse für Kleinverleger statt. Über sechzig Aussteller zeigen ihre Neuerscheinungen."
+   ],
+   [
+    "Mann",
+    "Sport: Die Turnerin Saskia Winzer hat bei den Landesmeisterschaften Silber gewonnen. Ein kleiner Fehler am Ende ihrer Übung kostete sie den ersten Platz. Sie war trotzdem zufrieden."
+   ],
+   [
+    "Frau",
+    "Das Wetter am Wochenende: Am Samstag scheint bis zum Mittag die Sonne, danach wird es bewölkt, und am Abend kann es regnen. Der Sonntag wird durchgehend freundlich."
+   ],
+   [
+    "Mann",
+    "Das Stadttheater zeigt ab Freitag wieder „Der Besucher“. Das Stück war dort schon vor fünf Jahren ein großer Erfolg. Karten gibt es ab fünfzehn Euro."
+   ],
+   [
+    "Frau",
+    "Der Familientag im Kurpark: Für die Erwachsenen gibt es von vierzehn bis achtzehn Uhr Musik und Kabarett. In dieser Zeit kümmern sich unsere Betreuerinnen im Spielzelt um Ihre Kinder."
+   ]
+  ]
+ },
+ "s123": {
+  "src": "audio/s123.mp3",
+  "script": [
+   [
+    "Frau",
+    "Hallo Thomas, hier ist Ute. Unser Treffen kann leider nicht am Mittwoch stattfinden, der Raum ist belegt. Wir sehen uns einen Tag später, am Donnerstag, zur gleichen Uhrzeit."
+   ],
+   [
+    "Mann",
+    "Das Wetter: Es bleibt ungemütlich. Bis zum Wochenende regnet es immer wieder. Erst am Sonntagnachmittag lassen die Schauer etwas nach, und es wird ein wenig freundlicher."
+   ],
+   [
+    "Frau",
+    "Guten Tag, so finden Sie zu unserer Firma: Fahren Sie mit der S-Bahn bis Südbahnhof. Von dort nehmen Sie den Bus einundvierzig und steigen an der vierten Haltestelle aus."
+   ],
+   [
+    "Mann",
+    "Liebe Kundinnen und Kunden, gönnen Sie sich eine Pause in unserem Restaurant im dritten Stock. Heute im Angebot: eine Tasse Kaffee und ein Stück Kuchen, zusammen für nur zwei Euro fünfzig."
+   ],
+   [
+    "Frau",
+    "Willkommen im Medienhaus Lang. Sie suchen Sprachprogramme, zum Beispiel für Deutsch? Die finden Sie im zweiten Stock in der Softwareabteilung, gleich neben den Computerspielen."
+   ]
+  ]
+ },
+ "s124": {
+  "src": "audio/s124.mp3",
+  "script": [
+   [
+    "Frau",
+    "Willkommen beim Stadtfest! Heute, am Samstag, ist der Festplatz schon ab neun Uhr morgens geöffnet. Gestern ging es erst am Abend los. Um zehn Uhr tritt bereits die erste Musikgruppe auf."
+   ],
+   [
+    "Mann",
+    "Der große Flohmarkt auf der Rheinwiese ist am Samstag wieder da. Der Aufbau beginnt um acht Uhr, der Verkauf startet um neun. Früher dürfen wir leider niemanden auf den Platz lassen."
+   ],
+   [
+    "Frau",
+    "Karten für das Musical „Nachtlicht“: Erwachsene zahlen siebenundzwanzig Euro. Für Jugendliche unter achtzehn Jahren gibt es die Karten zum halben Preis, also für dreizehn Euro fünfzig."
+   ],
+   [
+    "Mann",
+    "Mit der Tageskarte der Verkehrsbetriebe sind Sie überall unterwegs. Sie gilt den ganzen Tag in allen Zügen, Bussen und Straßenbahnen der Region, ohne Ausnahme."
+   ],
+   [
+    "Frau",
+    "Theater für die Kleinen: Am Sonntag um fünfzehn Uhr zeigt die Puppenbühne „Der gestiefelte Kater“. Das Stück eignet sich für Kinder ab vier Jahren. Die Karten kosten fünf Euro."
+   ]
+  ]
+ },
+ "s125": {
+  "src": "audio/s125.mp3",
+  "script": [
+   [
+    "Frau",
+    "Achtung an Gleis drei: Der IC achthundertfünfundsechzig nach Hamburg fährt heute über Bonn und kommt deshalb etwa dreißig Minuten später an. Sein Ziel bleibt Hamburg-Altona."
+   ],
+   [
+    "Mann",
+    "Das Literaturfest hat begonnen! Viele Lesungen kosten keinen Eintritt. Einige davon finden an ganz besonderen Orten statt, zum Beispiel in einem alten Gefängnis, in der U-Bahn und auf dem Dach des Rathauses."
+   ],
+   [
+    "Frau",
+    "Sanitärbedarf Frieder und Hansen, guten Tag. Unser Büro ist im Moment leider geschlossen. Sie erreichen uns von Montag bis Samstag, jeweils von acht bis siebzehn Uhr."
+   ],
+   [
+    "Mann",
+    "Mitteilung für die Bewohner des Musikerviertels: Am Donnerstag wird von vierzehn bis sechzehn Uhr das Wasser abgestellt. Sie müssen dafür nicht zu Hause sein. Schließen Sie bitte nur alle Wasserhähne."
+   ],
+   [
+    "Frau",
+    "Liebe Kundinnen und Kunden, noch kein Geschenk zum Valentinstag? In unserer Schmuckabteilung und bei den Kosmetikartikeln sparen Sie heute zwanzig Prozent. Und eine Rose gibt es gratis dazu."
+   ]
+  ]
+ },
+ "s126": {
+  "src": "audio/s126.mp3",
+  "script": [
+   [
+    "Frau",
+    "Das Wetter für die Nacht: In den Tälern gehen die Temperaturen auf null Grad zurück, dort kann es glatt werden. In den höheren Lagen und in der Stadt bleibt es mit vier Grad etwas milder."
+   ],
+   [
+    "Mann",
+    "Am Freitag singt die Gruppe „Sing Slow“ in der Kulturfabrik. Im Vorverkauf kosten die Karten vierzehn Euro. An der Abendkasse zahlen Sie achtzehn. Es lohnt sich also, früh zu kaufen!"
+   ],
+   [
+    "Frau",
+    "Verkehrsmeldung: Auf der Viktoriabrücke wird gebaut. In Richtung Stadtzentrum steht nur eine Fahrbahn zur Verfügung. Stadtauswärts sind wie gewohnt beide Spuren frei."
+   ],
+   [
+    "Mann",
+    "Stadtwerke, guten Tag. Möchten Sie einen Umzug melden, wählen Sie die Eins. Glauben Sie, dass Ihre Stromrechnung zu hoch ist, wählen Sie die Zwei. Bei einer Störung wählen Sie die Drei."
+   ],
+   [
+    "Frau",
+    "Bergheim feiert sein Sommerfest! Auf zwei Bühnen spielen Theatergruppen aus dem Ort und den Nachbardörfern. Die internationalen Künstler, die im letzten Jahr dabei waren, sind diesmal nicht vertreten."
+   ]
+  ]
+ },
+ "s127": {
+  "src": "audio/s127.mp3",
+  "script": [
+   [
+    "Frau",
+    "Liebe Gäste, es ist jetzt neunzehn Uhr. Nach unserem Programm beginnt die Buchpräsentation in einer halben Stunde, um neunzehn Uhr dreißig. Bis dahin können Sie sich im Foyer etwas zu trinken holen."
+   ],
+   [
+    "Mann",
+    "Herzlich willkommen in der Klinik am See. Neue Patienten melden sich bitte an Schalter drei. Wenn Sie zu einer Nachbehandlung kommen, gehen Sie direkt in den ersten Stock zu Schalter sieben."
+   ],
+   [
+    "Frau",
+    "Friseursalon Schnittpunkt. Dienstags bezahlen Sie bei uns im Salon nur die Hälfte. Wir kommen auch gern zu Ihnen nach Hause, für Hausbesuche gilt dieses Angebot allerdings nicht."
+   ],
+   [
+    "Mann",
+    "Liebe Besucherinnen und Besucher des Tierparks, um vierzehn Uhr startet die nächste Führung. Wir treffen uns wie immer im Bereich der Kassen am Haupteingang. Die Teilnahme ist kostenlos."
+   ],
+   [
+    "Frau",
+    "Meine Damen und Herren, gleich beginnt auf der Hauptbühne unsere Tanzshow. Aber bleiben Sie nicht auf Ihren Stühlen sitzen! Die Schritte sind ganz einfach. Kommen Sie nach vorn und tanzen Sie mit!"
+   ]
+  ]
+ },
+ "s128": {
+  "src": "audio/s128.mp3",
+  "script": [
+   [
+    "Frau",
+    "Hier ist das Klassik-Radio mit einem besonderen Gewinnspiel. Wir verlosen zehnmal zwei Karten für das Neujahrskonzert in der Alten Oper in Frankfurt. Rufen Sie jetzt an und nennen Sie uns Ihren Lieblingskomponisten."
+   ],
+   [
+    "Mann",
+    "Am Sonntag findet in Miltenberg der Engelberg-Lauf statt. Sie haben sich noch nicht angemeldet? Kein Problem, das geht auch noch am Sonntag bis eine halbe Stunde vor dem Start."
+   ],
+   [
+    "Frau",
+    "Bald steigt das große Sommernachtsfest von Bayern eins! Welche Bands spielen, wann es losgeht und wo Sie parken können, das alles finden Sie auf unserer Website."
+   ],
+   [
+    "Mann",
+    "Auf der A drei ist in der Nähe von Erlangen Vorsicht geboten. Dort liegen Holzbretter auf der Fahrbahn. Passiert ist zum Glück noch nichts. Bitte fahren Sie langsam, bis die Straße geräumt ist."
+   ],
+   [
+    "Frau",
+    "Willkommen bei Funk-Mobil, Ihrem Partner für günstiges Telefonieren. Möchten Sie einen Vertrag abschließen, drücken Sie die Eins. Fragen zu Ihrem Handy beantworten wir unter der Zwei."
+   ]
+  ]
  }
 }
