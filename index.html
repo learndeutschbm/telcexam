@@ -444,10 +444,10 @@ html.dark :is(.fl,.phr) [lang=en]{color:#a9c4ff}html.dark :is(.fl,.phr) [lang=ml
 .trtabs small{display:block;font-weight:500;font-size:11px;opacity:.75;margin-top:1px}
 .trtabs button[aria-selected=true]{background:#3a3f9c;color:#fff;box-shadow:0 3px 10px rgba(40,45,120,.3)}
 #trStat{font-size:12px;color:var(--ink-soft);text-align:center}#trStat:not(:empty){padding-top:6px}#trStat .why-btn{width:100%}
-#secbody [lang=en] .trl,.trc[lang=en]{color:#234a9c}#secbody [lang=ml] .trl,.trc[lang=ml]{color:#7d3510;font-family:'Noto Sans Malayalam','Malayalam Sangam MN',system-ui,sans-serif;line-height:1.85;overflow-wrap:break-word}
+[lang=en]>.trl,.trc[lang=en]{color:#234a9c}[lang=ml]>.trl,.trc[lang=ml]{color:#7d3510;font-family:'Noto Sans Malayalam','Malayalam Sangam MN',system-ui,sans-serif;line-height:1.85;overflow-wrap:break-word}
 .trc{display:block;margin-top:10px;padding:10px 12px;border-left:3px solid #6a70d0;background:rgba(90,100,200,.09);border-radius:0 10px 10px 0;line-height:1.75}.trwait{opacity:.5}
 html.dark .trbar{background:rgba(18,21,42,.94)}html.dark .trtabs{background:#262b52}html.dark .trtabs button{color:#c9cfe8}html.dark .trtabs button[aria-selected=true]{background:#5158c4;color:#fff}
-html.dark #secbody [lang=en] .trl,html.dark .trc[lang=en]{color:#b3cbff}html.dark #secbody [lang=ml] .trl,html.dark .trc[lang=ml]{color:#ffcfa6}
+html.dark [lang=en]>.trl,html.dark .trc[lang=en]{color:#b3cbff}html.dark [lang=ml]>.trl,html.dark .trc[lang=ml]{color:#ffcfa6}
 /* ===================== SETTINGS + DARK THEME ===================== */
 .gear{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:13px;width:44px;height:44px;font-size:20px;cursor:pointer;flex:none}
 main{zoom:var(--z,1)}
@@ -24187,7 +24187,8 @@ const SPRTASK={"T1": ["Talk about the topic for about 1½ minutes. Then your par
 /* ===================== language tabs: Deutsch | English | മലയാളം for texts, questions and answers ===================== */
 let TRC={}; try{TRC=JSON.parse(localStorage.getItem('telcb2_tr')||'{}')||{};}catch(e){TRC={};}
 const TR={lang:'de',set:'',busy:false,run:0,orig:new Map(),fail:false};
-const TRSEL='.hbank .h>span,.ptext,.passage>h3,.passage>p:not(.cloze),.cloze,.info h4,.info p,.qstem,.opt .t,.hoer-script:not(.codehelp) p';
+const TRSEL='.hbank .h>span,.ptext,.passage>h3,.passage>p:not(.cloze),.cloze,.info h4,.info p,.qstem,.opt .t,.hoer-script:not(.codehelp) p,.spk:not(.full) h2,.spk:not(.full) p:not(.hint),.spk:not(.full) li:not(:has(.phr)),.ade,.task-an,.task-sit,.lp-list li,.modeltext,.redvals span,.tips li';
+const trBox=()=>$('[data-trbox]')||$('#secbody');
 const trCut=t=>(t.replace(/\s+/g,' ').trim().match(/.{25,}?[.!?…]+["“”)]*(?=\s+[A-ZÄÖÜ„"(\d]|$)|.+$/g)||[]).map(s=>s.trim()).filter(Boolean);
 function trBar(){
   const b=(v,l,n)=>`<button type="button" role="tab" data-tr="${v}" lang="${v}" aria-selected="${TR.lang===v}">${l}<small>${n}</small></button>`;
@@ -24195,18 +24196,19 @@ function trBar(){
 }
 function trSource(el){
   if(TR.orig.has(el))return TR.orig.get(el);
-  const c=el.cloneNode(true); c.querySelectorAll('.gap').forEach(g=>g.replaceWith(' ___ ')); c.querySelectorAll('.trl').forEach(g=>g.remove());
-  const o={html:el.innerHTML,units:/[A-Za-zÄÖÜäöüß]{2}/.test(c.textContent)?trCut(c.textContent):[],cloze:el.classList.contains('cloze')}; TR.orig.set(el,o); return o;
+  const c=el.cloneNode(true); c.querySelectorAll('.gap').forEach(g=>g.replaceWith(' ___ ')); c.querySelectorAll('.trl,.sen,.lpen,.aen').forEach(g=>g.remove());
+  const pre=el.tagName==='PRE'?c.textContent.split('\n').map(trCut):null;
+  const o={html:el.innerHTML,pre,units:pre?pre.flat():/[A-Za-zÄÖÜäöüß]{2}/.test(c.textContent)?trCut(c.textContent):[],cloze:el.classList.contains('cloze')}; TR.orig.set(el,o); return o;
 }
 function trPaint(){
-  const box=$('#secbody'); if(!box)return; const L=TR.lang,k=L==='ml'?1:0; let miss=0;
+  const box=trBox(); if(!box)return; const L=TR.lang,k=L==='ml'?1:0; let miss=0;
   box.querySelectorAll(TRSEL).forEach(el=>{
     const o=trSource(el); if(!o.units.length)return;
     const r=o.units.map(u=>TRC[hash(u)]), ok=r.every(Boolean); if(!ok)miss++;
     const old=el.querySelector(':scope>.trl');
     if(o.cloze){ if(old)old.remove(); if(L!=='de'){const s=document.createElement('span');s.className='trl trc';s.lang=L;s.textContent=ok?r.map(x=>x[k]).join(' '):'⏳ …';el.appendChild(s);} return; }
     if(L==='de'||!ok){ if(old||el.lang){el.innerHTML=o.html;el.removeAttribute('lang');} el.classList.toggle('trwait',L!=='de'&&TR.busy); return; }
-    el.classList.remove('trwait'); el.lang=L; el.innerHTML=''; const s=document.createElement('span'); s.className='trl'; s.textContent=r.map(x=>x[k]).join(' '); el.appendChild(s);
+    el.classList.remove('trwait'); el.lang=L; el.innerHTML=''; const s=document.createElement('span'); s.className='trl'; s.textContent=o.pre?o.pre.map(u=>u.map(x=>TRC[hash(x)][k]).join(' ')).join('\n'):r.map(x=>x[k]).join(' '); el.appendChild(s);
   });
   document.querySelectorAll('[data-tr]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tr===L)));
   const st=$('#trStat'); if(st)st.innerHTML=L==='de'?'':TR.busy?'⏳ Translating … · വിവർത്തനം ചെയ്യുന്നു …':miss?`<button type="button" class="why-btn" data-trgo>↻ ${TR.fail?'AI stopped. Wait a minute, then tap here':'Continue'} · തുടരുക</button>`:'AI translation, can contain mistakes · AI വിവർത്തനം';
@@ -24225,7 +24227,7 @@ async function trChunk(part,run){
   }
 }
 async function trGo(){
-  const box=$('#secbody'); if(!box||TR.busy)return; const seen=new Set(),need=[];
+  const box=trBox(); if(!box||TR.busy)return; const seen=new Set(),need=[];
   box.querySelectorAll(TRSEL).forEach(el=>trSource(el).units.forEach(u=>{const h=hash(u);if(!TRC[h]&&!seen.has(h)){seen.add(h);need.push(u);}}));
   if(!need.length){trPaint();return;}
   const parts=[]; let c=[],n=0; need.forEach(u=>{ if(c.length&&(c.length>=14||n+u.length>1500)){parts.push(c);c=[];n=0;} c.push(u);n+=u.length; }); parts.push(c);
@@ -24287,9 +24289,10 @@ function renderSprechen(m){
   if(!SPRECHEN){ m.innerHTML='<p>Lädt …</p>'; return; }
   const L=SPRECHEN[T],i=spr.sel[T],x=L[i];
   const talk=x.dialog?x.dialog.map(([w,t])=>`<p><b>${w}:</b> ${esc(t)}</p>`).join(''):`<p>${esc(x.answer)}</p>`;
-  m.innerHTML=`<div style="--skill:${C}"><div class="subtabs">${['T1','T2','T3'].map(t=>`<button class="subtab ${t===T?'active':''}" data-spt="${t}">${TEILLABEL[t]}</button>`).join('')}</div>
+  m.innerHTML=`<div style="--skill:${C}" data-trbox><div class="subtabs">${['T1','T2','T3'].map(t=>`<button class="subtab ${t===T?'active':''}" data-spt="${t}">${TEILLABEL[t]}</button>`).join('')}</div>
    <div class="eyebrow">Mündlicher Ausdruck · ${TEILLABEL[T]}</div><h1 class="part">${M.t}</h1><div class="part-sub">${M.d}</div>
    ${pickerHTML(L.map(a=>a.title),i,L.map((a,k)=>`<button class="sp ${k===i?'active':''}" data-sps="${k}"><span class="spn">S${T[1]}-${k+1}</span><span class="spt">${esc(a.title)}</span></button>`).join(''),`S${T[1]}-${i+1} von ${L.length}`)}
+   ${trBar()}
    <div class="spk"><div class="eyebrow">Thema S${T[1]}-${i+1}</div><h2>${esc(x.title)}</h2>${x.text?`<p>${esc(x.text)}</p>`:''}
      ${x.points?`<h3>${T==='T1'?'Darüber kannst du sprechen':'Das müsst ihr klären'}</h3><ul>${x.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
      ${x.pro?`<div class="cols"><div class="pro"><h3>👍 Dafür</h3><ul>${x.pro.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div><div class="con"><h3>👎 Dagegen</h3><ul>${x.con.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></div>`:''}</div>
@@ -24320,6 +24323,7 @@ function renderSprechen(m){
     go.disabled=false; go.textContent='■ Fertig'; go.classList.add('recon'); clock.textContent=mmss(left);
     sprTimer=setInterval(()=>{left--;clock.textContent=mmss(Math.max(0,left));if(left<=0)finish();},1000);
   };
+  trInit('sprechen:'+T+':'+i);
 }
 function lastPlace(){ const k=Object.keys(progress).filter(k=>/^(lesen|sprach|hoeren):T\d:\d+$/.test(k)).sort((a,b)=>(progress[b].ts||0)-(progress[a].ts||0))[0]; if(!k)return null; const [s,t,i]=k.split(':'); const sets=BANK[s][t].sets; let n=+i; for(let j=1;j<=sets.length;j++){const c=(+i+j)%sets.length;if(!progress[`${s}:${t}:${c}`]){n=c;break;}} return {s,t,i:n,title:sets[n]?sets[n].title:''}; }
 /* ===================== install on the phone ===================== */
@@ -24463,12 +24467,11 @@ function renderSchreiben(m){
   const txt=schreiben.text[t.id]||'';
   const words=txt.trim()?txt.trim().split(/\s+/).length:0;
   const wc=words<S.meta.minWords?'low':(words>S.meta.maxWords?'high':'ok');
-  let h=`<div style="--skill:${C}">`;
+  let h=`<div style="--skill:${C}" data-trbox>`;
   h+=`<div class="eyebrow">${S.meta.eyebrow}</div><h1 class="part">${S.meta.title}</h1>
       <div class="instr"><div class="de">${S.meta.instrDE}</div><div class="en">${S.meta.instrEN}</div></div>`;
   h+=`<details class="guidebox"><summary>📐 Aufbau &amp; Wortzahl · structure &amp; word count</summary><div class="guide-in">`+S.meta.guide.map(g=>`<div class="grow"><span class="gk">${esc(g.k)}</span><span class="gv">${esc(g.de)}<span class="gen">${esc(g.en)}</span></span></div>`).join('')+`<div class="gnote">${esc(S.meta.guideNote)}</div></div></details>`;
-  h+=`<div class="pickhead"><span class="pickhead-t">Wähle ein Thema</span><span class="pickhead-c">${topics.length} Themen · choose a topic</span></div>`;
-  h+=`<div class="setpick">`+topics.map((x,j)=>`<button class="sp ${j===i?'active':''}" data-sset="${j}" style="--skill:${C}"><span class="spn">${j+1}</span><span class="spt">${esc(x.title)} · ${esc(x.type)}</span></button>`).join('')+`</div>`;
+  h+=pickerHTML(topics.map(x=>x.title+' · '+x.type),i,topics.map((x,j)=>`<button class="sp ${j===i?'active':''}" data-sset="${j}" style="--skill:${C}"><span class="spn">${j+1}</span><span class="spt">${esc(x.title)} · ${esc(x.type)}</span></button>`).join(''),`${i+1} von ${topics.length}`)+trBar();
   h+=`<div class="taskcard"><div class="task-badge">${esc(t.type)}</div>
       <div class="task-an">Schreiben Sie ${esc(t.an)}.</div>`;
   if(t.anzeige){ h+=`<div class="anzeige-box"><div class="ah">Anzeige · advertisement</div><div class="ade">${esc(t.anzeige)}</div>`+(t.anzeigeEN?`<div class="aen">${esc(t.anzeigeEN)}</div>`:'')+`</div>`; }
@@ -24508,6 +24511,7 @@ function renderSchreiben(m){
   h+=`</div>`;
   m.innerHTML=h;
   document.querySelectorAll('.sp[data-sset]').forEach(b=>b.addEventListener('click',()=>{schreiben.sel=+b.dataset.sset;schreiben.showModel=false;renderView();window.scrollTo({top:0,behavior:'smooth'});}));
+  m.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>{schreiben.sel=Math.max(0,Math.min(topics.length-1,i+ +b.dataset.step));schreiben.showModel=false;renderView();window.scrollTo({top:0});}));
   const ta=document.getElementById('schreibArea');
   if(ta)ta.addEventListener('input',()=>{schreiben.text[t.id]=ta.value;const w=ta.value.trim()?ta.value.trim().split(/\s+/).length:0;const el=document.querySelector('.wcount');if(el){el.firstChild.textContent=w+' Wörter ';el.className='wcount '+(w<S.meta.minWords?'low':(w>S.meta.maxWords?'high':'ok'));}});
   const mb=document.querySelector('[data-model]'); if(mb)mb.addEventListener('click',()=>{schreiben.showModel=!schreiben.showModel;renderView();});
@@ -24515,6 +24519,7 @@ function renderSchreiben(m){
   const ab=document.getElementById('aiBtn'); if(ab)ab.addEventListener('click',()=>aiCheck(t,(document.getElementById('schreibArea')||{}).value||''));
   document.querySelectorAll('[data-rub]').forEach(b=>b.addEventListener('click',()=>{schreiben.rub[b.dataset.rub]=+b.dataset.rval;renderView();}));
   const rr=document.querySelector('[data-rubreset]'); if(rr)rr.addEventListener('click',()=>{schreiben.rub={};renderView();});
+  trInit('schreiben:'+t.id);
 }
 
 /* ===================== EXAM ===================== */
