@@ -23789,7 +23789,9 @@ Object.keys(WHYC).forEach(k=>{const v=String(WHYC[k]);let bad=aiEmpty(v);
   if(bad)delete WHYC[k];});
 async function aiAsk(prompt,ok,tries=4){
   let err; for(let i=0;i<tries;i++){ if(i)await new Promise(r=>setTimeout(r,900*i));
-    try{const t=await aiOnce(prompt); if(!aiEmpty(t)&&(!ok||ok(t)))return t; err=new Error('empty answer');}catch(e){err=e;} }
+    try{const raw=await aiOnce(prompt+'\n\nWhen everything is complete, write one last line with only: END'), done=/(^|\n)[^\p{L}\n]*END[^\p{L}\n]*$/u.test(raw.trim());
+      const t=raw.replace(/(^|\n)[^\p{L}\n]*END[^\p{L}\n]*$/u,'').trim();
+      if(!aiEmpty(t)&&(done||i===tries-1)&&(!ok||ok(t,done)))return t; err=new Error('empty answer');}catch(e){err=e;} }
   throw err;
 }
 async function aiOnce(prompt){
@@ -24191,7 +24193,7 @@ document.addEventListener('input',e=>{ if(!e.target.matches('.picksearch'))retur
 const SPRPH={"Ich möchte Ihnen heute … vorstellen.": ["Today I would like to present … to you.", "ഇന്ന് ഞാൻ നിങ്ങൾക്ക് … പരിചയപ്പെടുത്താൻ ആഗ്രഹിക്കുന്നു."], "Mein Thema ist …": ["My topic is …", "എന്റെ വിഷയം … ആണ്."], "Besonders gut hat mir … gefallen, weil …": ["I especially liked … because …", "എനിക്ക് … പ്രത്യേകിച്ച് ഇഷ്ടപ്പെട്ടു, കാരണം …"], "Ich habe die Erfahrung gemacht, dass …": ["In my experience, …", "എന്റെ അനുഭവത്തിൽ …"], "Zusammenfassend kann ich sagen, dass …": ["To sum up, I can say that …", "ചുരുക്കിപ്പറഞ്ഞാൽ, …"], "Vielen Dank fürs Zuhören. Haben Sie Fragen?": ["Thank you for listening. Do you have any questions?", "കേട്ടതിന് നന്ദി. ചോദ്യങ്ങൾ ഉണ്ടോ?"], "Ich bin der Meinung, dass …": ["I think that …", "എന്റെ അഭിപ്രായത്തിൽ …"], "Meiner Erfahrung nach …": ["From my experience …", "എന്റെ അനുഭവം അനുസരിച്ച് …"], "Da gebe ich dir recht.": ["You are right about that.", "അതിൽ നീ പറഞ്ഞത് ശരിയാണ്."], "Das ist ein gutes Argument.": ["That is a good argument.", "അത് നല്ലൊരു വാദമാണ്."], "Da bin ich nicht ganz deiner Meinung.": ["I do not quite agree with you.", "എനിക്ക് അതിനോട് പൂർണ്ണമായി യോജിപ്പില്ല."], "Das mag sein, aber …": ["That may be true, but …", "അത് ശരിയായിരിക്കാം, പക്ഷേ …"], "Wie wäre es mit einem Kompromiss?": ["How about a compromise?", "ഒരു ഒത്തുതീർപ്പ് ആയാലോ?"], "Darauf können wir uns einigen.": ["We can agree on that.", "അതിൽ നമുക്ക് യോജിക്കാം."], "Ich schlage vor, dass …": ["I suggest that …", "ഞാൻ നിർദ്ദേശിക്കുന്നത് …"], "Wie wäre es, wenn wir …?": ["How about if we …?", "നമ്മൾ … ചെയ്താലോ?"], "Gute Idee!": ["Good idea!", "നല്ല ആശയം!"], "Das wäre möglich, aber …": ["That would be possible, but …", "അത് സാധ്യമാണ്, പക്ഷേ …"], "Ich kümmere mich um …": ["I will take care of …", "… ഞാൻ നോക്കിക്കോളാം."], "Könntest du … übernehmen?": ["Could you take on …?", "… നിനക്ക് ഏറ്റെടുക്കാമോ?"], "Also, wir treffen uns am …": ["So, we will meet on …", "അപ്പോൾ, നമ്മൾ … ന് കാണും."], "Dann haben wir alles besprochen.": ["Then we have discussed everything.", "അപ്പോൾ നമ്മൾ എല്ലാം സംസാരിച്ചു കഴിഞ്ഞു."]};
 const SPRTASK={"T1": ["Talk about the topic for about 1½ minutes. Then your partner asks you questions.", "ഈ വിഷയത്തെക്കുറിച്ച് ഏകദേശം ഒന്നര മിനിറ്റ് സംസാരിക്കുക. അതിനുശേഷം പങ്കാളി ചോദ്യങ്ങൾ ചോദിക്കും."], "T2": ["Read the text. Say briefly what it is about, give your opinion and discuss for about 5 minutes.", "ടെക്സ്റ്റ് വായിക്കുക. അത് എന്തിനെക്കുറിച്ചാണെന്ന് ചുരുക്കിപ്പറയുക, നിങ്ങളുടെ അഭിപ്രായം പറയുക, ഏകദേശം 5 മിനിറ്റ് ചർച്ച ചെയ്യുക."], "T3": ["Plan something together for about 5 minutes. Make suggestions, react to each other and agree.", "ഏകദേശം 5 മിനിറ്റ് ഒരുമിച്ച് ഒരു കാര്യം ആസൂത്രണം ചെയ്യുക. നിർദ്ദേശങ്ങൾ നൽകുക, പരസ്പരം മറുപടി പറയുക, ഒരു തീരുമാനത്തിൽ എത്തുക."]};
 /* ===================== language tabs: Deutsch | English | മലയാളം for texts, questions and answers ===================== */
-let TRC={}; try{TRC=JSON.parse(localStorage.getItem('telcb2_tr')||'{}')||{};}catch(e){TRC={};}
+let TRC={}; try{localStorage.removeItem('telcb2_tr');TRC=JSON.parse(localStorage.getItem('telcb2_tr2')||'{}')||{};}catch(e){TRC={};}
 Object.keys(TRC).forEach(k=>{if(!mlOK(TRC[k][1]))delete TRC[k];});
 const TR={lang:'de',set:'',busy:false,run:0,orig:new Map(),fail:false};
 const TRSEL='.hbank .h>span,.ptext,.passage>h3,.passage>p:not(.cloze),.cloze,.info h4,.info p,.qstem,.opt .t,.hoer-script:not(.codehelp) p,.spk:not(.full) h2,.spk:not(.full) p:not(.hint),.spk:not(.full) li:not(:has(.phr)),.ade,.task-an,.task-sit,.lp-list li,.modeltext,.redvals span,.tips li';
@@ -24221,17 +24223,23 @@ function trPaint(){
   const st=$('#trStat'); if(st)st.innerHTML=L==='de'?'':TR.busy?'⏳ Translating … · വിവർത്തനം ചെയ്യുന്നു …':miss?`<button type="button" class="why-btn" data-trgo>↻ ${TR.fail?'AI stopped. Wait a minute, then tap here':'Continue'} · തുടരുക</button>`:'AI translation, can contain mistakes · AI വിവർത്തനം';
   return miss;
 }
-async function trChunk(part,run){
+/* a line is good when it is in Malayalam letters and has no stray foreign words */
+const trGood=(u,ml)=>mlOK(ml)&&(ml.match(/(?<![\p{L}])\p{Script=Latin}{4,}/gu)||[]).every(w=>/^\p{Lu}/u.test(w)||u.toLowerCase().includes(w.toLowerCase()));
+async function trChunk(part,run,tries=0){
   if(!part.length||run!==TR.run)return;
+  let got=0, rest=part, err=new Error('no answer');
   try{
-    const t=await aiAsk('Translate each numbered line from a German B2 exam into simple English and simple, natural Malayalam (in Malayalam letters like മലയാളം, never in Latin letters). Translate every line completely, do not explain, do not give answers. If a line has a gap "___", translate the meaning of the whole sentence naturally without the gap.\n\n'+part.map((u,i)=>(i+1)+'. '+u).join('\n')+'\n\nDo not use markdown, no introduction. One line per number, exactly in this format:\nnumber | English | Malayalam',
-      x=>{const r=tableRows(x).map(y=>parseInt(y[0]));return part.every((_,i)=>r.includes(i+1))&&(part.length<2||mlRows(x));},part.length>1?2:4);
-    tableRows(t).forEach(r=>{const u=part[parseInt(r[0])-1]; if(u&&r[1]&&r[2])TRC[hash(u)]=[r[1],r.slice(2).join(' ')];});
-    try{localStorage.setItem('telcb2_tr',JSON.stringify(TRC));}catch(x){}
-    if(run===TR.run)trPaint();
-  }catch(e){
-    if(part.length<2)throw e; const m=part.length>>1; await trChunk(part.slice(0,m),run); await trChunk(part.slice(m),run);
-  }
+    const raw=await aiOnce('Translate each numbered line from a German B2 exam into simple English and simple, natural Malayalam (in Malayalam letters like മലയാളം, never in Latin letters). Translate every line completely, do not explain, do not give answers. If a line has a gap "___", translate the meaning of the whole sentence naturally without the gap.\n\n'+part.map((u,i)=>(i+1)+'. '+u).join('\n')+'\n\nDo not use markdown, no introduction. One line per number, exactly in this format:\nnumber | English | Malayalam\nWhen all lines are done, write one last line with only: END');
+    const rows=tableRows(raw); if(!/(^|\n)\W*END\W*$/.test(raw.trim()))rows.pop(); /* cut off: the last line is not complete */
+    const ok=new Set();
+    rows.forEach(r=>{const i=parseInt(r[0])-1,u=part[i],ml=r.slice(2).join(' '); if(u&&r[1]&&ml&&(trGood(u,ml)||(tries>1&&mlOK(ml)))){TRC[hash(u)]=[r[1],ml];ok.add(i);}});
+    got=ok.size; rest=part.filter((_,i)=>!ok.has(i));
+    if(got){try{localStorage.setItem('telcb2_tr2',JSON.stringify(TRC));}catch(x){} if(run===TR.run)trPaint();}
+  }catch(e){err=e;}
+  if(!rest.length)return;
+  if(rest.length>1&&!got){const m=rest.length>>1; await new Promise(r=>setTimeout(r,600)); await trChunk(rest.slice(0,m),run); await trChunk(rest.slice(m),run); return;}
+  if(rest.length<2&&tries>=4)throw err;
+  await new Promise(r=>setTimeout(r,500*(tries+1))); await trChunk(rest,run,tries+1);
 }
 async function trGo(){
   const box=trBox(); if(!box||TR.busy)return; const seen=new Set(),need=[];
