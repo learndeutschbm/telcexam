@@ -98,6 +98,61 @@
    ],
    "answer": "Ich möchte über eine Erfahrung sprechen, die mein Leben verändert hat, nämlich meinen Umzug nach Deutschland. Vor vier Jahren bin ich mit zwei Koffern in Frankfurt angekommen. Ich kannte niemanden, und mein Deutsch war noch sehr schwach. In den ersten Wochen war ich oft traurig und hatte Heimweh. Dann habe ich einen Sprachkurs begonnen und dort Freunde gefunden, denen es genauso ging. Schritt für Schritt wurde ich selbstständiger. Heute gehe ich allein zu Behörden und helfe sogar anderen dabei. Ich habe daraus gelernt, dass man viel mehr schaffen kann, als man denkt. Diese Zeit war schwer, aber ich würde es wieder tun.",
    "src": "audio/sp1_8.mp3"
+  },
+  {
+   "title": "Ein Theaterstück oder Museumsbesuch",
+   "points": [
+    "Was, wann, mit wem?",
+    "Was haben Sie gesehen?",
+    "Was hat Sie überrascht?",
+    "Ihre Meinung zu Kultur"
+   ],
+   "answer": "Ich möchte von einem Museumsbesuch erzählen. Im Herbst war ich mit meinem Deutschkurs in einem Technikmuseum. Ehrlich gesagt hatte ich mich darauf gar nicht gefreut, weil ich Museen eher langweilig finde. Dort durfte man aber fast alles anfassen und selbst ausprobieren. Besonders beeindruckt hat mich ein altes Flugzeug, in das man einsteigen konnte. Überrascht war ich auch, dass der Eintritt für Lernende so günstig war. Seitdem sehe ich Museen mit anderen Augen. Meiner Meinung nach sollten Schulklassen viel öfter solche Ausflüge machen, denn was man selbst erlebt, vergisst man nicht so schnell.",
+   "src": "audio/sp1_9.mp3"
+  },
+  {
+   "title": "Mein erster Tag in Deutschland",
+   "points": [
+    "Wann und wo?",
+    "Erster Eindruck",
+    "Was war anders als erwartet?",
+    "Wie denken Sie heute darüber?"
+   ],
+   "answer": "Mein Thema ist mein erster Tag in Deutschland. Ich kam im Januar an, und es war eiskalt. Ich trug nur eine dünne Jacke, weil ich mir solche Temperaturen nicht vorstellen konnte. Am Bahnhof wollte ich eine Fahrkarte kaufen, aber ich verstand den Automaten nicht. Eine ältere Dame hat mir geholfen und mich sogar bis zum richtigen Gleis begleitet. Man hatte mir erzählt, die Deutschen seien unfreundlich, doch ich habe gleich das Gegenteil erlebt. Was mich gewundert hat, war die Stille auf den Straßen am Sonntag. Heute lache ich über diesen Tag, und eine warme Jacke habe ich längst.",
+   "src": "audio/sp1_10.mp3"
+  },
+  {
+   "title": "Mein Hobby",
+   "points": [
+    "Was machen Sie gern?",
+    "Seit wann und warum?",
+    "Was braucht man dafür?",
+    "Warum empfehlen Sie es?"
+   ],
+   "answer": "Heute stelle ich Ihnen mein Hobby vor, das Kochen. Früher hat meine Mutter alles gemacht, und ich konnte nicht einmal Reis kochen. Als ich allein wohnte, blieb mir nichts anderes übrig, als es zu lernen. Am Anfang ist vieles angebrannt, aber nach und nach wurde ich besser. Inzwischen lade ich einmal im Monat Freunde ein, und jeder bringt ein Rezept aus seinem Land mit. Man braucht dafür keine teure Küche, sondern nur gute Zutaten und etwas Geduld. Ich empfehle dieses Hobby, weil man dabei Geld spart, gesünder isst und viele nette Menschen kennenlernt.",
+   "src": "audio/sp1_11.mp3"
+  },
+  {
+   "title": "Eine Feier, die ich nicht vergesse",
+   "points": [
+    "Anlass, Ort, Gäste",
+    "Was ist passiert?",
+    "Der schönste Moment",
+    "Was macht eine gute Feier aus?"
+   ],
+   "answer": "Ich möchte über die Hochzeit meiner Cousine sprechen. Sie fand vor drei Jahren in unserem Dorf statt, und es kamen fast vierhundert Gäste. Kurz vor dem Essen fiel plötzlich der Strom aus. Alle waren aufgeregt, aber dann holten die Nachbarn Kerzen und Laternen. Auf einmal sah alles viel schöner aus als vorher. Der schönste Moment war, als mein Großvater mit seinen achtzig Jahren zu tanzen begann. Für mich hat dieser Abend gezeigt, dass eine Feier nicht perfekt sein muss. Wichtig ist, dass die richtigen Menschen dabei sind und dass man auch über Pannen lachen kann.",
+   "src": "audio/sp1_12.mp3"
+  },
+  {
+   "title": "Meine Erfahrungen mit dem Deutschlernen",
+   "points": [
+    "Seit wann und warum?",
+    "Was fällt Ihnen leicht oder schwer?",
+    "Welche Methoden helfen?",
+    "Tipps für andere"
+   ],
+   "answer": "Ich spreche über meine Erfahrungen mit dem Deutschlernen. Angefangen habe ich vor drei Jahren, weil ich in Deutschland arbeiten wollte. Die Aussprache fiel mir leicht, aber die Artikel bringen mich bis heute zur Verzweiflung. Geholfen hat mir vor allem, jeden Tag ein bisschen zu lernen und nicht nur am Wochenende. Außerdem höre ich auf dem Weg zur Arbeit Nachrichten und schreibe neue Wörter immer mit einem Beispielsatz auf. Mein wichtigster Tipp ist, von Anfang an zu sprechen, auch wenn man Fehler macht. Fehler gehören dazu, und die meisten Menschen freuen sich, wenn man es versucht.",
+   "src": "audio/sp1_13.mp3"
   }
  ],
  "T2": [
@@ -470,6 +525,380 @@
     ]
    ],
    "src": "audio/sp2_9.mp3"
+  },
+  {
+   "title": "Tempolimit auf Autobahnen",
+   "text": "Auf vielen deutschen Autobahnen darf man so schnell fahren, wie man möchte. Umweltverbände fordern ein Limit von hundertdreißig Kilometern pro Stunde, weil es Benzin spart und Unfälle verhindert. Gegner meinen, die Autobahnen seien sicher, und jeder solle selbst entscheiden.",
+   "pro": [
+    "weniger schwere Unfälle",
+    "besser für das Klima",
+    "ruhigerer Verkehr"
+   ],
+   "con": [
+    "persönliche Freiheit",
+    "längere Fahrzeiten",
+    "moderne Autos sind sicher"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich bin eindeutig für ein Tempolimit. In fast allen anderen Ländern gibt es das schon."
+    ],
+    [
+     "B",
+     "Aber die deutschen Autobahnen gehören doch zu den sicheren Straßen. Warum soll man das ändern?"
+    ],
+    [
+     "A",
+     "Weil bei hohem Tempo jeder Fehler gefährlich wird. Außerdem verbraucht man viel mehr Benzin."
+    ],
+    [
+     "B",
+     "Das mit dem Benzin stimmt. Nachts, wenn die Straße leer ist, würde ich trotzdem gern schneller fahren."
+    ],
+    [
+     "A",
+     "Dann wäre ein Limit am Tag vielleicht ein Kompromiss."
+    ]
+   ],
+   "src": "audio/sp2_10.mp3"
+  },
+  {
+   "title": "Vegetarisches Essen in der Kantine",
+   "text": "Eine Firma möchte in ihrer Kantine an zwei Tagen pro Woche nur noch Gerichte ohne Fleisch anbieten. Die Leitung nennt Gesundheit und Umwelt als Gründe. Manche Beschäftigte sind begeistert, andere fühlen sich bevormundet.",
+   "pro": [
+    "gesünder",
+    "gut für Umwelt und Tiere",
+    "neue Gerichte kennenlernen"
+   ],
+   "con": [
+    "jeder soll selbst entscheiden",
+    "manche werden nicht satt",
+    "Kantine verliert Gäste"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Zwei Tage ohne Fleisch finde ich völlig in Ordnung. Man kann ja zu Hause Fleisch essen."
+    ],
+    [
+     "B",
+     "Mich stört, dass jemand anders für mich entscheidet. Ich möchte die Wahl haben."
+    ],
+    [
+     "A",
+     "Das verstehe ich. Aber viele probieren etwas Neues erst, wenn es nichts anderes gibt."
+    ],
+    [
+     "B",
+     "Man könnte die vegetarischen Gerichte auch einfach billiger machen."
+    ],
+    [
+     "A",
+     "Gute Idee! So hätte jeder die Wahl und trotzdem einen Grund, es zu versuchen."
+    ]
+   ],
+   "src": "audio/sp2_11.mp3"
+  },
+  {
+   "title": "Schuluniformen",
+   "text": "In vielen Ländern sind Schuluniformen normal, in Deutschland dagegen selten. Befürworter sagen, dass Kinder ohne teure Marken weniger gemobbt werden. Gegner finden, dass Kleidung ein Teil der Persönlichkeit ist und Mobbing andere Ursachen hat.",
+   "pro": [
+    "weniger Druck durch Marken",
+    "morgens keine Diskussion",
+    "Gefühl der Gemeinschaft"
+   ],
+   "con": [
+    "keine Individualität",
+    "zusätzliche Kosten",
+    "löst das Mobbing nicht"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich musste in der Schule eine Uniform tragen und fand das eigentlich praktisch."
+    ],
+    [
+     "B",
+     "Wirklich? Ich hätte mich darin nicht wohlgefühlt. Kleidung zeigt doch, wer man ist."
+    ],
+    [
+     "A",
+     "Schon, aber arme Kinder fallen dann nicht so auf."
+    ],
+    [
+     "B",
+     "Sie fallen vielleicht durch andere Dinge auf, zum Beispiel durch ihr Handy."
+    ],
+    [
+     "A",
+     "Da hast du recht. Vielleicht genügt ein gemeinsames T-Shirt für Ausflüge und Feste."
+    ]
+   ],
+   "src": "audio/sp2_12.mp3"
+  },
+  {
+   "title": "Bargeld abschaffen?",
+   "text": "Immer mehr Menschen bezahlen mit Karte oder Handy. Einige Geschäfte nehmen gar kein Bargeld mehr an. Das geht schnell und ist hygienisch. Kritiker sorgen sich um den Datenschutz und um Menschen, die mit der Technik nicht zurechtkommen.",
+   "pro": [
+    "schnell und bequem",
+    "weniger Diebstahl",
+    "kein Wechselgeld"
+   ],
+   "con": [
+    "jeder Einkauf wird gespeichert",
+    "schwierig für ältere Menschen",
+    "Problem bei Stromausfall"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich habe fast nie Bargeld dabei. Mit dem Handy geht alles schneller."
+    ],
+    [
+     "B",
+     "Und wenn der Akku leer ist? Außerdem möchte ich nicht, dass man jeden Einkauf nachverfolgen kann."
+    ],
+    [
+     "A",
+     "Das ist ein wichtiger Einwand. Daran denkt man im Alltag kaum."
+    ],
+    [
+     "B",
+     "Meine Großmutter bezahlt nur bar. Für sie wäre das ein großes Problem."
+    ],
+    [
+     "A",
+     "Dann sollte man beides behalten, damit jeder wählen kann."
+    ]
+   ],
+   "src": "audio/sp2_13.mp3"
+  },
+  {
+   "title": "Haustiere in der Mietwohnung",
+   "text": "Hunde und Katzen tun vielen Menschen gut, besonders wenn sie allein leben. Vermieter fürchten jedoch Schäden, und Nachbarn klagen über Lärm. Deshalb gibt es in Mietshäusern immer wieder Streit.",
+   "pro": [
+    "gut gegen Einsamkeit",
+    "Bewegung an der frischen Luft",
+    "Kinder lernen Verantwortung"
+   ],
+   "con": [
+    "Lärm und Schmutz",
+    "Allergien der Nachbarn",
+    "Tiere brauchen Platz und Zeit"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich finde, jeder sollte ein Haustier halten dürfen. Gerade für alte Menschen ist es ein Freund."
+    ],
+    [
+     "B",
+     "Eine Katze stört niemanden. Aber ein großer Hund in einer kleinen Wohnung ist auch für das Tier nicht gut."
+    ],
+    [
+     "A",
+     "Das stimmt. Es kommt auf das Tier und die Wohnung an."
+    ],
+    [
+     "B",
+     "Und auf die Nachbarn. Meine haben einen Hund, der stundenlang bellt."
+    ],
+    [
+     "A",
+     "Man sollte also vorher mit allen im Haus sprechen und klare Regeln vereinbaren."
+    ]
+   ],
+   "src": "audio/sp2_14.mp3"
+  },
+  {
+   "title": "Gratis Bus und Bahn",
+   "text": "Einige Städte haben den Nahverkehr kostenlos gemacht, damit mehr Leute ihr Auto stehen lassen. Dadurch wird die Luft besser. Fachleute weisen aber darauf hin, dass Busse und Bahnen dann voller werden und das Geld für neue Linien fehlt.",
+   "pro": [
+    "weniger Autos",
+    "hilft Menschen mit wenig Geld",
+    "keine Fahrkarten nötig"
+   ],
+   "con": [
+    "kostet viel Steuergeld",
+    "überfüllte Busse",
+    "auf dem Land fährt trotzdem nichts"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Kostenlose Busse wären toll. Viele würden dann auf das Auto verzichten."
+    ],
+    [
+     "B",
+     "Vielleicht. Aber wer bezahlt das? Am Ende sind es doch unsere Steuern."
+    ],
+    [
+     "A",
+     "Straßen kosten den Staat auch viel Geld, und da fragt niemand."
+    ],
+    [
+     "B",
+     "Guter Punkt. Mir wäre trotzdem wichtiger, dass der Bus öfter kommt."
+    ],
+    [
+     "A",
+     "Dann lieber billige Tickets und mehr Verbindungen, oder?"
+    ],
+    [
+     "B",
+     "Ja, das wäre für mich die beste Lösung."
+    ]
+   ],
+   "src": "audio/sp2_15.mp3"
+  },
+  {
+   "title": "Kinder und soziale Medien",
+   "text": "Schon Zehnjährige nutzen soziale Medien, obwohl sie dafür zu jung sind. Einige Politiker fordern ein Verbot bis sechzehn. Eltern sind geteilter Meinung: Die einen sind erleichtert, die anderen halten Aufklärung für wirksamer als Verbote.",
+   "pro": [
+    "Schutz vor Mobbing",
+    "mehr Schlaf und Bewegung",
+    "Eltern werden unterstützt"
+   ],
+   "con": [
+    "Verbote werden umgangen",
+    "Kontakt zu Freunden",
+    "besser den Umgang lernen"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich bin für ein Verbot bis sechzehn. Kinder können die Gefahren noch nicht einschätzen."
+    ],
+    [
+     "B",
+     "Aber sie werden einen Weg finden, es trotzdem zu benutzen. Dann sprechen sie nicht mehr mit den Eltern darüber."
+    ],
+    [
+     "A",
+     "Diese Gefahr sehe ich auch. Trotzdem hilft eine klare Regel vielen Familien."
+    ],
+    [
+     "B",
+     "Ich würde lieber die Zeit begrenzen und in der Schule darüber reden."
+    ],
+    [
+     "A",
+     "Beides zusammen wäre sinnvoll: feste Zeiten und gute Aufklärung."
+    ]
+   ],
+   "src": "audio/sp2_16.mp3"
+  },
+  {
+   "title": "Leben auf dem Land oder in der Stadt",
+   "text": "Hohe Mieten treiben viele Familien aus der Stadt aufs Land. Dort finden sie Ruhe und Platz, müssen aber lange zur Arbeit fahren. Manche kehren nach einigen Jahren enttäuscht zurück, weil Ärzte, Schulen und Freunde zu weit weg sind.",
+   "pro": [
+    "Natur und Ruhe",
+    "günstigere Wohnungen",
+    "man kennt die Nachbarn"
+   ],
+   "con": [
+    "weite Wege, Auto nötig",
+    "wenige Ärzte und Geschäfte",
+    "weniger Kultur"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich träume von einem Haus auf dem Land mit einem großen Garten."
+    ],
+    [
+     "B",
+     "Klingt romantisch, aber ohne Auto kommst du dort nicht einmal zum Supermarkt."
+    ],
+    [
+     "A",
+     "Das ist wahr. Dafür könnten meine Kinder draußen spielen."
+    ],
+    [
+     "B",
+     "In der Stadt gibt es auch Parks. Und wenn man krank ist, ist der Arzt um die Ecke."
+    ],
+    [
+     "A",
+     "Vielleicht wäre ein kleiner Ort in der Nähe einer Stadt ideal."
+    ]
+   ],
+   "src": "audio/sp2_17.mp3"
+  },
+  {
+   "title": "Arbeiten mit siebenundsechzig und länger",
+   "text": "Weil die Menschen älter werden, sollen sie auch länger arbeiten. So könnten die Renten bezahlt werden. Wer im Büro sitzt, kann sich das vielleicht vorstellen. Dachdecker und Pflegekräfte sind dagegen oft schon mit sechzig am Ende ihrer Kräfte.",
+   "pro": [
+    "Renten werden finanziert",
+    "Erfahrung bleibt im Betrieb",
+    "viele sind noch fit"
+   ],
+   "con": [
+    "zu anstrengend in manchen Berufen",
+    "weniger Zeit für Enkel und Hobbys",
+    "Platz für Jüngere"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Mein Vater arbeitet mit achtundsechzig noch und ist glücklich damit."
+    ],
+    [
+     "B",
+     "Was macht er denn beruflich? In der Pflege wäre das kaum möglich."
+    ],
+    [
+     "A",
+     "Er ist Buchhalter. Du hast recht, das kann man nicht vergleichen."
+    ],
+    [
+     "B",
+     "Deshalb finde ich eine Regel für alle ungerecht. Es sollte vom Beruf abhängen."
+    ],
+    [
+     "A",
+     "Oder jeder entscheidet freiwillig, und wer länger arbeitet, bekommt deutlich mehr Rente."
+    ]
+   ],
+   "src": "audio/sp2_18.mp3"
+  },
+  {
+   "title": "Billige Kleidung",
+   "text": "T-Shirts für drei Euro, jede Woche neue Mode: Billigketten sind beliebt. Oft werden die Sachen nur wenige Male getragen und dann weggeworfen. Hinter den niedrigen Preisen stehen schlechte Löhne und Umweltschäden. Doch nicht jeder kann sich teure Mode leisten.",
+   "pro": [
+    "auch für kleine Einkommen",
+    "große Auswahl",
+    "Kinder wachsen schnell"
+   ],
+   "con": [
+    "schlechte Arbeitsbedingungen",
+    "viel Müll",
+    "geringe Qualität"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ich kaufe oft billige Kleidung, weil ich nicht viel verdiene. Ist das falsch?"
+    ],
+    [
+     "B",
+     "Nein, das verstehe ich. Aber denk an die Menschen, die sie nähen. Sie verdienen fast nichts."
+    ],
+    [
+     "A",
+     "Ist teure Kleidung denn immer fair hergestellt?"
+    ],
+    [
+     "B",
+     "Leider nicht. Ich kaufe deshalb viel gebraucht, das ist günstig und gut für die Umwelt."
+    ],
+    [
+     "A",
+     "Das könnte ich auch einmal probieren. Kennst du einen guten Laden?"
+    ]
+   ],
+   "src": "audio/sp2_19.mp3"
   }
  ],
  "T3": [
@@ -808,6 +1237,342 @@
     ]
    ],
    "src": "audio/sp3_7.mp3"
+  },
+  {
+   "title": "Eine Willkommensparty für Austauschschüler",
+   "text": "Zwanzig Austauschschüler kommen für zwei Wochen in Ihre Stadt. Sie sollen den ersten Abend planen.",
+   "points": [
+    "Ort und Uhrzeit",
+    "Essen für alle, auch vegetarisch",
+    "Kennenlernspiele",
+    "Musik",
+    "Sprachprobleme"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Die Austauschschüler kommen am Montag. Wo könnten wir den ersten Abend verbringen?"
+    ],
+    [
+     "B",
+     "Wie wäre es mit dem Jugendzentrum? Das ist groß und kostet nichts."
+    ],
+    [
+     "A",
+     "Sehr gut. Beim Essen müssen wir daran denken, dass manche kein Fleisch essen."
+    ],
+    [
+     "B",
+     "Dann machen wir Pizza mit verschiedenen Belägen. Und wie kommen die Jugendlichen ins Gespräch?"
+    ],
+    [
+     "A",
+     "Mit einem Spiel, bei dem man nicht viel sprechen muss, zum Beispiel einem Bilderquiz."
+    ],
+    [
+     "B",
+     "Super, das bereite ich vor. Kümmerst du dich um die Musik?"
+    ],
+    [
+     "A",
+     "Mache ich. Um zehn Uhr sollten wir aber Schluss machen, denn alle sind müde."
+    ]
+   ],
+   "src": "audio/sp3_8.mp3"
+  },
+  {
+   "title": "Ein Flohmarkt für einen guten Zweck",
+   "text": "Sie möchten einen Flohmarkt organisieren und das Geld einem Kinderheim spenden.",
+   "points": [
+    "Ort und Genehmigung",
+    "Sachen sammeln",
+    "Preise",
+    "Helfer",
+    "Werbung"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ein Flohmarkt für das Kinderheim, das finde ich eine schöne Idee. Wo sollen wir anfangen?"
+    ],
+    [
+     "B",
+     "Wir brauchen zuerst einen Ort. Vielleicht dürfen wir den Schulhof benutzen."
+    ],
+    [
+     "A",
+     "Ich frage die Direktorin. Woher bekommen wir die Sachen?"
+    ],
+    [
+     "B",
+     "Wir könnten Freunde und Nachbarn bitten, Bücher, Spielzeug und Kleidung zu bringen."
+    ],
+    [
+     "A",
+     "Und die Preise? Ich würde alles für ein bis fünf Euro verkaufen."
+    ],
+    [
+     "B",
+     "Einverstanden. Dazu verkaufen wir Kaffee und Kuchen, das bringt zusätzliches Geld."
+    ],
+    [
+     "A",
+     "Dann backe ich zwei Kuchen, und du machst Werbung im Internet."
+    ]
+   ],
+   "src": "audio/sp3_9.mp3"
+  },
+  {
+   "title": "Eine Reise nach Berlin",
+   "text": "Sie haben zusammen ein Wochenende in Berlin gewonnen. Planen Sie die zwei Tage.",
+   "points": [
+    "Anreise",
+    "Hotel ist bezahlt",
+    "Sehenswürdigkeiten",
+    "Abendprogramm",
+    "Geld"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Ein Wochenende in Berlin! Was möchtest du unbedingt sehen?"
+    ],
+    [
+     "B",
+     "Auf jeden Fall das Brandenburger Tor und die Museumsinsel. Und du?"
+    ],
+    [
+     "A",
+     "Mich interessiert die Geschichte der Mauer. Es gibt dort eine Gedenkstätte."
+    ],
+    [
+     "B",
+     "Dann machen wir das am Samstagvormittag und gehen am Nachmittag ins Museum."
+    ],
+    [
+     "A",
+     "Gut. Und abends? Ich hätte Lust auf ein Konzert."
+    ],
+    [
+     "B",
+     "Gern, aber es darf nicht zu teuer sein. Ich schaue nach günstigen Karten."
+    ],
+    [
+     "A",
+     "Und ich buche den Zug. Wenn wir früh reservieren, sparen wir viel."
+    ]
+   ],
+   "src": "audio/sp3_10.mp3"
+  },
+  {
+   "title": "Hilfe für einen kranken Nachbarn",
+   "text": "Ihr alter Nachbar kommt aus dem Krankenhaus und kann sich sechs Wochen lang kaum bewegen. Organisieren Sie Hilfe.",
+   "points": [
+    "Einkaufen",
+    "Kochen",
+    "Arzttermine",
+    "Besuch und Unterhaltung",
+    "Wer hilft an welchem Tag?"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Herr Wolf kommt morgen nach Hause. Allein schafft er das nicht. Wie können wir ihm helfen?"
+    ],
+    [
+     "B",
+     "Ich könnte zweimal pro Woche für ihn einkaufen, das liegt auf meinem Weg."
+    ],
+    [
+     "A",
+     "Prima. Beim Kochen wechseln wir uns am besten mit den anderen Nachbarn ab."
+    ],
+    [
+     "B",
+     "Gute Idee. Ich hänge im Flur eine Liste auf, in die sich jeder eintragen kann."
+    ],
+    [
+     "A",
+     "Er muss auch zum Arzt. Ich habe ein Auto und kann ihn fahren."
+    ],
+    [
+     "B",
+     "Und damit er sich nicht langweilt, spiele ich sonntags mit ihm Schach."
+    ],
+    [
+     "A",
+     "Er wird sich freuen. Wir sollten ihn aber fragen, was er selbst möchte."
+    ]
+   ],
+   "src": "audio/sp3_11.mp3"
+  },
+  {
+   "title": "Ein Sportfest in der Schule",
+   "text": "Ihre Sprachschule möchte im Sommer ein Sportfest veranstalten. Planen Sie es gemeinsam.",
+   "points": [
+    "Termin und Ort",
+    "Sportarten für alle",
+    "Getränke, Erste Hilfe",
+    "Preise für die Sieger",
+    "Plan bei schlechtem Wetter"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Wir planen das Sportfest. Welche Sportarten schlägst du vor?"
+    ],
+    [
+     "B",
+     "Nicht nur Fußball. Es sollte auch etwas für Leute geben, die nicht so sportlich sind."
+    ],
+    [
+     "A",
+     "Stimmt. Wie wäre es mit Tischtennis und einem lustigen Staffellauf?"
+    ],
+    [
+     "B",
+     "Klingt gut. Wir dürfen Wasser und einen Verbandskasten nicht vergessen."
+    ],
+    [
+     "A",
+     "Darum kümmere ich mich. Was bekommen die Gewinner?"
+    ],
+    [
+     "B",
+     "Kleine Preise, vielleicht Bücher oder Kinogutscheine."
+    ],
+    [
+     "A",
+     "Und wenn es regnet, gehen wir in die Halle. Ich frage nach, ob sie frei ist."
+    ]
+   ],
+   "src": "audio/sp3_12.mp3"
+  },
+  {
+   "title": "Eine Sprachlerngruppe gründen",
+   "text": "Sie möchten sich gemeinsam auf die B2-Prüfung vorbereiten und eine Lerngruppe gründen.",
+   "points": [
+    "Wie oft und wo?",
+    "Wie viele Personen?",
+    "Material",
+    "Wer bereitet was vor?",
+    "Motivation"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Die Prüfung ist in acht Wochen. Wollen wir zusammen eine Lerngruppe gründen?"
+    ],
+    [
+     "B",
+     "Ja, allein fehlt mir oft die Motivation. Wie oft sollten wir uns treffen?"
+    ],
+    [
+     "A",
+     "Ich würde sagen, zweimal pro Woche, dienstags und freitags, in der Bibliothek."
+    ],
+    [
+     "B",
+     "Das passt mir. Mehr als fünf Leute sollten es aber nicht sein, sonst spricht jeder zu wenig."
+    ],
+    [
+     "A",
+     "Einverstanden. Jeder könnte abwechselnd ein Thema vorbereiten."
+    ],
+    [
+     "B",
+     "Und einmal in der Woche simulieren wir die mündliche Prüfung mit Uhr."
+    ],
+    [
+     "A",
+     "Perfekt. Nach der Prüfung gehen wir dann alle zusammen essen!"
+    ]
+   ],
+   "src": "audio/sp3_13.mp3"
+  },
+  {
+   "title": "Ein gemeinsames Essen aus aller Welt",
+   "text": "In Ihrem Wohnhaus leben Menschen aus vielen Ländern. Sie möchten ein internationales Essen organisieren.",
+   "points": [
+    "Einladung",
+    "Wer kocht was?",
+    "Allergien, Religion",
+    "Raum und Geschirr",
+    "Musik und Aufräumen"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Bei uns im Haus wohnen Leute aus neun Ländern. Wir könnten ein internationales Essen machen."
+    ],
+    [
+     "B",
+     "Tolle Idee! Jeder bringt ein Gericht aus seiner Heimat mit."
+    ],
+    [
+     "A",
+     "Wir sollten vorher fragen, wer etwas nicht essen darf, zum Beispiel wegen einer Allergie."
+    ],
+    [
+     "B",
+     "Genau. Am besten schreiben wir kleine Schilder mit den Zutaten."
+    ],
+    [
+     "A",
+     "Und wo feiern wir? Im Keller gibt es einen großen Raum."
+    ],
+    [
+     "B",
+     "Den müssten wir aber vorher putzen. Ich frage den Hausmeister nach dem Schlüssel."
+    ],
+    [
+     "A",
+     "Dann bringe ich Teller und Gläser mit, und aufräumen müssen am Ende alle."
+    ]
+   ],
+   "src": "audio/sp3_14.mp3"
+  },
+  {
+   "title": "Müll sammeln im Stadtpark",
+   "text": "Der Park in Ihrer Nähe ist sehr schmutzig. Sie möchten mit anderen eine Aufräumaktion starten.",
+   "points": [
+    "Termin",
+    "Stadt informieren",
+    "Handschuhe und Müllsäcke",
+    "Leute gewinnen",
+    "Belohnung für die Helfer"
+   ],
+   "dialog": [
+    [
+     "A",
+     "Hast du gesehen, wie der Park aussieht? Überall liegt Müll!"
+    ],
+    [
+     "B",
+     "Ja, schrecklich. Lass uns eine Aktion organisieren, bei der alle beim Aufräumen helfen."
+    ],
+    [
+     "A",
+     "Da mache ich mit. Am Samstagvormittag hätten bestimmt viele Zeit."
+    ],
+    [
+     "B",
+     "Wir sollten vorher die Stadt anrufen. Vielleicht bekommen wir Handschuhe und Säcke."
+    ],
+    [
+     "A",
+     "Gut, das erledige ich gleich morgen. Wie erreichen wir möglichst viele Leute?"
+    ],
+    [
+     "B",
+     "Über die Schulen und mit Plakaten. Und danach grillen wir zusammen."
+    ],
+    [
+     "A",
+     "Das ist eine schöne Belohnung. Dann kommen sicher auch Familien."
+    ]
+   ],
+   "src": "audio/sp3_15.mp3"
   }
  ]
 }
