@@ -402,6 +402,11 @@ header::before{content:'';display:block;height:4px;background:linear-gradient(90
 @media (prefers-reduced-motion:no-preference){main>*{animation:rise .28s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
 .card .cbar{margin-top:11px}
 @media (max-width:760px){.games-view{bottom:calc(62px + env(safe-area-inset-bottom))!important;height:auto!important}}
+.credit{text-align:center;margin:30px 0 6px;color:#3a3f9c}
+.credit small{display:block;font-size:12px;color:#5d6880;margin-bottom:2px}
+.credit span{font:500 16px/1 'Newsreader',serif}.credit b{font-size:44px;font-weight:600}
+.credit i{font-style:normal;color:#d5232b;font-size:28px;margin:0 6px;display:inline-block}
+@media (prefers-reduced-motion:no-preference){.credit i{animation:beat 1.6s ease-in-out infinite}@keyframes beat{50%{transform:scale(1.18)}}}
 </style>
 </head>
 <body>
@@ -24035,7 +24040,7 @@ function homeHTML(){
   return `<div class="home-hero"><div class="eyebrow">telc Deutsch · B2</div>
     <h1>Was möchtest du heute üben?</h1><p>Such dir einen Teil aus. Du bekommst sofort die Lösung.</p>
     <div class="hero-row">${l?`<button class="hero-btn" data-cont="${l.s}|${l.t}|${l.i}">▶ Weiterlernen: ${esc(l.title)}</button>`:`<button class="hero-btn" data-goto="hoeren">▶ Mit Hören anfangen</button>`}<button class="hero-btn alt" data-goto="exam">⏱️ Komplette Prüfung</button></div></div>
-  <div class="cards">${c('lesen','📖','Lesen',L[1]+' Themen',L)}${c('sprach','🧩','Grammatik',S[1]+' Übungen',S)}${c('hoeren','🎧','Hören',H[1]+' Tests mit Audio',H)}${c('schreiben','✍️','Schreiben',SCHREIBEN.topics.length+' Briefe, mit KI-Korrektur')}${c('sprechen','💬','Sprechen',sp+' Themen zum Aufnehmen')}${c('games','🎮','Spiele','Wortschatz lernen')}</div>${progOverviewHTML()}`;
+  <div class="cards">${c('lesen','📖','Lesen',L[1]+' Themen',L)}${c('sprach','🧩','Grammatik',S[1]+' Übungen',S)}${c('hoeren','🎧','Hören',H[1]+' Tests mit Audio',H)}${c('schreiben','✍️','Schreiben',SCHREIBEN.topics.length+' Briefe, mit KI-Korrektur')}${c('sprechen','💬','Sprechen',sp+' Themen zum Aufnehmen')}${c('games','🎮','Spiele','Wortschatz lernen')}</div>${progOverviewHTML()}<div class="credit" aria-label="Made with love by Basil and Maria"><small>Made with love by</small><span><b>B</b>asil <i>♥</i> <b>M</b>aria</span></div>`;
 }
 function progOverviewHTML(){
   const sk=[['lesen','Leseverstehen'],['sprach','Sprachbausteine'],['hoeren','Hörverstehen']];let rows='',any=false;
