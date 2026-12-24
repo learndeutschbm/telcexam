@@ -432,7 +432,7 @@ html.dark .help2{background:linear-gradient(135deg,#372f4a,#1f2a52);border-color
 .fl{padding:9px 0;border-top:1px solid var(--line-soft)}h4+.fl,h3+.fl{border-top:0}.fl b,.fl span,.phr span{display:block;line-height:1.6}.fl b{font-size:16px;font-weight:600}
 .fl [lang=en],.phr [lang=en]{color:#2f55a4;font-size:14.5px}.fl [lang=ml],.phr [lang=ml]{color:#8a3d12;font-size:15px;line-height:1.75;font-family:'Noto Sans Malayalam','Malayalam Sangam MN',system-ui,sans-serif}
 html.dark :is(.fl,.phr) [lang=en]{color:#a9c4ff}html.dark :is(.fl,.phr) [lang=ml]{color:#ffc79a}
-.credit em{display:block;font:italic 400 8px/1.4 'Newsreader',serif;letter-spacing:.12em;color:var(--muted);opacity:.45;margin-top:5px}
+.credit{margin:22px 0 4px;opacity:.75}.credit span{gap:5px}.credit b{font-size:17px}.credit i{font-size:13px}
 .install{margin-top:16px}.inst-h{display:flex;gap:14px;align-items:center;margin-bottom:12px}.inst-h img{border-radius:14px;flex:none}.inst-h h2{margin:0}.inst-h p{margin:3px 0 0;font-size:14px;color:var(--ink-soft)}
 .install ol{margin:8px 0 0;padding-left:22px}.install li{margin:9px 0;line-height:1.5}.install li span{display:block;color:var(--ink-soft);line-height:1.7}
 /* ===================== SETTINGS + DARK THEME ===================== */
@@ -24271,7 +24271,7 @@ function homeHTML(){
   return `<div class="home-hero"><div class="eyebrow">telc Deutsch · B2</div>
     <h1>Was möchtest du heute üben?</h1><p>Such dir einen Teil aus. Du bekommst sofort die Lösung.</p>
     <div class="hero-row">${l?`<button class="hero-btn" data-cont="${l.s}|${l.t}|${l.i}">▶ Weiterlernen: ${esc(l.title)}</button>`:`<button class="hero-btn" data-goto="hoeren">▶ Mit Hören anfangen</button>`}<button class="hero-btn alt" data-goto="exam">⏱️ Komplette Prüfung</button></div></div>
-  <div class="cards">${c('lesen','📖','Lesen',L[1]+' Themen',L)}${c('sprach','🧩','Grammatik',S[1]+' Übungen',S)}${c('hoeren','🎧','Hören',H[1]+' Tests mit Audio',H)}${c('schreiben','✍️','Schreiben',SCHREIBEN.topics.length+' Briefe, mit KI-Korrektur')}${c('sprechen','💬','Sprechen',sp+' Themen zum Aufnehmen')}${c('woerter','📚','Wörter','Deutsch · English · മലയാളം')}${c('games','🎮','Spiele','Wortschatz lernen')}</div>${installHTML()}${progOverviewHTML()}<div class="credit"><small>Made with love</small><span><b>B</b><i>♥</i><b>M</b></span><em>Baisil &amp; Mariya</em></div>`;
+  <div class="cards">${c('lesen','📖','Lesen',L[1]+' Themen',L)}${c('sprach','🧩','Grammatik',S[1]+' Übungen',S)}${c('hoeren','🎧','Hören',H[1]+' Tests mit Audio',H)}${c('schreiben','✍️','Schreiben',SCHREIBEN.topics.length+' Briefe, mit KI-Korrektur')}${c('sprechen','💬','Sprechen',sp+' Themen zum Aufnehmen')}${c('woerter','📚','Wörter','Deutsch · English · മലയാളം')}${c('games','🎮','Spiele','Wortschatz lernen')}</div>${installHTML()}${progOverviewHTML()}<div class="credit"><span><b>B</b><i>♥</i><b>M</b></span></div>`;
 }
 function progOverviewHTML(){
   const sk=[['lesen','Leseverstehen'],['sprach','Sprachbausteine'],['hoeren','Hörverstehen']];let rows='',any=false;
