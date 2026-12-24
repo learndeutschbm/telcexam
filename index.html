@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<meta name="theme-color" content="#1c2456">
+<meta name="apple-mobile-web-app-title" content="B2 Trainer">
 <title>telc B2 Trainer · Lesen · Hören · Schreiben · Sprechen</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -428,6 +433,8 @@ html.dark .help2{background:linear-gradient(135deg,#372f4a,#1f2a52);border-color
 .fl [lang=en],.phr [lang=en]{color:#2f55a4;font-size:14.5px}.fl [lang=ml],.phr [lang=ml]{color:#8a3d12;font-size:15px;line-height:1.75;font-family:'Noto Sans Malayalam','Malayalam Sangam MN',system-ui,sans-serif}
 html.dark :is(.fl,.phr) [lang=en]{color:#a9c4ff}html.dark :is(.fl,.phr) [lang=ml]{color:#ffc79a}
 .credit em{display:block;font:italic 400 8px/1.4 'Newsreader',serif;letter-spacing:.12em;color:var(--muted);opacity:.45;margin-top:5px}
+.install{margin-top:16px}.inst-h{display:flex;gap:14px;align-items:center;margin-bottom:12px}.inst-h img{border-radius:14px;flex:none}.inst-h h2{margin:0}.inst-h p{margin:3px 0 0;font-size:14px;color:var(--ink-soft)}
+.install ol{margin:8px 0 0;padding-left:22px}.install li{margin:9px 0;line-height:1.5}.install li span{display:block;color:var(--ink-soft);line-height:1.7}
 /* ===================== SETTINGS + DARK THEME ===================== */
 .gear{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:13px;width:44px;height:44px;font-size:20px;cursor:pointer;flex:none}
 main{zoom:var(--z,1)}
@@ -493,6 +500,7 @@ applySettings(); matchMedia('(prefers-color-scheme: dark)').addEventListener('ch
   <div class="set-top"><h2 id="setH">Einstellungen · Settings</h2><button class="gear" data-close aria-label="Schließen · Close">✕</button></div>
   <div class="set-row"><b>🎨 Farben · Theme</b><div class="seg" data-set-key="theme"><button data-v="auto">Auto</button><button data-v="light">☀️ Hell</button><button data-v="dark">🌙 Dunkel</button></div></div>
   <div class="set-row"><b>🔠 Schriftgröße · Text size</b><div class="seg" data-set-key="size"><button data-v="1">Normal</button><button data-v="1.12" style="font-size:17px">Groß</button><button data-v="1.25" style="font-size:20px">Größer</button></div></div>
+  <button class="set-act" id="setInstall">📲 App installieren · Install on phone<small>Opens the install section on the start page.</small></button>
   <button class="set-act" id="setRefresh">🔄 App aktualisieren · Refresh<small>Loads the newest version. Your progress stays.</small></button>
   <button class="set-act danger" id="setReset">🗑️ Fortschritt löschen · Delete progress<small>Deletes all your results on this device.</small></button>
 </dialog>
@@ -24240,6 +24248,21 @@ function renderSprechen(m){
   };
 }
 function lastPlace(){ const k=Object.keys(progress).filter(k=>/^(lesen|sprach|hoeren):T\d:\d+$/.test(k)).sort((a,b)=>(progress[b].ts||0)-(progress[a].ts||0))[0]; if(!k)return null; const [s,t,i]=k.split(':'); const sets=BANK[s][t].sets; let n=+i; for(let j=1;j<=sets.length;j++){const c=(+i+j)%sets.length;if(!progress[`${s}:${t}:${c}`]){n=c;break;}} return {s,t,i:n,title:sets[n]?sets[n].title:''}; }
+/* ===================== install on the phone ===================== */
+let instEv=null;
+const isApp=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEv=e;const s=document.getElementById('instState');if(s)s.innerHTML=instBtn();});
+addEventListener('appinstalled',()=>{instEv=null;const s=document.getElementById('install');if(s)s.innerHTML='<h2>✅ Installiert · Installed</h2><p>Look for the <b>B2</b> icon on your phone. · ഫോണിൽ <b>B2</b> ഐക്കൺ നോക്കൂ.</p>';});
+const instBtn=()=>instEv?'<button class="btn btn-primary" id="instGo" style="background:#3a3f9c;width:100%;font-size:16px;min-height:52px">📲 Jetzt installieren · Install now</button>':'';
+function installHTML(){
+  if(isApp())return '';
+  const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1), and=/Android/.test(navigator.userAgent);
+  const A=`<details ${and?'open':''}><summary>🤖 Android (Chrome)</summary><ol><li>Tap the menu <b>⋮</b> at the top right.<span lang="ml">മുകളിൽ വലതുവശത്തെ <b>⋮</b> അമർത്തൂ.</span></li><li>Tap <b>Install app</b> or <b>Add to Home screen</b> (App installieren / Zum Startbildschirm hinzufügen).<span lang="ml"><b>Install app</b> അല്ലെങ്കിൽ <b>Add to Home screen</b> തിരഞ്ഞെടുക്കൂ.</span></li><li>Tap <b>Install</b>.<span lang="ml"><b>Install</b> അമർത്തൂ.</span></li></ol></details>`;
+  const I=`<details ${ios?'open':''}><summary>🍎 iPhone (Safari)</summary><ol><li>Open this page in <b>Safari</b> and tap the <b>Share</b> button (square with an arrow up).<span lang="ml"><b>Safari</b>-യിൽ തുറന്ന് <b>Share</b> ബട്ടൺ അമർത്തൂ.</span></li><li>Scroll down and tap <b>Add to Home Screen</b> (Zum Home-Bildschirm).<span lang="ml">താഴേക്ക് നീക്കി <b>Add to Home Screen</b> അമർത്തൂ.</span></li><li>Tap <b>Add</b> (Hinzufügen).<span lang="ml"><b>Add</b> അമർത്തൂ.</span></li></ol></details>`;
+  return `<section class="spk install" id="install" style="--skill:#3a3f9c"><div class="inst-h"><img src="icons/icon-192.png" alt="" width="58" height="58"><div><h2>Auf dem Handy installieren</h2><p>Install on your phone · ഫോണിൽ ഇൻസ്റ്റാൾ ചെയ്യൂ</p></div></div><div id="instState">${instBtn()}</div>${ios?I+A:A+I}</section>`;
+}
+document.addEventListener('click',async e=>{ if(!e.target.closest('#instGo')||!instEv)return; const ev=instEv; ev.prompt(); try{await ev.userChoice;}catch(x){} instEv=null; const s=document.getElementById('instState'); if(s)s.innerHTML=''; });
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 function homeHTML(){
   const n=s=>TEILS[s].reduce((q,t)=>{const p=teilProg(s,t);return [q[0]+p.done,q[1]+p.total];},[0,0]);
   const c=(id,ico,t,p,q)=>`<button class="card" style="--c:var(--${id==='games'?'amber':id==='woerter'?'exam':id})" data-goto="${id}"><span class="ico" aria-hidden="true">${ico}</span><h3>${t}</h3><p>${p}</p>${q?`<span class="cbar"><i style="width:${q[1]?Math.round(q[0]/q[1]*100):0}%"></i></span>`:''}</button>`;
@@ -24248,7 +24271,7 @@ function homeHTML(){
   return `<div class="home-hero"><div class="eyebrow">telc Deutsch · B2</div>
     <h1>Was möchtest du heute üben?</h1><p>Such dir einen Teil aus. Du bekommst sofort die Lösung.</p>
     <div class="hero-row">${l?`<button class="hero-btn" data-cont="${l.s}|${l.t}|${l.i}">▶ Weiterlernen: ${esc(l.title)}</button>`:`<button class="hero-btn" data-goto="hoeren">▶ Mit Hören anfangen</button>`}<button class="hero-btn alt" data-goto="exam">⏱️ Komplette Prüfung</button></div></div>
-  <div class="cards">${c('lesen','📖','Lesen',L[1]+' Themen',L)}${c('sprach','🧩','Grammatik',S[1]+' Übungen',S)}${c('hoeren','🎧','Hören',H[1]+' Tests mit Audio',H)}${c('schreiben','✍️','Schreiben',SCHREIBEN.topics.length+' Briefe, mit KI-Korrektur')}${c('sprechen','💬','Sprechen',sp+' Themen zum Aufnehmen')}${c('woerter','📚','Wörter','Deutsch · English · മലയാളം')}${c('games','🎮','Spiele','Wortschatz lernen')}</div>${progOverviewHTML()}<div class="credit"><small>Made with love</small><span><b>B</b><i>♥</i><b>M</b></span><em>Baisil &amp; Mariya</em></div>`;
+  <div class="cards">${c('lesen','📖','Lesen',L[1]+' Themen',L)}${c('sprach','🧩','Grammatik',S[1]+' Übungen',S)}${c('hoeren','🎧','Hören',H[1]+' Tests mit Audio',H)}${c('schreiben','✍️','Schreiben',SCHREIBEN.topics.length+' Briefe, mit KI-Korrektur')}${c('sprechen','💬','Sprechen',sp+' Themen zum Aufnehmen')}${c('woerter','📚','Wörter','Deutsch · English · മലയാളം')}${c('games','🎮','Spiele','Wortschatz lernen')}</div>${installHTML()}${progOverviewHTML()}<div class="credit"><small>Made with love</small><span><b>B</b><i>♥</i><b>M</b></span><em>Baisil &amp; Mariya</em></div>`;
 }
 function progOverviewHTML(){
   const sk=[['lesen','Leseverstehen'],['sprach','Sprachbausteine'],['hoeren','Hörverstehen']];let rows='',any=false;
@@ -24601,6 +24624,7 @@ document.addEventListener('change',e=>{
     try{localStorage.setItem('telcb2_settings',JSON.stringify(APPSET));}catch(x){}
     applySettings(); mark();
   });
+  if(isApp())$('#setInstall').remove(); else $('#setInstall').addEventListener('click',()=>{dlg.close();go('home');if(curView==='home')setTimeout(()=>{const s=$('#install');if(s)s.scrollIntoView({behavior:'smooth',block:'center'});},450);});
   $('#setRefresh').addEventListener('click',async()=>{
     if(exam.active&&!confirm('Die laufende Prüfung wird abgebrochen. Fortfahren?\nThis will end the running exam. Continue?'))return;
     $('#setRefresh').disabled=true;
