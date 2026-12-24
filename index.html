@@ -24224,7 +24224,7 @@ function trPaint(){
   return miss;
 }
 /* a line is good when it is in Malayalam letters and has no stray foreign words */
-const trGood=(u,ml)=>mlOK(ml)&&(ml.match(/(?<![\p{L}])\p{Script=Latin}{4,}/gu)||[]).every(w=>/^\p{Lu}/u.test(w)||u.toLowerCase().includes(w.toLowerCase()));
+const trGood=(u,ml)=>mlOK(ml)&&(!/[.!?]["“”']?$/.test(u)||/[.!?…]["“”'’)]*( എന്ന്\.?)?$/.test(ml))&&(ml.match(/(?<![\p{L}])\p{Script=Latin}{4,}/gu)||[]).every(w=>/^\p{Lu}/u.test(w)||u.toLowerCase().includes(w.toLowerCase()));
 async function trChunk(part,run,tries=0){
   if(!part.length||run!==TR.run)return;
   let got=0, rest=part, err=new Error('no answer');
