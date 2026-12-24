@@ -153,6 +153,7 @@
   ]
  },
  "s0": {
+  "src": "audio/s0.mp3",
   "script": [
    [
     "Sprecherin",
@@ -177,6 +178,7 @@
   ]
  },
  "s4": {
+  "src": "audio/s4.mp3",
   "script": [
    [
     "Sprecherin",
@@ -201,6 +203,7 @@
   ]
  },
  "s6": {
+  "src": "audio/s6.mp3",
   "script": [
    [
     "Sprecherin",
@@ -225,6 +228,7 @@
   ]
  },
  "s7": {
+  "src": "audio/s7.mp3",
   "script": [
    [
     "Sprecherin",
@@ -249,6 +253,7 @@
   ]
  },
  "s8": {
+  "src": "audio/s8.mp3",
   "script": [
    [
     "Sprecherin",
@@ -273,6 +278,7 @@
   ]
  },
  "s9": {
+  "src": "audio/s9.mp3",
   "script": [
    [
     "Sprecherin",
@@ -297,6 +303,7 @@
   ]
  },
  "s10": {
+  "src": "audio/s10.mp3",
   "script": [
    [
     "Sprecherin",
@@ -321,6 +328,7 @@
   ]
  },
  "s12": {
+  "src": "audio/s12.mp3",
   "script": [
    [
     "Sprecherin",
@@ -345,6 +353,7 @@
   ]
  },
  "s13": {
+  "src": "audio/s13.mp3",
   "script": [
    [
     "Sprecherin",
@@ -369,6 +378,7 @@
   ]
  },
  "s14": {
+  "src": "audio/s14.mp3",
   "script": [
    [
     "Sprecherin",
@@ -393,6 +403,7 @@
   ]
  },
  "s15": {
+  "src": "audio/s15.mp3",
   "script": [
    [
     "Sprecherin",
@@ -417,6 +428,7 @@
   ]
  },
  "s17": {
+  "src": "audio/s17.mp3",
   "script": [
    [
     "Sprecherin",
@@ -441,6 +453,7 @@
   ]
  },
  "s18": {
+  "src": "audio/s18.mp3",
   "script": [
    [
     "Sprecherin",
@@ -465,6 +478,7 @@
   ]
  },
  "s21": {
+  "src": "audio/s21.mp3",
   "script": [
    [
     "Sprecherin",
@@ -489,6 +503,7 @@
   ]
  },
  "s22": {
+  "src": "audio/s22.mp3",
   "script": [
    [
     "Sprecherin",
@@ -513,6 +528,7 @@
   ]
  },
  "s23": {
+  "src": "audio/s23.mp3",
   "script": [
    [
     "Sprecherin",
@@ -537,6 +553,7 @@
   ]
  },
  "s24": {
+  "src": "audio/s24.mp3",
   "script": [
    [
     "Sprecherin",
@@ -561,6 +578,7 @@
   ]
  },
  "s25": {
+  "src": "audio/s25.mp3",
   "script": [
    [
     "Sprecherin",
@@ -585,6 +603,7 @@
   ]
  },
  "s26": {
+  "src": "audio/s26.mp3",
   "script": [
    [
     "Sprecherin",
@@ -609,6 +628,7 @@
   ]
  },
  "s27": {
+  "src": "audio/s27.mp3",
   "script": [
    [
     "Sprecherin",
@@ -633,6 +653,7 @@
   ]
  },
  "s28": {
+  "src": "audio/s28.mp3",
   "script": [
    [
     "Sprecherin",
@@ -657,6 +678,7 @@
   ]
  },
  "s29": {
+  "src": "audio/s29.mp3",
   "script": [
    [
     "Sprecherin",
@@ -681,6 +703,7 @@
   ]
  },
  "s30": {
+  "src": "audio/s30.mp3",
   "script": [
    [
     "Sprecherin",
@@ -705,6 +728,7 @@
   ]
  },
  "s31": {
+  "src": "audio/s31.mp3",
   "script": [
    [
     "Sprecherin",
@@ -729,6 +753,7 @@
   ]
  },
  "s32": {
+  "src": "audio/s32.mp3",
   "script": [
    [
     "Sprecherin",
@@ -753,6 +778,7 @@
   ]
  },
  "s33": {
+  "src": "audio/s33.mp3",
   "script": [
    [
     "Sprecherin",
@@ -777,6 +803,7 @@
   ]
  },
  "s34": {
+  "src": "audio/s34.mp3",
   "script": [
    [
     "Sprecherin",
@@ -801,6 +828,7 @@
   ]
  },
  "s35": {
+  "src": "audio/s35.mp3",
   "script": [
    [
     "Frau",
@@ -825,6 +853,7 @@
   ]
  },
  "s36": {
+  "src": "audio/s36.mp3",
   "script": [
    [
     "Sprecherin",
@@ -849,6 +878,7 @@
   ]
  },
  "s37": {
+  "src": "audio/s37.mp3",
   "script": [
    [
     "Sprecherin",
@@ -873,6 +903,7 @@
   ]
  },
  "s38": {
+  "src": "audio/s38.mp3",
   "script": [
    [
     "Sprecherin",
@@ -897,6 +928,7 @@
   ]
  },
  "s39": {
+  "src": "audio/s39.mp3",
   "script": [
    [
     "Sprecherin",
@@ -921,6 +953,7 @@
   ]
  },
  "s40": {
+  "src": "audio/s40.mp3",
   "script": [
    [
     "Sprecherin",
@@ -945,6 +978,7 @@
   ]
  },
  "s41": {
+  "src": "audio/s41.mp3",
   "script": [
    [
     "Sprecherin",
@@ -969,6 +1003,7 @@
   ]
  },
  "s42": {
+  "src": "audio/s42.mp3",
   "script": [
    [
     "Sprecherin",
@@ -993,6 +1028,7 @@
   ]
  },
  "s11": {
+  "src": "audio/s10.mp3",
   "script": [
    [
     "Sprecherin",
