@@ -412,6 +412,8 @@ header::before{content:'';display:block;height:4px;background:linear-gradient(90
 .why [lang=ml],.codehelp [lang=ml]{font-family:'Noto Sans Malayalam','Malayalam Sangam MN',system-ui,sans-serif;line-height:1.75}
 .why-note,.why-err{font-size:12px;color:var(--muted);margin-top:6px}.why-err{color:var(--red)}
 .hoer-why .quote{border-left:3px solid var(--hoeren);padding-left:10px;margin-top:6px}
+.bgletters span{font-style:italic;font-weight:500;font-size:clamp(42px,11vw,96px);white-space:nowrap;transform:rotate(-14deg);opacity:.06}
+.credit span{display:flex;justify-content:center;align-items:center;gap:12px}.credit b{font-size:76px;line-height:1}.credit i{font-size:50px;margin:0}
 </style>
 </head>
 <body>
@@ -424,7 +426,7 @@ header::before{content:'';display:block;height:4px;background:linear-gradient(90
   </div>
   <nav class="tabs" id="tabs"></nav>
 </header>
-<div class="bgletters" aria-hidden="true"><span style="top:9%;left:-2%;font-size:210px;transform:rotate(-12deg)">ä</span><span style="top:34%;right:-3%;font-size:260px;transform:rotate(9deg)">ß</span><span style="top:66%;left:4%;font-size:230px;transform:rotate(7deg)">ü</span><span style="bottom:-4%;right:12%;font-size:200px;transform:rotate(-8deg)">ö</span></div>
+<div class="bgletters" aria-hidden="true"><span style="top:6%;left:5%">Baisil ♥ Mariya</span><span style="top:24%;left:20%">Baisil ♥ Mariya</span><span style="top:42%;left:7%">Baisil ♥ Mariya</span><span style="top:60%;left:22%">Baisil ♥ Mariya</span><span style="top:78%;left:9%">Baisil ♥ Mariya</span><span style="top:94%;left:20%">Baisil ♥ Mariya</span></div>
 <main id="main"></main>
 <div class="footbar" id="footbar"><div class="inner">
   <span class="note" id="footNote"></span>
@@ -24092,7 +24094,7 @@ function homeHTML(){
   return `<div class="home-hero"><div class="eyebrow">telc Deutsch · B2</div>
     <h1>Was möchtest du heute üben?</h1><p>Such dir einen Teil aus. Du bekommst sofort die Lösung.</p>
     <div class="hero-row">${l?`<button class="hero-btn" data-cont="${l.s}|${l.t}|${l.i}">▶ Weiterlernen: ${esc(l.title)}</button>`:`<button class="hero-btn" data-goto="hoeren">▶ Mit Hören anfangen</button>`}<button class="hero-btn alt" data-goto="exam">⏱️ Komplette Prüfung</button></div></div>
-  <div class="cards">${c('lesen','📖','Lesen',L[1]+' Themen',L)}${c('sprach','🧩','Grammatik',S[1]+' Übungen',S)}${c('hoeren','🎧','Hören',H[1]+' Tests mit Audio',H)}${c('schreiben','✍️','Schreiben',SCHREIBEN.topics.length+' Briefe, mit KI-Korrektur')}${c('sprechen','💬','Sprechen',sp+' Themen zum Aufnehmen')}${c('games','🎮','Spiele','Wortschatz lernen')}</div>${progOverviewHTML()}<div class="credit" aria-label="Made with love by Basil and Maria"><small>Made with love by</small><span><b>B</b>asil <i>♥</i> <b>M</b>aria</span></div>`;
+  <div class="cards">${c('lesen','📖','Lesen',L[1]+' Themen',L)}${c('sprach','🧩','Grammatik',S[1]+' Übungen',S)}${c('hoeren','🎧','Hören',H[1]+' Tests mit Audio',H)}${c('schreiben','✍️','Schreiben',SCHREIBEN.topics.length+' Briefe, mit KI-Korrektur')}${c('sprechen','💬','Sprechen',sp+' Themen zum Aufnehmen')}${c('games','🎮','Spiele','Wortschatz lernen')}</div>${progOverviewHTML()}<div class="credit" aria-label="Made with love by Baisil and Mariya"><small>Made with love</small><span><b>B</b><i>♥</i><b>M</b></span></div>`;
 }
 function progOverviewHTML(){
   const sk=[['lesen','Leseverstehen'],['sprach','Sprachbausteine'],['hoeren','Hörverstehen']];let rows='',any=false;
