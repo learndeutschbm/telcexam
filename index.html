@@ -423,6 +423,10 @@ header::before{content:'';display:block;height:4px;background:linear-gradient(90
 .wlist.num li{grid-template-columns:30px 1fr 1fr}
 @media(max-width:560px){.wlist li{grid-template-columns:1fr 1fr}.wlist li>b{grid-column:1/-1}}
 html.dark .help2{background:linear-gradient(135deg,#372f4a,#1f2a52);border-color:var(--line)}
+.full h4{margin:20px 0 4px;font-size:14px;color:var(--skill)}html.dark .full h4{color:#ffb3d1}
+.fl{padding:9px 0;border-top:1px solid var(--line-soft)}h4+.fl,h3+.fl{border-top:0}.fl b,.fl span,.phr span{display:block;line-height:1.6}.fl b{font-size:16px;font-weight:600}
+.fl [lang=en],.phr [lang=en]{color:#2f55a4;font-size:14.5px}.fl [lang=ml],.phr [lang=ml]{color:#8a3d12;font-size:15px;line-height:1.75;font-family:'Noto Sans Malayalam','Malayalam Sangam MN',system-ui,sans-serif}
+html.dark :is(.fl,.phr) [lang=en]{color:#a9c4ff}html.dark :is(.fl,.phr) [lang=ml]{color:#ffc79a}
 /* ===================== SETTINGS + DARK THEME ===================== */
 .gear{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:13px;width:44px;height:44px;font-size:20px;cursor:pointer;flex:none}
 main{zoom:var(--z,1)}
@@ -24156,6 +24160,46 @@ function pickerHTML(items,cur,attr,label,extra){
    <button data-step="1" aria-label="Nächstes Thema" ${cur>=items.length-1?'disabled':''}>›</button></div>`;
 }
 document.addEventListener('input',e=>{ if(!e.target.matches('.picksearch'))return; const q=e.target.value.toLowerCase(); e.target.parentElement.querySelectorAll('.sp').forEach(b=>{b.style.display=b.textContent.toLowerCase().includes(q)?'':'none';}); });
+const SPRPH={"Ich möchte Ihnen heute … vorstellen.": ["Today I would like to present … to you.", "ഇന്ന് ഞാൻ നിങ്ങൾക്ക് … പരിചയപ്പെടുത്താൻ ആഗ്രഹിക്കുന്നു."], "Mein Thema ist …": ["My topic is …", "എന്റെ വിഷയം … ആണ്."], "Besonders gut hat mir … gefallen, weil …": ["I especially liked … because …", "എനിക്ക് … പ്രത്യേകിച്ച് ഇഷ്ടപ്പെട്ടു, കാരണം …"], "Ich habe die Erfahrung gemacht, dass …": ["In my experience, …", "എന്റെ അനുഭവത്തിൽ …"], "Zusammenfassend kann ich sagen, dass …": ["To sum up, I can say that …", "ചുരുക്കിപ്പറഞ്ഞാൽ, …"], "Vielen Dank fürs Zuhören. Haben Sie Fragen?": ["Thank you for listening. Do you have any questions?", "കേട്ടതിന് നന്ദി. ചോദ്യങ്ങൾ ഉണ്ടോ?"], "Ich bin der Meinung, dass …": ["I think that …", "എന്റെ അഭിപ്രായത്തിൽ …"], "Meiner Erfahrung nach …": ["From my experience …", "എന്റെ അനുഭവം അനുസരിച്ച് …"], "Da gebe ich dir recht.": ["You are right about that.", "അതിൽ നീ പറഞ്ഞത് ശരിയാണ്."], "Das ist ein gutes Argument.": ["That is a good argument.", "അത് നല്ലൊരു വാദമാണ്."], "Da bin ich nicht ganz deiner Meinung.": ["I do not quite agree with you.", "എനിക്ക് അതിനോട് പൂർണ്ണമായി യോജിപ്പില്ല."], "Das mag sein, aber …": ["That may be true, but …", "അത് ശരിയായിരിക്കാം, പക്ഷേ …"], "Wie wäre es mit einem Kompromiss?": ["How about a compromise?", "ഒരു ഒത്തുതീർപ്പ് ആയാലോ?"], "Darauf können wir uns einigen.": ["We can agree on that.", "അതിൽ നമുക്ക് യോജിക്കാം."], "Ich schlage vor, dass …": ["I suggest that …", "ഞാൻ നിർദ്ദേശിക്കുന്നത് …"], "Wie wäre es, wenn wir …?": ["How about if we …?", "നമ്മൾ … ചെയ്താലോ?"], "Gute Idee!": ["Good idea!", "നല്ല ആശയം!"], "Das wäre möglich, aber …": ["That would be possible, but …", "അത് സാധ്യമാണ്, പക്ഷേ …"], "Ich kümmere mich um …": ["I will take care of …", "… ഞാൻ നോക്കിക്കോളാം."], "Könntest du … übernehmen?": ["Could you take on …?", "… നിനക്ക് ഏറ്റെടുക്കാമോ?"], "Also, wir treffen uns am …": ["So, we will meet on …", "അപ്പോൾ, നമ്മൾ … ന് കാണും."], "Dann haben wir alles besprochen.": ["Then we have discussed everything.", "അപ്പോൾ നമ്മൾ എല്ലാം സംസാരിച്ചു കഴിഞ്ഞു."]};
+const SPRTASK={"T1": ["Talk about the topic for about 1½ minutes. Then your partner asks you questions.", "ഈ വിഷയത്തെക്കുറിച്ച് ഏകദേശം ഒന്നര മിനിറ്റ് സംസാരിക്കുക. അതിനുശേഷം പങ്കാളി ചോദ്യങ്ങൾ ചോദിക്കും."], "T2": ["Read the text. Say briefly what it is about, give your opinion and discuss for about 5 minutes.", "ടെക്സ്റ്റ് വായിക്കുക. അത് എന്തിനെക്കുറിച്ചാണെന്ന് ചുരുക്കിപ്പറയുക, നിങ്ങളുടെ അഭിപ്രായം പറയുക, ഏകദേശം 5 മിനിറ്റ് ചർച്ച ചെയ്യുക."], "T3": ["Plan something together for about 5 minutes. Make suggestions, react to each other and agree.", "ഏകദേശം 5 മിനിറ്റ് ഒരുമിച്ച് ഒരു കാര്യം ആസൂത്രണം ചെയ്യുക. നിർദ്ദേശങ്ങൾ നൽകുക, പരസ്പരം മറുപടി പറയുക, ഒരു തീരുമാനത്തിൽ എത്തുക."]};
+/* full meaning of a speaking topic: every sentence German / English / Malayalam, translated in small steps and kept on the device */
+let SPRFULL=null;
+function sprLines(x){
+  const cut=t=>(t.match(/[^.!?]+[.!?]+[“"]?|[^.!?]+$/g)||[t]).map(s=>s.trim()).filter(Boolean), S=[];
+  S.push(['Thema · Topic · വിഷയം',[x.title].concat(x.text?cut(x.text):[])]);
+  if(x.points)S.push(['Punkte · Points · കാര്യങ്ങൾ',x.points]);
+  if(x.pro)S.push(['👍 Dafür · For · അനുകൂലം',x.pro],['👎 Dagegen · Against · എതിർപ്പ്',x.con]);
+  S.push(['💬 Beispiel · Example · ഉദാഹരണം',x.dialog?x.dialog.reduce((a,[w,t])=>a.concat(cut(t).map((s,i)=>(i?'':w+': ')+s)),[]):cut(x.answer)]);
+  return S;
+}
+function fullHTML(S,tr,busy){
+  let n=0; return S.map(([t,L])=>`<h4>${t}</h4>${L.map(d=>{const r=tr[++n];return `<div class="fl"><b lang="de">${esc(d)}</b>${r?`<span lang="en">${esc(r[0])}</span><span lang="ml">${esc(r[1])}</span>`:busy?'<span class="why-note">⏳ …</span>':''}</div>`;}).join('')}`).join('')+(Object.keys(tr).length?'<div class="why-note">AI translation, it can contain mistakes · AI വിവർത്തനം, തെറ്റുകൾ ഉണ്ടാകാം</div>':'');
+}
+function fullBox(T,x){
+  const id='f:'+T+':'+hash(x.title+(x.answer||JSON.stringify(x.dialog))), S=sprLines(x), all=S.reduce((a,s)=>a.concat(s[1]),[]);
+  let tr={}; try{tr=JSON.parse(WHYC[id]||'{}');}catch(e){}
+  SPRFULL={id,S,all,tr}; const done=Object.keys(tr).length>=all.length;
+  return `<div class="spk full"><h3>🌐 Alles verstehen · Full meaning · മുഴുവൻ അർത്ഥം</h3><div class="fl"><span lang="en">${esc(SPRTASK[T][0])}</span><span lang="ml">${esc(SPRTASK[T][1])}</span></div>
+   ${done?'':`<button type="button" class="btn btn-primary" id="fullGo" style="background:#3a3f9c;margin-top:12px">Translate everything · English + മലയാളം</button>`}<div id="fullOut">${Object.keys(tr).length?fullHTML(S,tr):''}</div></div>`;
+}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('#fullGo'); if(!b)return; const F=SPRFULL, step=7, here=()=>SPRFULL===F&&document.getElementById('fullOut');
+  b.disabled=true; b.textContent='⏳ …'; const show=busy=>{const o=here();if(o)o.innerHTML=fullHTML(F.S,F.tr,busy);}; show(true);
+  let bad=false;
+  for(let i=0;i<F.all.length;i+=step){
+    const part=F.all.slice(i,i+step).map((t,k)=>[i+k+1,t]).filter(([n])=>!F.tr[n]); if(!part.length)continue;
+    try{
+      const t=await aiAsk('Translate each numbered German line into simple English and simple, natural Malayalam (Malayalam script). It is from an example for a German B2 speaking exam: "'+F.all[0]+'". Keep "A:" or "B:" if the line begins with it.\n\n'+part.map(([n,s])=>n+'. '+s).join('\n')+'\n\nDo not use markdown, no introduction. One line per number, exactly in this format:\nnumber | English | Malayalam',
+        x=>{const r=tableRows(x).map(y=>parseInt(y[0]));return part.every(([n])=>r.includes(n));});
+      tableRows(t).forEach(r=>{const n=parseInt(r[0]);if(part.some(q=>q[0]===n))F.tr[n]=[r[1],r.slice(2).join(' ')];});
+      WHYC[F.id]=JSON.stringify(F.tr); try{localStorage.setItem('telcb2_why',JSON.stringify(WHYC));}catch(x){}
+      show(true);
+    }catch(x){bad=true;break;}
+  }
+  show(false); const g=here()&&document.getElementById('fullGo'); if(!g)return;
+  if(bad){g.disabled=false;g.textContent='↻ Continue · തുടരുക';here().insertAdjacentHTML('beforebegin','<div class="why-err">The AI stopped. Wait a minute, then tap Continue. · AI നിന്നു. ഒരു മിനിറ്റ് കഴിഞ്ഞ് തുടരുക അമർത്തൂ.</div>');}
+  else{g.remove();const er=document.querySelector('.full .why-err');if(er)er.remove();}
+});
 function renderSprechen(m){
   const C='var(--sprechen)',T=spr.teil,M=SPRM[T];
   if(!SPRECHEN){ m.innerHTML='<p>Lädt …</p>'; return; }
@@ -24167,11 +24211,12 @@ function renderSprechen(m){
    <div class="spk"><div class="eyebrow">Thema S${T[1]}-${i+1}</div><h2>${esc(x.title)}</h2>${x.text?`<p>${esc(x.text)}</p>`:''}
      ${x.points?`<h3>${T==='T1'?'Darüber kannst du sprechen':'Das müsst ihr klären'}</h3><ul>${x.points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}
      ${x.pro?`<div class="cols"><div class="pro"><h3>👍 Dafür</h3><ul>${x.pro.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div><div class="con"><h3>👎 Dagegen</h3><ul>${x.con.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></div>`:''}</div>
-   <div class="spk"><h3>💡 Topic in English + മലയാളം</h3>${whyBtn('s:'+T+':'+hash(x.title),`You help a Malayalam-speaking learner prepare for the telc Deutsch B2 speaking exam.\nPART: ${M.t}\nTOPIC: ${x.title}\n${x.text||''}\n${(x.points||[]).join('; ')}\n\nExplain what the learner has to do and give two ideas for what to say.`+WHYF+'DE: five useful German words or phrases for this topic, separated by commas\nEN: three short English sentences\nML: the same explanation in three simple Malayalam sentences (Malayalam script)','Explain this topic')}</div>
+   ${fullBox(T,x)}
+   <div class="spk"><h3>💡 Ideas and useful words · ആശയങ്ങളും വാക്കുകളും</h3>${whyBtn('s:'+T+':'+hash(x.title),`You help a Malayalam-speaking learner prepare for the telc Deutsch B2 speaking exam.\nPART: ${M.t}\nTOPIC: ${x.title}\n${x.text||''}\n${(x.points||[]).join('; ')}\n\nExplain what the learner has to do and give two ideas for what to say.`+WHYF+'DE: five useful German words or phrases for this topic, separated by commas\nEN: three short English sentences\nML: the same explanation in three simple Malayalam sentences (Malayalam script)','Show ideas')}</div>
    <div class="spk"><h3>🎙️ Jetzt sprichst du</h3><div class="steps"><button class="btn btn-primary" id="sprGo" style="background:${C}">● Aufnahme starten</button><span class="clock" id="sprClock" aria-live="off">${mmss(M.time)}</span></div>
      <div id="sprOut"></div><p class="hint">Die Aufnahme bleibt nur auf deinem Gerät und wird nicht gespeichert. Hör sie dir an und vergleiche sie mit dem Beispiel.</p></div>
    <div class="spk"><h3>💬 Hilfe</h3>
-     <details style="border:0;margin:0;padding:0"><summary>Nützliche Sätze</summary><div class="cols">${M.r.map(([h,s])=>`<div><h3>${h}</h3><ul>${s.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div>`).join('')}</div></details>
+     <details style="border:0;margin:0;padding:0"><summary>Nützliche Sätze · Useful phrases · ഉപയോഗപ്രദമായ വാക്യങ്ങൾ</summary><div class="cols">${M.r.map(([h,s])=>`<div><h3>${h}</h3><ul>${s.map(q=>`<li>${esc(q)}${SPRPH[q]?`<div class="phr"><span lang="en">${esc(SPRPH[q][0])}</span><span lang="ml">${esc(SPRPH[q][1])}</span></div>`:''}</li>`).join('')}</ul></div>`).join('')}</div></details>
      <details><summary>Beispiel anhören und lesen</summary>${x.src?`<audio controls preload="none" src="${x.src}"></audio><p class="hint">KI-Stimmen</p>`:''}${talk}</details></div></div>`;
   const move=()=>{sprStop();renderView();window.scrollTo({top:0});};
   m.querySelectorAll('[data-spt]').forEach(b=>b.onclick=()=>{spr.teil=b.dataset.spt;move();});
