@@ -1951,5 +1951,2758 @@
     "Willkommen bei Funk-Mobil, Ihrem Partner für günstiges Telefonieren. Möchten Sie einen Vertrag abschließen, drücken Sie die Eins. Fragen zu Ihrem Handy beantworten wir unter der Zwei."
    ]
   ]
+ },
+ "s43": {
+  "src": "audio/s43.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Guten Tag, liebe Hörer. Wohin reisen die Deutschen? Darüber spreche ich mit dem Tourismusforscher Professor Kirsch. Herr Kirsch, ist Mallorca noch das Lieblingsziel?"
+   ],
+   [
+    "Professor Kirsch",
+    "Leider nein. Die Zahl der deutschen Gäste ist dort stark gesunken, um fast zwanzig Prozent."
+   ],
+   [
+    "Moderatorin",
+    "Woran liegt das? Sind die Leute einfach zu bequem geworden?"
+   ],
+   [
+    "Professor Kirsch",
+    "Nein, es kommt vieles zusammen. Das Wichtigste ist der Preis: Die Deutschen rechnen heute sehr genau, bevor sie buchen. Dann gab es negative Berichte in den Medien. Und auch die Stimmung auf der Insel ist nicht mehr so herzlich."
+   ],
+   [
+    "Moderatorin",
+    "Was meinen Sie damit?"
+   ],
+   [
+    "Professor Kirsch",
+    "Manche Einheimische ärgern sich, dass Speisekarten und Schilder oft nur noch auf Deutsch sind. Es gibt inzwischen Gruppen, die sich dagegen wehren."
+   ],
+   [
+    "Moderatorin",
+    "Und stimmt es, dass die Touristen auch noch eine Umweltabgabe bezahlen sollen?"
+   ],
+   [
+    "Professor Kirsch",
+    "Ja, der Staat will sie einführen, wegen der vielen Umweltschäden. Jeder Gast zahlt dann pro Nacht einen Betrag."
+   ],
+   [
+    "Moderatorin",
+    "Fahren die Leute stattdessen nach Osteuropa, etwa nach Rumänien oder Ungarn?"
+   ],
+   [
+    "Professor Kirsch",
+    "Bisher nur wenige. Dabei hat Ungarn viel zu bieten. Am Plattensee zum Beispiel findet man sehr günstige Angebote für Kuren und Thermalbäder."
+   ],
+   [
+    "Moderatorin",
+    "Und Bulgarien?"
+   ],
+   [
+    "Professor Kirsch",
+    "Das ist die große Überraschung! Neue Hotels, saubere Strände, guter Service. Die Besucherzahlen steigen jedes Jahr."
+   ],
+   [
+    "Moderatorin",
+    "Trotzdem hört man, dass viele Westdeutsche nicht hinfahren. Ist die Einreise so kompliziert?"
+   ],
+   [
+    "Professor Kirsch",
+    "Überhaupt nicht, der Personalausweis genügt. Sie kennen das Land einfach nicht. Ostdeutsche waren früher oft dort und kommen gern wieder."
+   ],
+   [
+    "Moderatorin",
+    "Geben wir insgesamt mehr für den Urlaub aus als früher?"
+   ],
+   [
+    "Professor Kirsch",
+    "Im Gegenteil. Seit Ende der neunziger Jahre sinken die Ausgaben. Man reist kürzer und billiger."
+   ],
+   [
+    "Moderatorin",
+    "Viele ältere Menschen sind heute sehr aktiv. Buchen sie jetzt Abenteuerreisen ans andere Ende der Welt?"
+   ],
+   [
+    "Professor Kirsch",
+    "Das glaubt man gern, aber die meisten Senioren bleiben in Europa. Sie möchten wandern, Rad fahren und gut essen."
+   ],
+   [
+    "Moderatorin",
+    "Herr Professor Kirsch, vielen Dank."
+   ]
+  ]
+ },
+ "s44": {
+  "src": "audio/s43.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Guten Tag, liebe Hörer. Wohin reisen die Deutschen? Darüber spreche ich mit dem Tourismusforscher Professor Kirsch. Herr Kirsch, ist Mallorca noch das Lieblingsziel?"
+   ],
+   [
+    "Professor Kirsch",
+    "Leider nein. Die Zahl der deutschen Gäste ist dort stark gesunken, um fast zwanzig Prozent."
+   ],
+   [
+    "Moderatorin",
+    "Woran liegt das? Sind die Leute einfach zu bequem geworden?"
+   ],
+   [
+    "Professor Kirsch",
+    "Nein, es kommt vieles zusammen. Das Wichtigste ist der Preis: Die Deutschen rechnen heute sehr genau, bevor sie buchen. Dann gab es negative Berichte in den Medien. Und auch die Stimmung auf der Insel ist nicht mehr so herzlich."
+   ],
+   [
+    "Moderatorin",
+    "Was meinen Sie damit?"
+   ],
+   [
+    "Professor Kirsch",
+    "Manche Einheimische ärgern sich, dass Speisekarten und Schilder oft nur noch auf Deutsch sind. Es gibt inzwischen Gruppen, die sich dagegen wehren."
+   ],
+   [
+    "Moderatorin",
+    "Und stimmt es, dass die Touristen auch noch eine Umweltabgabe bezahlen sollen?"
+   ],
+   [
+    "Professor Kirsch",
+    "Ja, der Staat will sie einführen, wegen der vielen Umweltschäden. Jeder Gast zahlt dann pro Nacht einen Betrag."
+   ],
+   [
+    "Moderatorin",
+    "Fahren die Leute stattdessen nach Osteuropa, etwa nach Rumänien oder Ungarn?"
+   ],
+   [
+    "Professor Kirsch",
+    "Bisher nur wenige. Dabei hat Ungarn viel zu bieten. Am Plattensee zum Beispiel findet man sehr günstige Angebote für Kuren und Thermalbäder."
+   ],
+   [
+    "Moderatorin",
+    "Und Bulgarien?"
+   ],
+   [
+    "Professor Kirsch",
+    "Das ist die große Überraschung! Neue Hotels, saubere Strände, guter Service. Die Besucherzahlen steigen jedes Jahr."
+   ],
+   [
+    "Moderatorin",
+    "Trotzdem hört man, dass viele Westdeutsche nicht hinfahren. Ist die Einreise so kompliziert?"
+   ],
+   [
+    "Professor Kirsch",
+    "Überhaupt nicht, der Personalausweis genügt. Sie kennen das Land einfach nicht. Ostdeutsche waren früher oft dort und kommen gern wieder."
+   ],
+   [
+    "Moderatorin",
+    "Geben wir insgesamt mehr für den Urlaub aus als früher?"
+   ],
+   [
+    "Professor Kirsch",
+    "Im Gegenteil. Seit Ende der neunziger Jahre sinken die Ausgaben. Man reist kürzer und billiger."
+   ],
+   [
+    "Moderatorin",
+    "Viele ältere Menschen sind heute sehr aktiv. Buchen sie jetzt Abenteuerreisen ans andere Ende der Welt?"
+   ],
+   [
+    "Professor Kirsch",
+    "Das glaubt man gern, aber die meisten Senioren bleiben in Europa. Sie möchten wandern, Rad fahren und gut essen."
+   ],
+   [
+    "Moderatorin",
+    "Herr Professor Kirsch, vielen Dank."
+   ]
+  ]
+ },
+ "s45": {
+  "src": "audio/s45.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Heute ist der Koch Anton Laurito bei uns im Studio. Herr Laurito, Ihr Restaurant ist zurzeit geschlossen. Was ist passiert?"
+   ],
+   [
+    "Anton Laurito",
+    "In der Küche ist ein Rohr gebrochen, alles stand unter Wasser. In zwei Wochen öffnen wir aber wieder."
+   ],
+   [
+    "Moderatorin",
+    "Sie sprechen oft von der Küche Ihrer Großeltern. Sind Sie dort groß geworden?"
+   ],
+   [
+    "Anton Laurito",
+    "Nein, gewohnt habe ich bei meinen Eltern in der Stadt. Aber alle Ferien verbrachte ich bei den Großeltern in Italien. Dort lebten auch zwei meiner Cousins, wir waren immer eine laute Truppe."
+   ],
+   [
+    "Moderatorin",
+    "Ihre Ausbildung war bestimmt hart. Hat Sie der Stress nicht gestört?"
+   ],
+   [
+    "Anton Laurito",
+    "Eigentlich nicht. Je mehr los war, desto besser. Ich brauche das."
+   ],
+   [
+    "Moderatorin",
+    "Worauf achten Sie, wenn Sie heute neue Mitarbeiter einstellen? Auf viel Erfahrung?"
+   ],
+   [
+    "Anton Laurito",
+    "Die kommt mit der Zeit. Am wichtigsten ist mir, dass jemand Freude an der Arbeit hat und gut ins Team passt."
+   ],
+   [
+    "Moderatorin",
+    "Das Auge isst mit, sagt man. Sind Aussehen und Geschmack gleich wichtig?"
+   ],
+   [
+    "Anton Laurito",
+    "Ein schöner Teller ist nett. Aber der Geschmack steht für mich ganz klar an erster Stelle."
+   ],
+   [
+    "Moderatorin",
+    "Sie haben auch eine Essschule für Kinder gegründet. Lernen die Kleinen dort kochen?"
+   ],
+   [
+    "Anton Laurito",
+    "Nein, der Name sagt es schon: Es geht ums Essen. Sie riechen, probieren und erfahren, woher die Lebensmittel kommen. An den Herd dürfen sie nicht."
+   ],
+   [
+    "Moderatorin",
+    "Dann ist Fastfood für Sie wohl verboten?"
+   ],
+   [
+    "Anton Laurito",
+    "Ach was, ab und zu ein Hamburger ist doch in Ordnung. Nur eben nicht jeden Tag."
+   ],
+   [
+    "Moderatorin",
+    "Es gibt viele gute Köche in der Stadt. Macht Ihnen das Sorgen?"
+   ],
+   [
+    "Anton Laurito",
+    "Nein, das spornt mich an. Von guten Kollegen kann ich etwas lernen, und wir helfen uns gegenseitig."
+   ],
+   [
+    "Moderatorin",
+    "Und was kochen Sie zu Hause?"
+   ],
+   [
+    "Anton Laurito",
+    "Ganz einfache Sachen, Nudeln mit Tomatensoße oder ein Omelett. Komplizierte Gerichte mache ich im Restaurant genug."
+   ],
+   [
+    "Moderatorin",
+    "Vielen Dank für das Gespräch."
+   ]
+  ]
+ },
+ "s46": {
+  "src": "audio/s46.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Bei uns im Studio ist die junge Autorin Suza Holm. Ihr Fantasyroman „Jenseits von Zaron“ ist gerade erschienen. Suza, macht Schreiben eigentlich Spaß?"
+   ],
+   [
+    "Suza Holm",
+    "Ja, sehr. Aber es kostet auch viel Kraft. Manchmal sitze ich drei Stunden an einem einzigen Satz. Freude und harte Arbeit gehören für mich zusammen."
+   ],
+   [
+    "Moderator",
+    "Wann haben Sie mit dem Buch angefangen?"
+   ],
+   [
+    "Suza Holm",
+    "Mit zwölf habe ich kleine Gedichte geschrieben. Die Arbeit an dem Roman begann erst, als ich fünfzehn war."
+   ],
+   [
+    "Moderator",
+    "Wollten Sie damals schon ein Buch veröffentlichen?"
+   ],
+   [
+    "Suza Holm",
+    "Nein, daran habe ich überhaupt nicht gedacht. Ich habe nur für mich geschrieben."
+   ],
+   [
+    "Moderator",
+    "Und wie wurde daraus dann doch ein Buch?"
+   ],
+   [
+    "Suza Holm",
+    "Zuerst habe ich einige Kapitel ins Internet gestellt. Die Kommentare waren toll, das hat mir Mut gemacht. Den Kontakt zum Verlag hat dann aber meine Deutschlehrerin hergestellt."
+   ],
+   [
+    "Moderator",
+    "Erkennen Ihre Freunde sich in den Figuren wieder?"
+   ],
+   [
+    "Suza Holm",
+    "Sie suchen immer danach! Aber ich beschreibe absichtlich niemanden aus meinem Umfeld. Alle Figuren sind erfunden."
+   ],
+   [
+    "Moderator",
+    "Wissen Sie vorher schon, wie die Geschichte weitergeht?"
+   ],
+   [
+    "Suza Holm",
+    "Nie ganz genau. Ich kenne den Anfang und vielleicht das Ende. Dazwischen überraschen mich meine Figuren selbst."
+   ],
+   [
+    "Moderator",
+    "Haben Sie literarische Vorbilder?"
+   ],
+   [
+    "Suza Holm",
+    "Ich lese viel, aber ein bestimmtes Vorbild habe ich nicht. Ich möchte meinen eigenen Stil finden."
+   ],
+   [
+    "Moderator",
+    "Würden Sie uns ein Stück aus dem Buch vorlesen?"
+   ],
+   [
+    "Suza Holm",
+    "Heute lieber nicht, ich bin ziemlich erkältet. Aber am Freitag lese ich in der Stadtbücherei."
+   ],
+   [
+    "Moderator",
+    "Dann sagen Sie uns noch: Brauchen Sie beim Schreiben absolute Ruhe?"
+   ],
+   [
+    "Suza Holm",
+    "Gar nicht. Ich schreibe im Zug, im Café, oft sogar mit lauter Musik."
+   ],
+   [
+    "Moderator",
+    "Vielen Dank, Suza, und gute Besserung."
+   ]
+  ]
+ },
+ "s47": {
+  "src": "audio/s46.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Bei uns im Studio ist die junge Autorin Suza Holm. Ihr Fantasyroman „Jenseits von Zaron“ ist gerade erschienen. Suza, macht Schreiben eigentlich Spaß?"
+   ],
+   [
+    "Suza Holm",
+    "Ja, sehr. Aber es kostet auch viel Kraft. Manchmal sitze ich drei Stunden an einem einzigen Satz. Freude und harte Arbeit gehören für mich zusammen."
+   ],
+   [
+    "Moderator",
+    "Wann haben Sie mit dem Buch angefangen?"
+   ],
+   [
+    "Suza Holm",
+    "Mit zwölf habe ich kleine Gedichte geschrieben. Die Arbeit an dem Roman begann erst, als ich fünfzehn war."
+   ],
+   [
+    "Moderator",
+    "Wollten Sie damals schon ein Buch veröffentlichen?"
+   ],
+   [
+    "Suza Holm",
+    "Nein, daran habe ich überhaupt nicht gedacht. Ich habe nur für mich geschrieben."
+   ],
+   [
+    "Moderator",
+    "Und wie wurde daraus dann doch ein Buch?"
+   ],
+   [
+    "Suza Holm",
+    "Zuerst habe ich einige Kapitel ins Internet gestellt. Die Kommentare waren toll, das hat mir Mut gemacht. Den Kontakt zum Verlag hat dann aber meine Deutschlehrerin hergestellt."
+   ],
+   [
+    "Moderator",
+    "Erkennen Ihre Freunde sich in den Figuren wieder?"
+   ],
+   [
+    "Suza Holm",
+    "Sie suchen immer danach! Aber ich beschreibe absichtlich niemanden aus meinem Umfeld. Alle Figuren sind erfunden."
+   ],
+   [
+    "Moderator",
+    "Wissen Sie vorher schon, wie die Geschichte weitergeht?"
+   ],
+   [
+    "Suza Holm",
+    "Nie ganz genau. Ich kenne den Anfang und vielleicht das Ende. Dazwischen überraschen mich meine Figuren selbst."
+   ],
+   [
+    "Moderator",
+    "Haben Sie literarische Vorbilder?"
+   ],
+   [
+    "Suza Holm",
+    "Ich lese viel, aber ein bestimmtes Vorbild habe ich nicht. Ich möchte meinen eigenen Stil finden."
+   ],
+   [
+    "Moderator",
+    "Würden Sie uns ein Stück aus dem Buch vorlesen?"
+   ],
+   [
+    "Suza Holm",
+    "Heute lieber nicht, ich bin ziemlich erkältet. Aber am Freitag lese ich in der Stadtbücherei."
+   ],
+   [
+    "Moderator",
+    "Dann sagen Sie uns noch: Brauchen Sie beim Schreiben absolute Ruhe?"
+   ],
+   [
+    "Suza Holm",
+    "Gar nicht. Ich schreibe im Zug, im Café, oft sogar mit lauter Musik."
+   ],
+   [
+    "Moderator",
+    "Vielen Dank, Suza, und gute Besserung."
+   ]
+  ]
+ },
+ "s48": {
+  "src": "audio/s48.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Unser Thema heute: Au-pair. Zu Gast ist Julia, die ein Jahr in Frankreich verbracht hat. Julia, waren Sie schon als Schülerin im Ausland?"
+   ],
+   [
+    "Julia",
+    "Nein. An unserer Schule gab es zwar einen Austausch, aber das hat mich damals nicht interessiert. Wir hatten nur einmal einen amerikanischen Gastschüler. Unsere Lehrer haben sich gefreut und ständig Englisch mit ihm gesprochen."
+   ],
+   [
+    "Moderator",
+    "Warum dann Frankreich? Die meisten Au-pairs gehen doch in die USA oder nach England."
+   ],
+   [
+    "Julia",
+    "Genau, Frankreich ist nicht so gefragt. Deshalb findet man dort leichter eine Familie. Ich hatte auch an die französische Schweiz gedacht, aber Frankreich reizte mich mehr."
+   ],
+   [
+    "Moderator",
+    "Die Schweiz hat ja sogar etwas mit der Geschichte der Au-pairs zu tun."
+   ],
+   [
+    "Julia",
+    "Ja, früher schickten Schweizer Familien ihre Töchter in andere Landesteile. Sie halfen dort im Haushalt und lernten nebenbei die Sprache, ganz ohne Unterricht."
+   ],
+   [
+    "Moderator",
+    "Was raten Sie jungen Leuten, die so etwas planen?"
+   ],
+   [
+    "Julia",
+    "Schließen Sie unbedingt einen schriftlichen Vertrag mit der Familie. Darin stehen Arbeitszeit, Taschengeld und freie Tage."
+   ],
+   [
+    "Moderator",
+    "Und die Kosten für die Vermittlung? Viele klagen, das sei zu teuer."
+   ],
+   [
+    "Julia",
+    "Ich finde sie angemessen. Dafür hat man einen Ansprechpartner, wenn es Probleme gibt."
+   ],
+   [
+    "Moderator",
+    "Was haben Sie mit den Kindern unternommen?"
+   ],
+   [
+    "Julia",
+    "Wir wohnten in einem Vorort und sind oft mit dem Zug nach Paris gefahren, in den Zoo oder in die Parks."
+   ],
+   [
+    "Moderator",
+    "Haben Sie sich am Anfang fremd gefühlt?"
+   ],
+   [
+    "Julia",
+    "Komischerweise nie. Ich gehörte vom ersten Tag an dazu."
+   ],
+   [
+    "Moderator",
+    "Und haben Sie im Sprachkurs gut Französisch gelernt?"
+   ],
+   [
+    "Julia",
+    "Der Kurs war nett, aber am meisten habe ich beim Abendessen mit der Familie gelernt. Kinder verbessern einen sofort!"
+   ],
+   [
+    "Moderator",
+    "Vielen Dank, Julia."
+   ]
+  ]
+ },
+ "s49": {
+  "src": "audio/s49.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Carina ist siebzehn, geht noch zur Schule und steht schon vor der Kamera. Carina, ist es in Deutschland besonders schwer, Schauspielerin zu werden?"
+   ],
+   [
+    "Carina",
+    "Der Anfang ist überall schwer. Kolleginnen aus England und Frankreich erzählen mir genau das Gleiche."
+   ],
+   [
+    "Moderator",
+    "Steht der Beruf für Sie an erster Stelle?"
+   ],
+   [
+    "Carina",
+    "Nein. Meine Familie und meine Freunde sind mir wichtiger. Ohne sie könnte ich das gar nicht machen."
+   ],
+   [
+    "Moderator",
+    "Wie sind Sie zu Ihrer Agentur gekommen?"
+   ],
+   [
+    "Carina",
+    "Ich habe mit einer Freundin ein kleines Video gedreht und hingeschickt. Zwei Tage später kam der Anruf."
+   ],
+   [
+    "Moderator",
+    "Für Ihren letzten Film mussten Sie sich verändern, oder?"
+   ],
+   [
+    "Carina",
+    "Ja, ich spielte eine Sportlerin und musste vorher mit ärztlicher Hilfe eine Diät machen. Man hat mich danach kaum wiedererkannt. Noch einmal möchte ich das nicht."
+   ],
+   [
+    "Moderator",
+    "Mögen Sie lieber gefühlvolle Rollen oder Action?"
+   ],
+   [
+    "Carina",
+    "Action, ganz klar! Rennen, springen, kämpfen, das macht mir am meisten Spaß."
+   ],
+   [
+    "Moderator",
+    "Sie fehlen oft im Unterricht. Gab es Ärger mit dem Direktor?"
+   ],
+   [
+    "Carina",
+    "Nein, er war von Anfang an sehr verständnisvoll und gibt mir immer frei."
+   ],
+   [
+    "Moderator",
+    "Und Ihre Eltern?"
+   ],
+   [
+    "Carina",
+    "Die waren zuerst dagegen. Sie hatten Angst um meine Noten. Erst nach dem ersten Film haben sie ihre Meinung geändert."
+   ],
+   [
+    "Moderator",
+    "Ist es schwierig, zwischen Schule und Drehort zu wechseln?"
+   ],
+   [
+    "Carina",
+    "Ja, sehr. Gestern Filmstar, heute Mathearbeit, daran habe ich mich noch nicht gewöhnt."
+   ],
+   [
+    "Moderator",
+    "Müssen Sie die Texte genau auswendig lernen?"
+   ],
+   [
+    "Carina",
+    "Den Inhalt muss man natürlich kennen. Aber bei Gesprächen dürfen wir auch eigene Sätze erfinden."
+   ],
+   [
+    "Moderator",
+    "Welchen Rat haben Sie für junge Leute mit dem gleichen Traum?"
+   ],
+   [
+    "Carina",
+    "Geht ins Theater, schaut viele Filme und beobachtet, wie andere spielen. Dabei lernt man am meisten."
+   ],
+   [
+    "Moderator",
+    "Danke, Carina."
+   ]
+  ]
+ },
+ "s50": {
+  "src": "audio/s49.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Carina ist siebzehn, geht noch zur Schule und steht schon vor der Kamera. Carina, ist es in Deutschland besonders schwer, Schauspielerin zu werden?"
+   ],
+   [
+    "Carina",
+    "Der Anfang ist überall schwer. Kolleginnen aus England und Frankreich erzählen mir genau das Gleiche."
+   ],
+   [
+    "Moderator",
+    "Steht der Beruf für Sie an erster Stelle?"
+   ],
+   [
+    "Carina",
+    "Nein. Meine Familie und meine Freunde sind mir wichtiger. Ohne sie könnte ich das gar nicht machen."
+   ],
+   [
+    "Moderator",
+    "Wie sind Sie zu Ihrer Agentur gekommen?"
+   ],
+   [
+    "Carina",
+    "Ich habe mit einer Freundin ein kleines Video gedreht und hingeschickt. Zwei Tage später kam der Anruf."
+   ],
+   [
+    "Moderator",
+    "Für Ihren letzten Film mussten Sie sich verändern, oder?"
+   ],
+   [
+    "Carina",
+    "Ja, ich spielte eine Sportlerin und musste vorher mit ärztlicher Hilfe eine Diät machen. Man hat mich danach kaum wiedererkannt. Noch einmal möchte ich das nicht."
+   ],
+   [
+    "Moderator",
+    "Mögen Sie lieber gefühlvolle Rollen oder Action?"
+   ],
+   [
+    "Carina",
+    "Action, ganz klar! Rennen, springen, kämpfen, das macht mir am meisten Spaß."
+   ],
+   [
+    "Moderator",
+    "Sie fehlen oft im Unterricht. Gab es Ärger mit dem Direktor?"
+   ],
+   [
+    "Carina",
+    "Nein, er war von Anfang an sehr verständnisvoll und gibt mir immer frei."
+   ],
+   [
+    "Moderator",
+    "Und Ihre Eltern?"
+   ],
+   [
+    "Carina",
+    "Die waren zuerst dagegen. Sie hatten Angst um meine Noten. Erst nach dem ersten Film haben sie ihre Meinung geändert."
+   ],
+   [
+    "Moderator",
+    "Ist es schwierig, zwischen Schule und Drehort zu wechseln?"
+   ],
+   [
+    "Carina",
+    "Ja, sehr. Gestern Filmstar, heute Mathearbeit, daran habe ich mich noch nicht gewöhnt."
+   ],
+   [
+    "Moderator",
+    "Müssen Sie die Texte genau auswendig lernen?"
+   ],
+   [
+    "Carina",
+    "Den Inhalt muss man natürlich kennen. Aber bei Gesprächen dürfen wir auch eigene Sätze erfinden."
+   ],
+   [
+    "Moderator",
+    "Welchen Rat haben Sie für junge Leute mit dem gleichen Traum?"
+   ],
+   [
+    "Carina",
+    "Geht ins Theater, schaut viele Filme und beobachtet, wie andere spielen. Dabei lernt man am meisten."
+   ],
+   [
+    "Moderator",
+    "Danke, Carina."
+   ]
+  ]
+ },
+ "s51": {
+  "src": "audio/s51.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Ich bin heute in einer Jugendherberge in Bayern. Vor mir steht die Leiterin, eine fröhliche Frau mit kurzen, blondierten Haaren. Guten Tag, Frau Schenk. Oder soll ich Angie sagen?"
+   ],
+   [
+    "Frau Schenk",
+    "Gern! So nennen mich alle, seit ich ein Kind war."
+   ],
+   [
+    "Moderator",
+    "Man hört, dass Sie nicht von hier sind."
+   ],
+   [
+    "Frau Schenk",
+    "Ich komme aus Hamburg, lebe aber schon seit über zwanzig Jahren in Bayern."
+   ],
+   [
+    "Moderator",
+    "Ich muss gestehen: Meine Erinnerungen an Jugendherbergen sind schlecht. Kalte Duschen, dünner Tee, strenge Hausregeln."
+   ],
+   [
+    "Frau Schenk",
+    "Das ist lange vorbei! Bei uns gibt es Zimmer mit zwei bis höchstens sechs Betten, viele mit eigenem Bad."
+   ],
+   [
+    "Moderator",
+    "Keine großen Schlafsäle mehr?"
+   ],
+   [
+    "Frau Schenk",
+    "Nein, die haben wir beim Umbau abgeschafft."
+   ],
+   [
+    "Moderator",
+    "Und schlafen Jungen und Mädchen getrennt?"
+   ],
+   [
+    "Frau Schenk",
+    "Bei Schulklassen ja, da achten wir streng darauf. Bei Familien und anderen Gästen spielt das keine Rolle."
+   ],
+   [
+    "Moderator",
+    "Was kommt auf den Tisch?"
+   ],
+   [
+    "Frau Schenk",
+    "Das hängt von der Gruppe ab. Sportler bekommen viele Nudeln, andere essen vegetarisch oder ohne Schweinefleisch. Wir fragen vorher nach."
+   ],
+   [
+    "Moderator",
+    "Gibt es oft Ärger mit den Schülern?"
+   ],
+   [
+    "Frau Schenk",
+    "Selten. Klassen vom Land sind meistens besonders höflich. Bei Großstadtkindern muss ich manchmal etwas lauter werden."
+   ],
+   [
+    "Moderator",
+    "Draußen habe ich Pferde gesehen. Kann man bei Ihnen auch reiten?"
+   ],
+   [
+    "Frau Schenk",
+    "Die gehören dem Bauern nebenan. Wir bieten Klettern, Radfahren und Tischtennis an, aber kein Reiten."
+   ],
+   [
+    "Moderator",
+    "Sie wohnen auch hier im Haus. Ist das teuer? Eine Wohnung dieser Größe kostet in der Gegend sicher achthundert Euro."
+   ],
+   [
+    "Frau Schenk",
+    "Das stimmt, aber ich zahle nur die Hälfte, weil es eine Dienstwohnung ist. Dafür klingelt es auch nachts mal."
+   ],
+   [
+    "Moderator",
+    "Frau Schenk, vielen Dank für den Rundgang."
+   ]
+  ]
+ },
+ "s52": {
+  "src": "audio/s51.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Ich bin heute in einer Jugendherberge in Bayern. Vor mir steht die Leiterin, eine fröhliche Frau mit kurzen, blondierten Haaren. Guten Tag, Frau Schenk. Oder soll ich Angie sagen?"
+   ],
+   [
+    "Frau Schenk",
+    "Gern! So nennen mich alle, seit ich ein Kind war."
+   ],
+   [
+    "Moderator",
+    "Man hört, dass Sie nicht von hier sind."
+   ],
+   [
+    "Frau Schenk",
+    "Ich komme aus Hamburg, lebe aber schon seit über zwanzig Jahren in Bayern."
+   ],
+   [
+    "Moderator",
+    "Ich muss gestehen: Meine Erinnerungen an Jugendherbergen sind schlecht. Kalte Duschen, dünner Tee, strenge Hausregeln."
+   ],
+   [
+    "Frau Schenk",
+    "Das ist lange vorbei! Bei uns gibt es Zimmer mit zwei bis höchstens sechs Betten, viele mit eigenem Bad."
+   ],
+   [
+    "Moderator",
+    "Keine großen Schlafsäle mehr?"
+   ],
+   [
+    "Frau Schenk",
+    "Nein, die haben wir beim Umbau abgeschafft."
+   ],
+   [
+    "Moderator",
+    "Und schlafen Jungen und Mädchen getrennt?"
+   ],
+   [
+    "Frau Schenk",
+    "Bei Schulklassen ja, da achten wir streng darauf. Bei Familien und anderen Gästen spielt das keine Rolle."
+   ],
+   [
+    "Moderator",
+    "Was kommt auf den Tisch?"
+   ],
+   [
+    "Frau Schenk",
+    "Das hängt von der Gruppe ab. Sportler bekommen viele Nudeln, andere essen vegetarisch oder ohne Schweinefleisch. Wir fragen vorher nach."
+   ],
+   [
+    "Moderator",
+    "Gibt es oft Ärger mit den Schülern?"
+   ],
+   [
+    "Frau Schenk",
+    "Selten. Klassen vom Land sind meistens besonders höflich. Bei Großstadtkindern muss ich manchmal etwas lauter werden."
+   ],
+   [
+    "Moderator",
+    "Draußen habe ich Pferde gesehen. Kann man bei Ihnen auch reiten?"
+   ],
+   [
+    "Frau Schenk",
+    "Die gehören dem Bauern nebenan. Wir bieten Klettern, Radfahren und Tischtennis an, aber kein Reiten."
+   ],
+   [
+    "Moderator",
+    "Sie wohnen auch hier im Haus. Ist das teuer? Eine Wohnung dieser Größe kostet in der Gegend sicher achthundert Euro."
+   ],
+   [
+    "Frau Schenk",
+    "Das stimmt, aber ich zahle nur die Hälfte, weil es eine Dienstwohnung ist. Dafür klingelt es auch nachts mal."
+   ],
+   [
+    "Moderator",
+    "Frau Schenk, vielen Dank für den Rundgang."
+   ]
+  ]
+ },
+ "s53": {
+  "src": "audio/s53.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Rasen mähen gegen Klavierstunden: So funktioniert die Internetplattform „Zeitplan“. Mein Gast ist Herr Karimov. Haben Sie die Plattform vor sechs Jahren gegründet?"
+   ],
+   [
+    "Herr Karimov",
+    "Nein, das waren zwei Studentinnen. Ich bin vor sechs Jahren als Mitglied dazugekommen und leite heute unsere Gruppe."
+   ],
+   [
+    "Moderatorin",
+    "Wie funktioniert das genau?"
+   ],
+   [
+    "Herr Karimov",
+    "Wer eine Stunde hilft, bekommt eine Stunde gutgeschrieben. Dafür kann er sich später selbst helfen lassen. Geld gibt es keins."
+   ],
+   [
+    "Moderatorin",
+    "Sie reparieren vor allem Dinge. Hatten Sie früher eine eigene Firma?"
+   ],
+   [
+    "Herr Karimov",
+    "Nein, ich war dreißig Jahre lang als Elektriker angestellt."
+   ],
+   [
+    "Moderatorin",
+    "Und wie kamen Sie auf die Idee mitzumachen? Brauchten Sie nach dem Umzug aufs Land Hilfe?"
+   ],
+   [
+    "Herr Karimov",
+    "Eigentlich nicht, ich kam gut allein zurecht. Ich wollte einfach neue Leute kennenlernen."
+   ],
+   [
+    "Moderatorin",
+    "Wollen alle Mitglieder für ihre Arbeit etwas zurückhaben?"
+   ],
+   [
+    "Herr Karimov",
+    "Nicht immer. Manche schenken ihre Stunden sogar her, vor allem an Kranke."
+   ],
+   [
+    "Moderatorin",
+    "Wer ruft Sie am häufigsten an? Frauen, die allein leben?"
+   ],
+   [
+    "Herr Karimov",
+    "Das denken viele. Meistens sind es junge Familien, denen einfach die Zeit fehlt."
+   ],
+   [
+    "Moderatorin",
+    "Beschweren sich die Handwerksbetriebe nicht über die Konkurrenz?"
+   ],
+   [
+    "Herr Karimov",
+    "Kaum jemand sieht das so. Wir machen nur Kleinigkeiten. Für große Arbeiten empfehlen wir immer eine Firma."
+   ],
+   [
+    "Moderatorin",
+    "Gibt es etwas, das Sie nicht so gern tun?"
+   ],
+   [
+    "Herr Karimov",
+    "Ja, den Papierkram. Listen, Briefe, Abrechnungen, das schiebe ich gern vor mir her."
+   ],
+   [
+    "Moderatorin",
+    "Was muss man tun, um Mitglied zu werden?"
+   ],
+   [
+    "Herr Karimov",
+    "Eine Anmeldung im Internet reicht nicht. Man muss zu einem Gespräch zu uns kommen, denn Vertrauen ist wichtig."
+   ],
+   [
+    "Moderatorin",
+    "Haben Sie selbst auch schon Hilfe bekommen?"
+   ],
+   [
+    "Herr Karimov",
+    "Oh ja. Nach einer Knieoperation durfte ich sechs Wochen lang nicht Auto fahren. Da hat mich eine Nachbarin überall hingebracht."
+   ],
+   [
+    "Moderatorin",
+    "Herr Karimov, vielen Dank."
+   ]
+  ]
+ },
+ "s54": {
+  "src": "audio/s54.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Mit dem Motorrad um die Welt: Die Journalistin Nadine Wagner hat es gewagt. Frau Wagner, seit wann sind Sie zurück?"
+   ],
+   [
+    "Nadine Wagner",
+    "Schon seit über einem Jahr. Ich habe inzwischen ein Buch darüber geschrieben."
+   ],
+   [
+    "Moderator",
+    "Hatten Sie vorher keine Angst?"
+   ],
+   [
+    "Nadine Wagner",
+    "Doch, natürlich! Allein als Frau, die Technik, die Grenzen. Ich habe nächtelang wach gelegen und überlegt, ob das vernünftig ist."
+   ],
+   [
+    "Moderator",
+    "Sind Sie die ganze Strecke gefahren?"
+   ],
+   [
+    "Nadine Wagner",
+    "Nein, über die Ozeane ging es mit dem Flugzeug. Das Motorrad kam mit dem Schiff nach."
+   ],
+   [
+    "Moderator",
+    "Mussten Sie Ihre Stelle kündigen?"
+   ],
+   [
+    "Nadine Wagner",
+    "Das war nicht nötig. Mein Vertrag bei der Zeitung lief gerade aus, es war also der ideale Moment."
+   ],
+   [
+    "Moderator",
+    "Was haben Ihre Freunde gesagt?"
+   ],
+   [
+    "Nadine Wagner",
+    "Die einen waren begeistert, die anderen hielten mich für verrückt. Dazwischen gab es nichts."
+   ],
+   [
+    "Moderator",
+    "Waren Sie immer allein unterwegs?"
+   ],
+   [
+    "Nadine Wagner",
+    "Meistens. Nur in Tadschikistan habe ich mich für zwei Wochen einer Gruppe von Motorradfahrern angeschlossen. Die Straßen dort sind sehr gefährlich."
+   ],
+   [
+    "Moderator",
+    "So eine Reise kostet viel. Ist jetzt Ihr ganzes Geld weg?"
+   ],
+   [
+    "Nadine Wagner",
+    "Zum Glück nicht, etwa die Hälfte habe ich noch. Ich habe einfach gelebt und unterwegs ab und zu gearbeitet, in einem Hostel und auf einer Farm. Außerdem habe ich Artikel verkauft."
+   ],
+   [
+    "Moderator",
+    "Was hat Ihnen am meisten gefehlt? Die eigene Wohnung?"
+   ],
+   [
+    "Nadine Wagner",
+    "Nein, die habe ich keinen Tag vermisst. Meine Schwester und ihre Kinder fehlten mir sehr."
+   ],
+   [
+    "Moderator",
+    "War es schwer, danach wieder Arbeit zu finden?"
+   ],
+   [
+    "Nadine Wagner",
+    "Überhaupt nicht. Nach zwei Wochen hatte ich eine Stelle bei einem Reisemagazin."
+   ],
+   [
+    "Moderator",
+    "Das passt ja perfekt. Vielen Dank, Frau Wagner."
+   ]
+  ]
+ },
+ "s55": {
+  "src": "audio/s55.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Markus ist Biologe und forscht seit vier Monaten in Boston. Heute ist er am Telefon. Markus, waren Sie schon während des Studiums an einer amerikanischen Universität?"
+   ],
+   [
+    "Markus",
+    "Nein, ich habe erst mein Studium in Bonn abgeschlossen. Danach bin ich gegangen."
+   ],
+   [
+    "Moderatorin",
+    "Warum gerade Boston?"
+   ],
+   [
+    "Markus",
+    "Die Gruppe hier gehört in meinem Fach zu den erfolgreichsten der Welt. In so einem Team wollte ich unbedingt mitarbeiten."
+   ],
+   [
+    "Moderatorin",
+    "Da braucht man wohl viel Glück, um eine Stelle zu bekommen."
+   ],
+   [
+    "Markus",
+    "Glück ist nicht entscheidend. Man braucht gute Noten, eine klare Idee und muss sich rechtzeitig bewerben."
+   ],
+   [
+    "Moderatorin",
+    "Sind Sie jetzt eigentlich noch Student oder schon berufstätig?"
+   ],
+   [
+    "Markus",
+    "Irgendwo dazwischen. Die Ausbildung ist fertig, aber einen richtigen Beruf habe ich noch nicht. Ich schreibe hier meine Doktorarbeit."
+   ],
+   [
+    "Moderatorin",
+    "Fühlten Sie sich gut vorbereitet?"
+   ],
+   [
+    "Markus",
+    "Ja, sehr. Was ich in Bonn im Labor gelernt habe, kann ich hier jeden Tag brauchen."
+   ],
+   [
+    "Moderatorin",
+    "Und die ersten Wochen? Gab es Probleme?"
+   ],
+   [
+    "Markus",
+    "Kaum. Die Kollegen haben mich vom Flughafen abgeholt und mir sogar ein Zimmer besorgt."
+   ],
+   [
+    "Moderatorin",
+    "Sind Sie in der neuen Umgebung noch nervös?"
+   ],
+   [
+    "Markus",
+    "In den ersten Tagen war ich es, das hat sich aber schnell gelegt. Heute fühle ich mich hier zu Hause."
+   ],
+   [
+    "Moderatorin",
+    "Wie sind die Arbeitsbedingungen?"
+   ],
+   [
+    "Markus",
+    "Ausgezeichnet. Moderne Geräte, genug Geld für Versuche und ein Chef, der immer Zeit hat."
+   ],
+   [
+    "Moderatorin",
+    "Amerikanische Studenten müssen sich früh für einen Beruf entscheiden. Wie finden Sie das?"
+   ],
+   [
+    "Markus",
+    "Das finde ich gut. So wissen sie genau, wofür sie lernen, und verlieren keine Zeit."
+   ],
+   [
+    "Moderatorin",
+    "Gibt es auch etwas, das in Deutschland besser ist?"
+   ],
+   [
+    "Markus",
+    "Ja. Bei uns muss man ständig Referate und Vorträge halten. Das mochte ich früher nicht, aber jetzt ist es ein echter Vorteil."
+   ],
+   [
+    "Moderatorin",
+    "Markus, weiterhin viel Erfolg!"
+   ]
+  ]
+ },
+ "s56": {
+  "src": "audio/s55.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Markus ist Biologe und forscht seit vier Monaten in Boston. Heute ist er am Telefon. Markus, waren Sie schon während des Studiums an einer amerikanischen Universität?"
+   ],
+   [
+    "Markus",
+    "Nein, ich habe erst mein Studium in Bonn abgeschlossen. Danach bin ich gegangen."
+   ],
+   [
+    "Moderatorin",
+    "Warum gerade Boston?"
+   ],
+   [
+    "Markus",
+    "Die Gruppe hier gehört in meinem Fach zu den erfolgreichsten der Welt. In so einem Team wollte ich unbedingt mitarbeiten."
+   ],
+   [
+    "Moderatorin",
+    "Da braucht man wohl viel Glück, um eine Stelle zu bekommen."
+   ],
+   [
+    "Markus",
+    "Glück ist nicht entscheidend. Man braucht gute Noten, eine klare Idee und muss sich rechtzeitig bewerben."
+   ],
+   [
+    "Moderatorin",
+    "Sind Sie jetzt eigentlich noch Student oder schon berufstätig?"
+   ],
+   [
+    "Markus",
+    "Irgendwo dazwischen. Die Ausbildung ist fertig, aber einen richtigen Beruf habe ich noch nicht. Ich schreibe hier meine Doktorarbeit."
+   ],
+   [
+    "Moderatorin",
+    "Fühlten Sie sich gut vorbereitet?"
+   ],
+   [
+    "Markus",
+    "Ja, sehr. Was ich in Bonn im Labor gelernt habe, kann ich hier jeden Tag brauchen."
+   ],
+   [
+    "Moderatorin",
+    "Und die ersten Wochen? Gab es Probleme?"
+   ],
+   [
+    "Markus",
+    "Kaum. Die Kollegen haben mich vom Flughafen abgeholt und mir sogar ein Zimmer besorgt."
+   ],
+   [
+    "Moderatorin",
+    "Sind Sie in der neuen Umgebung noch nervös?"
+   ],
+   [
+    "Markus",
+    "In den ersten Tagen war ich es, das hat sich aber schnell gelegt. Heute fühle ich mich hier zu Hause."
+   ],
+   [
+    "Moderatorin",
+    "Wie sind die Arbeitsbedingungen?"
+   ],
+   [
+    "Markus",
+    "Ausgezeichnet. Moderne Geräte, genug Geld für Versuche und ein Chef, der immer Zeit hat."
+   ],
+   [
+    "Moderatorin",
+    "Amerikanische Studenten müssen sich früh für einen Beruf entscheiden. Wie finden Sie das?"
+   ],
+   [
+    "Markus",
+    "Das finde ich gut. So wissen sie genau, wofür sie lernen, und verlieren keine Zeit."
+   ],
+   [
+    "Moderatorin",
+    "Gibt es auch etwas, das in Deutschland besser ist?"
+   ],
+   [
+    "Markus",
+    "Ja. Bei uns muss man ständig Referate und Vorträge halten. Das mochte ich früher nicht, aber jetzt ist es ein echter Vorteil."
+   ],
+   [
+    "Moderatorin",
+    "Markus, weiterhin viel Erfolg!"
+   ]
+  ]
+ },
+ "s57": {
+  "src": "audio/s57.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Er moderiert Sportsendungen und unterrichtet an der Hochschule: Willkommen, Professor Steiner. Nach so vielen Jahren sind Sie vor der Kamera sicher ganz ruhig."
+   ],
+   [
+    "Professor Steiner",
+    "Von wegen! Kurz vor der Sendung habe ich immer noch Herzklopfen. Aber das gehört dazu."
+   ],
+   [
+    "Moderatorin",
+    "Was ist Ihnen im Unterricht wichtig?"
+   ],
+   [
+    "Professor Steiner",
+    "Theorie allein genügt nicht. Meine Studierenden müssen das Gelernte auch anwenden. Sie drehen eigene Beiträge und machen eine Radiosendung."
+   ],
+   [
+    "Moderatorin",
+    "Drehen Sie in Ihrer Freizeit auch selbst, vielleicht experimentelle Filme?"
+   ],
+   [
+    "Professor Steiner",
+    "Nein, in meiner Freizeit koche ich und sehe mir gern alte Filme an. Das genügt mir."
+   ],
+   [
+    "Moderatorin",
+    "Soll man sich als Journalist auf ein Medium spezialisieren, zum Beispiel aufs Radio?"
+   ],
+   [
+    "Professor Steiner",
+    "Das war früher so. Heute muss man alles können: schreiben, sprechen, filmen und schneiden."
+   ],
+   [
+    "Moderatorin",
+    "Viele junge Leute träumen davon, Sportjournalist zu werden. Ist das noch realistisch?"
+   ],
+   [
+    "Professor Steiner",
+    "Aber ja. Es ist nicht leicht, doch wer gut und fleißig ist, hat durchaus Chancen."
+   ],
+   [
+    "Moderatorin",
+    "Welche Eigenschaft ist die wichtigste?"
+   ],
+   [
+    "Professor Steiner",
+    "Neugier! Ein Journalist muss Lust haben, Neues zu entdecken und Fragen zu stellen."
+   ],
+   [
+    "Moderatorin",
+    "Sie haben früher selbst Fußball gespielt. Haben Sie wegen einer Verletzung aufgehört?"
+   ],
+   [
+    "Professor Steiner",
+    "Nein, verletzt war ich nie. Neben dem Studium fehlte mir einfach die Zeit zum Training."
+   ],
+   [
+    "Moderatorin",
+    "Und dann kam das Fernsehen?"
+   ],
+   [
+    "Professor Steiner",
+    "Ja, schon während meines Journalistik-Studiums durfte ich fürs ZDF Fußballspiele moderieren."
+   ],
+   [
+    "Moderatorin",
+    "Darf man als Moderator eigentlich Fan sein?"
+   ],
+   [
+    "Professor Steiner",
+    "Zu Hause schon, aber nicht im Studio. Dort muss ich alle Sportler gleich behandeln, das ist mir sehr wichtig."
+   ],
+   [
+    "Moderatorin",
+    "Was raten Sie Abiturienten?"
+   ],
+   [
+    "Professor Steiner",
+    "Probieren Sie verschiedene Berufe aus, zum Beispiel in Praktika. Danach kann man sich viel besser entscheiden."
+   ],
+   [
+    "Moderatorin",
+    "Vielen Dank, Herr Professor Steiner."
+   ]
+  ]
+ },
+ "s59": {
+  "src": "audio/s59.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Unser Thema heute: Arbeiten auf der Alm. Meine Gäste sind der Bergbauer Josef Gasser und Eva Janke aus Bremen. Haben Sie sich im Urlaub kennengelernt?"
+   ],
+   [
+    "Josef Gasser",
+    "Nein, wir sehen uns heute zum ersten Mal."
+   ],
+   [
+    "Moderatorin",
+    "Herr Gasser, Sie sind ein echter Tiroler, oder?"
+   ],
+   [
+    "Josef Gasser",
+    "Das denken alle. Geboren bin ich in Bayern, der Hof in Tirol gehörte meinem Onkel."
+   ],
+   [
+    "Moderatorin",
+    "Können Sie von Milch und Käse leben?"
+   ],
+   [
+    "Josef Gasser",
+    "Kaum. Ohne Hilfe vom Staat und die Zimmer für Gäste ginge es nicht."
+   ],
+   [
+    "Moderatorin",
+    "Und die steilen Wiesen? Gibt es dafür Maschinen?"
+   ],
+   [
+    "Josef Gasser",
+    "Dort oben nicht. Da mähen wir noch wie früher mit der Hand."
+   ],
+   [
+    "Moderatorin",
+    "Manche sagen, man solle die Berge einfach der Natur überlassen."
+   ],
+   [
+    "Josef Gasser",
+    "Das wäre falsch. Wenn niemand mehr mäht, wächst alles zu, und die Gefahr durch Lawinen steigt."
+   ],
+   [
+    "Moderatorin",
+    "Frau Janke, Sie sind früher viel geflogen."
+   ],
+   [
+    "Eva Janke",
+    "Ja, dreimal im Jahr, Hauptsache weit weg. Das reizt mich heute gar nicht mehr."
+   ],
+   [
+    "Moderatorin",
+    "Wie war Ihr erster Sommer auf der Alm? Wollten Sie aufgeben?"
+   ],
+   [
+    "Eva Janke",
+    "Nach drei Tagen tat mir alles weh. Trotzdem bin ich bis zum Schluss geblieben, und darauf bin ich stolz."
+   ],
+   [
+    "Moderatorin",
+    "Ist das denn noch Erholung?"
+   ],
+   [
+    "Eva Janke",
+    "Mehr als jeder Strandurlaub! Abends bin ich müde, aber mein Kopf ist ganz frei."
+   ],
+   [
+    "Moderatorin",
+    "Welche Arbeiten gibt es dort?"
+   ],
+   [
+    "Eva Janke",
+    "Ganz unterschiedliche: Tiere versorgen, Käse machen, kochen, Zäune reparieren oder auf die Kinder aufpassen."
+   ],
+   [
+    "Moderatorin",
+    "Und wie lange muss man bleiben?"
+   ],
+   [
+    "Josef Gasser",
+    "Das entscheidet jeder selbst. Manche kommen für eine Woche, andere für den ganzen Sommer."
+   ],
+   [
+    "Moderatorin",
+    "Vielen Dank Ihnen beiden."
+   ]
+  ]
+ },
+ "s60": {
+  "src": "audio/s60.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Vanessa ist Grafikerin und hat keinen festen Wohnsitz. Sie arbeitet dort, wo es ihr gefällt. Vanessa, wollen Sie möglichst viele Länder sehen?"
+   ],
+   [
+    "Vanessa",
+    "Nein, darum geht es mir nicht. Ich möchte lieber wenige Orte richtig kennenlernen."
+   ],
+   [
+    "Moderator",
+    "Früher waren Sie in einer Werbeagentur angestellt. Warum sind Sie gegangen?"
+   ],
+   [
+    "Vanessa",
+    "Zu viele Überstunden, wenig Lob und immer nur Büro. So wollte ich nicht weiterarbeiten."
+   ],
+   [
+    "Moderator",
+    "Wo arbeiten Sie heute?"
+   ],
+   [
+    "Vanessa",
+    "Oft in Cafés oder Gemeinschaftsbüros. Das ist schön, aber manchmal lenken mich die Leute ab, und ich kann mich schlecht konzentrieren."
+   ],
+   [
+    "Moderator",
+    "Fehlt Ihnen nicht die Sicherheit einer festen Stelle?"
+   ],
+   [
+    "Vanessa",
+    "Die war mir nie besonders wichtig."
+   ],
+   [
+    "Moderator",
+    "Dann werden Sie also nie wieder Angestellte sein?"
+   ],
+   [
+    "Vanessa",
+    "Das würde ich so nicht sagen. Vielleicht passt es in zehn Jahren wieder, wer weiß?"
+   ],
+   [
+    "Moderator",
+    "Sie müssen ständig neue Kunden finden. Ist das nicht lästig?"
+   ],
+   [
+    "Vanessa",
+    "Es ist anstrengend, hat aber auch gute Seiten. Ich lerne dadurch viele Branchen kennen und kann Nein sagen."
+   ],
+   [
+    "Moderator",
+    "Was sagen Ihre Eltern? Würden sie auch gern so viel reisen?"
+   ],
+   [
+    "Vanessa",
+    "Um Himmels willen! Die sind am liebsten zu Hause in ihrem Garten."
+   ],
+   [
+    "Moderator",
+    "War es schwer, Ihre Sachen wegzugeben?"
+   ],
+   [
+    "Vanessa",
+    "Gar nicht. Möbel, Bücher, Kleider, nach zwei Wochenenden war alles verkauft, und ich fühlte mich leicht."
+   ],
+   [
+    "Moderator",
+    "Werden in Zukunft mehr Berufe ortsunabhängig sein?"
+   ],
+   [
+    "Vanessa",
+    "Das glaube ich nicht. Ärzte, Verkäufer oder Handwerker brauchen einen festen Ort. Daran wird sich nichts ändern."
+   ],
+   [
+    "Moderator",
+    "Haben Sie einen Tipp für Nachahmer?"
+   ],
+   [
+    "Vanessa",
+    "Ja, bleiben Sie mindestens zwei Monate an einem Ort. Wer dauernd weiterzieht, kommt nicht zum Arbeiten."
+   ],
+   [
+    "Moderator",
+    "Vielen Dank, Vanessa."
+   ]
+  ]
+ },
+ "s61": {
+  "src": "audio/s61.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Bei mir ist Roland Wünschmann, der Trainer von Viktoria Köln. Herr Wünschmann, ist das Ihr Hauptberuf?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Nein, ich bin Lehrer. Trainer bin ich nur abends und am Wochenende, und zwar ehrenamtlich. Selbst spiele ich schon lange nicht mehr."
+   ],
+   [
+    "Moderatorin",
+    "Ihre Mannschaft steht in der Verbandsliga weit oben. Wollen Sie aufsteigen?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Das ist in dieser Saison nicht unser Ziel. Aber wir möchten uns auch mit stärkeren Gegnern messen. Deshalb organisieren wir Freundschaftsspiele gegen Mannschaften aus höheren Ligen."
+   ],
+   [
+    "Moderatorin",
+    "Hat sich die Mannschaft verändert?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Nur wenig. Zu Beginn der Saison ist ein Spieler gegangen, weil er in München studiert."
+   ],
+   [
+    "Moderatorin",
+    "Haben Sie dafür jemanden gekauft?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Das machen wir grundsätzlich nicht. Neue Spieler holen wir immer aus unserer eigenen Jugend."
+   ],
+   [
+    "Moderatorin",
+    "Wo liegen Ihre Schwächen? In der Abwehr?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Nein, hinten stehen wir sehr sicher. Aber vorne müssten wir mehr Tore schießen."
+   ],
+   [
+    "Moderatorin",
+    "Wer wird Meister? Der 1. FC Mönchengladbach?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Sie sind stark, aber da lege ich mich nicht fest. Im Fußball ist alles möglich."
+   ],
+   [
+    "Moderatorin",
+    "Schule und Verein, wird das nicht zu viel?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Nein, das lässt sich gut verbinden. Nachmittags korrigiere ich Hefte, abends stehe ich auf dem Platz."
+   ],
+   [
+    "Moderatorin",
+    "Hilft Ihre Frau auch im Verein mit?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Sie interessiert sich überhaupt nicht für Fußball. Sie singt lieber im Chor."
+   ],
+   [
+    "Moderatorin",
+    "Und wie zufrieden ist der Vorstand mit Ihnen?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Sehr. Man hat mir gerade eine Verlängerung um drei Jahre angeboten und sich für meine Arbeit bedankt."
+   ],
+   [
+    "Moderatorin",
+    "Wünschen Sie sich mehr Unterstützung für die Jugend?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Da bin ich mit dem Verein rundum zufrieden. Wir haben gute Trainer und neue Plätze."
+   ],
+   [
+    "Moderatorin",
+    "Viel Glück für die Saison!"
+   ]
+  ]
+ },
+ "s62": {
+  "src": "audio/s61.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Bei mir ist Roland Wünschmann, der Trainer von Viktoria Köln. Herr Wünschmann, ist das Ihr Hauptberuf?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Nein, ich bin Lehrer. Trainer bin ich nur abends und am Wochenende, und zwar ehrenamtlich. Selbst spiele ich schon lange nicht mehr."
+   ],
+   [
+    "Moderatorin",
+    "Ihre Mannschaft steht in der Verbandsliga weit oben. Wollen Sie aufsteigen?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Das ist in dieser Saison nicht unser Ziel. Aber wir möchten uns auch mit stärkeren Gegnern messen. Deshalb organisieren wir Freundschaftsspiele gegen Mannschaften aus höheren Ligen."
+   ],
+   [
+    "Moderatorin",
+    "Hat sich die Mannschaft verändert?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Nur wenig. Zu Beginn der Saison ist ein Spieler gegangen, weil er in München studiert."
+   ],
+   [
+    "Moderatorin",
+    "Haben Sie dafür jemanden gekauft?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Das machen wir grundsätzlich nicht. Neue Spieler holen wir immer aus unserer eigenen Jugend."
+   ],
+   [
+    "Moderatorin",
+    "Wo liegen Ihre Schwächen? In der Abwehr?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Nein, hinten stehen wir sehr sicher. Aber vorne müssten wir mehr Tore schießen."
+   ],
+   [
+    "Moderatorin",
+    "Wer wird Meister? Der 1. FC Mönchengladbach?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Sie sind stark, aber da lege ich mich nicht fest. Im Fußball ist alles möglich."
+   ],
+   [
+    "Moderatorin",
+    "Schule und Verein, wird das nicht zu viel?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Nein, das lässt sich gut verbinden. Nachmittags korrigiere ich Hefte, abends stehe ich auf dem Platz."
+   ],
+   [
+    "Moderatorin",
+    "Hilft Ihre Frau auch im Verein mit?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Sie interessiert sich überhaupt nicht für Fußball. Sie singt lieber im Chor."
+   ],
+   [
+    "Moderatorin",
+    "Und wie zufrieden ist der Vorstand mit Ihnen?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Sehr. Man hat mir gerade eine Verlängerung um drei Jahre angeboten und sich für meine Arbeit bedankt."
+   ],
+   [
+    "Moderatorin",
+    "Wünschen Sie sich mehr Unterstützung für die Jugend?"
+   ],
+   [
+    "Roland Wünschmann",
+    "Da bin ich mit dem Verein rundum zufrieden. Wir haben gute Trainer und neue Plätze."
+   ],
+   [
+    "Moderatorin",
+    "Viel Glück für die Saison!"
+   ]
+  ]
+ },
+ "s64": {
+  "src": "audio/s64.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Meine Damen und Herren, ich begrüße die Schriftstellerin Miriam Preller. Frau Preller, man darf Ihnen gratulieren."
+   ],
+   [
+    "Miriam Preller",
+    "Danke! Nächsten Monat bekomme ich von der Universität Groningen die Doktorwürde. Ich freue mich riesig darauf."
+   ],
+   [
+    "Moderator",
+    "Sie schreiben nicht nur eigene Bücher."
+   ],
+   [
+    "Miriam Preller",
+    "Nein, ich übersetze auch, vor allem aus dem Niederländischen und dem Hebräischen."
+   ],
+   [
+    "Moderator",
+    "Darunter war das Tagebuch der Anne Frank. Waren Sie die Erste, die es ins Deutsche übertragen hat?"
+   ],
+   [
+    "Miriam Preller",
+    "Nein, es gab schon lange vorher eine Übersetzung. Ich habe an einer neuen Ausgabe gearbeitet und viel über Anne Frank geforscht."
+   ],
+   [
+    "Moderator",
+    "Eines Ihrer Bücher spielt in Venedig. Machen Sie dort regelmäßig Urlaub?"
+   ],
+   [
+    "Miriam Preller",
+    "Leider nicht. Ich war nur ein einziges Mal dort, für die Recherche."
+   ],
+   [
+    "Moderator",
+    "Woran denken Sie, wenn Sie sich an Ihre Kindheit erinnern?"
+   ],
+   [
+    "Miriam Preller",
+    "An den Krieg. An Sirenen, an Hunger, an die Nächte ohne Licht."
+   ],
+   [
+    "Moderator",
+    "Sie sind bei Pflegeeltern aufgewachsen. War das Verhältnis gut?"
+   ],
+   [
+    "Miriam Preller",
+    "Nein, es war schwierig. Man sprach kaum mit mir, und oft wurde geschimpft."
+   ],
+   [
+    "Moderator",
+    "Findet man davon etwas in Ihren Büchern?"
+   ],
+   [
+    "Miriam Preller",
+    "Ja, häufig. Viele meiner Figuren erleben Dinge, die ich selbst erlebt habe."
+   ],
+   [
+    "Moderator",
+    "Welches Buch haben Sie als Erstes gelesen? Einen russischen Roman?"
+   ],
+   [
+    "Miriam Preller",
+    "Den Roman aus Petersburg las ich erst viel später. Am Anfang stand ein altes Märchenbuch, das der Nachbarin gehörte."
+   ],
+   [
+    "Moderator",
+    "Und wo haben Sie gelesen? Im Keller?"
+   ],
+   [
+    "Miriam Preller",
+    "Nur wenn es Alarm gab. Mein Lieblingsplatz war oben auf dem Dachboden, da fand mich keiner."
+   ],
+   [
+    "Moderator",
+    "Haben Sie damals schon Tagebuch geschrieben?"
+   ],
+   [
+    "Miriam Preller",
+    "Heimlich. Meine Pflegemutter wollte das nicht. Sie meinte, das sei Zeitverschwendung."
+   ],
+   [
+    "Moderator",
+    "Zum Glück haben Sie nicht auf sie gehört. Vielen Dank, Frau Preller."
+   ]
+  ]
+ },
+ "s65": {
+  "src": "audio/s64.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Meine Damen und Herren, ich begrüße die Schriftstellerin Miriam Preller. Frau Preller, man darf Ihnen gratulieren."
+   ],
+   [
+    "Miriam Preller",
+    "Danke! Nächsten Monat bekomme ich von der Universität Groningen die Doktorwürde. Ich freue mich riesig darauf."
+   ],
+   [
+    "Moderator",
+    "Sie schreiben nicht nur eigene Bücher."
+   ],
+   [
+    "Miriam Preller",
+    "Nein, ich übersetze auch, vor allem aus dem Niederländischen und dem Hebräischen."
+   ],
+   [
+    "Moderator",
+    "Darunter war das Tagebuch der Anne Frank. Waren Sie die Erste, die es ins Deutsche übertragen hat?"
+   ],
+   [
+    "Miriam Preller",
+    "Nein, es gab schon lange vorher eine Übersetzung. Ich habe an einer neuen Ausgabe gearbeitet und viel über Anne Frank geforscht."
+   ],
+   [
+    "Moderator",
+    "Eines Ihrer Bücher spielt in Venedig. Machen Sie dort regelmäßig Urlaub?"
+   ],
+   [
+    "Miriam Preller",
+    "Leider nicht. Ich war nur ein einziges Mal dort, für die Recherche."
+   ],
+   [
+    "Moderator",
+    "Woran denken Sie, wenn Sie sich an Ihre Kindheit erinnern?"
+   ],
+   [
+    "Miriam Preller",
+    "An den Krieg. An Sirenen, an Hunger, an die Nächte ohne Licht."
+   ],
+   [
+    "Moderator",
+    "Sie sind bei Pflegeeltern aufgewachsen. War das Verhältnis gut?"
+   ],
+   [
+    "Miriam Preller",
+    "Nein, es war schwierig. Man sprach kaum mit mir, und oft wurde geschimpft."
+   ],
+   [
+    "Moderator",
+    "Findet man davon etwas in Ihren Büchern?"
+   ],
+   [
+    "Miriam Preller",
+    "Ja, häufig. Viele meiner Figuren erleben Dinge, die ich selbst erlebt habe."
+   ],
+   [
+    "Moderator",
+    "Welches Buch haben Sie als Erstes gelesen? Einen russischen Roman?"
+   ],
+   [
+    "Miriam Preller",
+    "Den Roman aus Petersburg las ich erst viel später. Am Anfang stand ein altes Märchenbuch, das der Nachbarin gehörte."
+   ],
+   [
+    "Moderator",
+    "Und wo haben Sie gelesen? Im Keller?"
+   ],
+   [
+    "Miriam Preller",
+    "Nur wenn es Alarm gab. Mein Lieblingsplatz war oben auf dem Dachboden, da fand mich keiner."
+   ],
+   [
+    "Moderator",
+    "Haben Sie damals schon Tagebuch geschrieben?"
+   ],
+   [
+    "Miriam Preller",
+    "Heimlich. Meine Pflegemutter wollte das nicht. Sie meinte, das sei Zeitverschwendung."
+   ],
+   [
+    "Moderator",
+    "Zum Glück haben Sie nicht auf sie gehört. Vielen Dank, Frau Preller."
+   ]
+  ]
+ },
+ "s66": {
+  "src": "audio/s66.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "In unserer Reihe über Hochschulen geht es heute um die TU Dresden. Jens studiert dort im vierten Semester. Jens, ist die Uni klein und überschaubar?"
+   ],
+   [
+    "Jens",
+    "Nein, im Gegenteil. Hier studieren rund dreißigtausend Leute. Am Anfang habe ich mich ständig verlaufen."
+   ],
+   [
+    "Moderatorin",
+    "TU klingt nach Technik. Gibt es auch andere Fächer?"
+   ],
+   [
+    "Jens",
+    "Ja, sehr viele. Man kann auch Medizin, Sprachen oder Geschichte studieren."
+   ],
+   [
+    "Moderatorin",
+    "Wer hilft einem am Anfang?"
+   ],
+   [
+    "Jens",
+    "Studierende aus höheren Semestern. Sie zeigen den Neuen alles und beantworten Fragen."
+   ],
+   [
+    "Moderatorin",
+    "Und abends geht es in die Neustadt?"
+   ],
+   [
+    "Jens",
+    "Natürlich! Dort sind die besten Kneipen. Die Straßenbahn fährt sogar nachts dorthin."
+   ],
+   [
+    "Moderatorin",
+    "Was machen Sie nach dem Studium?"
+   ],
+   [
+    "Jens",
+    "Das ist die große Frage. Ich studiere Geschichte, und ob ich damit eine spannende Stelle finde, weiß ich wirklich nicht."
+   ],
+   [
+    "Moderatorin",
+    "Kann man in Ihrem Fach zwischen Bachelor und Diplom wählen?"
+   ],
+   [
+    "Jens",
+    "Das ging früher. Wer heute anfängt, macht bei uns den Bachelor."
+   ],
+   [
+    "Moderatorin",
+    "Ist das Leben in Dresden teuer?"
+   ],
+   [
+    "Jens",
+    "Es geht. Mit dem Semesterticket fahren wir mit allen Bussen und Bahnen in der Stadt, ohne extra zu bezahlen."
+   ],
+   [
+    "Moderatorin",
+    "Und wenn jemand in Mathe alles vergessen hat?"
+   ],
+   [
+    "Jens",
+    "Kein Problem. Vor dem ersten Semester gibt es Kurse, in denen man Grundlagen wiederholen kann."
+   ],
+   [
+    "Moderatorin",
+    "Arbeitet man viel allein?"
+   ],
+   [
+    "Jens",
+    "Weniger, als ich dachte. Referate und Projekte machen wir fast immer in Gruppen."
+   ],
+   [
+    "Moderatorin",
+    "Und der Ausgleich? Gibt es Sportkurse?"
+   ],
+   [
+    "Jens",
+    "Mehr als hundert! Auch ganz ungewöhnliche Sachen wie Unterwasserrugby oder Bogenschießen."
+   ],
+   [
+    "Moderatorin",
+    "Klingt gut. Danke, Jens."
+   ]
+  ]
+ },
+ "s67": {
+  "src": "audio/s67.mp3",
+  "script": [
+   [
+    "Reporter",
+    "Guten Morgen, hier ist wieder Ihr Frühstücksreporter! Heute bin ich bei Ole, dem Koch der Rockstars. Ole, ehrlich gesagt, ich hatte mich auf ein exklusives Frühstück gefreut. Und jetzt sehe ich nur Kaffee und ein Butterbrot!"
+   ],
+   [
+    "Ole",
+    "Tja, so früh am Morgen gibt es bei mir nie mehr."
+   ],
+   [
+    "Reporter",
+    "Seit wann sind Sie Ihr eigener Chef?"
+   ],
+   [
+    "Ole",
+    "Seit siebzehn Jahren. Vorher habe ich ganz normal Koch gelernt, in einem Hotel."
+   ],
+   [
+    "Reporter",
+    "Und was essen Sie selbst am liebsten?"
+   ],
+   [
+    "Ole",
+    "Gemüse in allen Formen. Fleisch koche ich für andere, ich selbst mag es lieber ohne."
+   ],
+   [
+    "Reporter",
+    "Bei einem Rockkoch habe ich grüne Haare und Lederjacke erwartet. Aber Sie tragen Hemd und Brille!"
+   ],
+   [
+    "Ole",
+    "Ich sehe eher aus wie ein Lehrer, das höre ich oft."
+   ],
+   [
+    "Reporter",
+    "Für wen kochen Sie genau?"
+   ],
+   [
+    "Ole",
+    "Für Bands und ihre Techniker, wenn sie auf Tournee sind. Manchmal sind das achtzig Leute am Tag."
+   ],
+   [
+    "Reporter",
+    "Zuletzt für „Die Prinzen“, habe ich gelesen."
+   ],
+   [
+    "Ole",
+    "Das ist lange her. Gerade komme ich von einer Tour mit einer schwedischen Metalband zurück."
+   ],
+   [
+    "Reporter",
+    "Kochen Sie dann in den Küchen der Konzerthallen?"
+   ],
+   [
+    "Ole",
+    "Nein, wir haben alles dabei: Herde, Kühlschränke, Töpfe, sogar die Spüle. Das ganze Equipment reist im Lkw mit. Catering on the road eben."
+   ],
+   [
+    "Reporter",
+    "Equipment? On the road? Können Sie das für unsere Hörer übersetzen?"
+   ],
+   [
+    "Ole",
+    "Ihr seid mir ja ein lustiger Sender! Den ganzen Tag englische Songs spielen und dann bei zwei englischen Wörtern nachfragen."
+   ],
+   [
+    "Reporter",
+    "Eins zu null für Sie! Müssen die Musiker essen, was Sie kochen?"
+   ],
+   [
+    "Ole",
+    "Nein, es gibt immer drei Gerichte zur Auswahl. Und wer einen besonderen Wunsch hat, sagt mir das am Vortag."
+   ],
+   [
+    "Reporter",
+    "Vielen Dank, Ole. Dann beiße ich jetzt in mein Butterbrot."
+   ]
+  ]
+ },
+ "s68": {
+  "src": "audio/s68.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Ich sitze heute bei Herrn Scherer im Wohnzimmer. Er ist Busfahrer. Herr Scherer, im Regal stehen viele Noten. Singen Sie?"
+   ],
+   [
+    "Herr Scherer",
+    "Ja, im Kirchenchor. Wir proben jeden Donnerstag, einmal in der Woche muss reichen."
+   ],
+   [
+    "Moderatorin",
+    "Geht das denn bei Ihren Arbeitszeiten?"
+   ],
+   [
+    "Herr Scherer",
+    "Es ist nicht einfach. Mal fange ich um vier Uhr früh an, mal erst am Nachmittag."
+   ],
+   [
+    "Moderatorin",
+    "Viele Leute schimpfen, weil die Busse zu spät kommen."
+   ],
+   [
+    "Herr Scherer",
+    "Oft sind die Fahrgäste selbst schuld. Sie halten die Türen auf oder drängeln, dann verlieren wir jedes Mal Zeit."
+   ],
+   [
+    "Moderatorin",
+    "Verkaufen Sie auch noch Fahrkarten?"
+   ],
+   [
+    "Herr Scherer",
+    "Ja, das gehört weiterhin dazu, obwohl es inzwischen viele Automaten gibt."
+   ],
+   [
+    "Moderatorin",
+    "Haben Sie immer mehr Probleme mit Betrunkenen?"
+   ],
+   [
+    "Herr Scherer",
+    "Das liest man oft. Bei uns ist es aber eher weniger geworden."
+   ],
+   [
+    "Moderatorin",
+    "Was tut Ihr Betrieb für die Gesundheit der Fahrer?"
+   ],
+   [
+    "Herr Scherer",
+    "Eine Menge. Wir haben einen Fitnessraum, und für das städtische Schwimmbad bekommen wir billigere Karten."
+   ],
+   [
+    "Moderatorin",
+    "Im Sommer ist es im Bus bestimmt sehr heiß."
+   ],
+   [
+    "Herr Scherer",
+    "Früher war das schlimm. In den neuen Bussen funktioniert die Klimaanlage wunderbar, auch bei fünfunddreißig Grad."
+   ],
+   [
+    "Moderatorin",
+    "Sie sind eigentlich gelernter Automechaniker. Haben Sie das bei der Bundeswehr gelernt?"
+   ],
+   [
+    "Herr Scherer",
+    "Nein, in einer kleinen Werkstatt in meinem Dorf. Bei der Bundeswehr habe ich nur den Lkw-Führerschein gemacht."
+   ],
+   [
+    "Moderatorin",
+    "Und danach wurden Sie gleich Busfahrer?"
+   ],
+   [
+    "Herr Scherer",
+    "Nein, erst war ich bei der Post. Fünfzehn Jahre lang habe ich dort nachts Pakete sortiert. Irgendwann wollte ich wieder Tageslicht sehen."
+   ],
+   [
+    "Moderatorin",
+    "Das kann ich verstehen. Vielen Dank, Herr Scherer."
+   ]
+  ]
+ },
+ "s69": {
+  "src": "audio/s69.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Wellness im Hotel wird immer beliebter. Mein Gast ist der Reiseexperte Herr Lorenz. Machen die Deutschen heute eigentlich lange Urlaub?"
+   ],
+   [
+    "Herr Lorenz",
+    "Nein, der Trend geht zu kurzen Reisen. Drei bis fünf Tage, dafür mehrmals im Jahr."
+   ],
+   [
+    "Moderatorin",
+    "Und genau dafür sind Wellness-Hotels ideal. Wo findet man sie?"
+   ],
+   [
+    "Herr Lorenz",
+    "Die meisten liegen auf dem Land, in den Bergen oder am Meer. In der Großstadt gibt es nur wenige."
+   ],
+   [
+    "Moderatorin",
+    "Muss man dafür viel Geld haben?"
+   ],
+   [
+    "Herr Lorenz",
+    "Günstig ist es nicht. Solche Angebote gibt es vor allem in Häusern mit vier oder fünf Sternen."
+   ],
+   [
+    "Moderatorin",
+    "Oft werden Pakete angeboten. Was ist da drin?"
+   ],
+   [
+    "Herr Lorenz",
+    "Normalerweise zwei bis drei Übernachtungen, Massagen und Halbpension. Das Mittagessen zahlt man extra."
+   ],
+   [
+    "Moderatorin",
+    "Und das Schwimmbad?"
+   ],
+   [
+    "Herr Lorenz",
+    "Das gehört praktisch immer dazu, genau wie die Sauna."
+   ],
+   [
+    "Moderatorin",
+    "Liegen die Gäste nur faul herum, oder nutzen sie auch die Sportangebote?"
+   ],
+   [
+    "Herr Lorenz",
+    "Viele machen begeistert mit. Yoga, Wandern und Wassergymnastik sind meistens ausgebucht."
+   ],
+   [
+    "Moderatorin",
+    "Bieten die Hotels auch Kultur an, etwa Stadtführungen oder Opernbesuche?"
+   ],
+   [
+    "Herr Lorenz",
+    "Das ist die Ausnahme. Die Leute wollen ihre Ruhe haben."
+   ],
+   [
+    "Moderatorin",
+    "Kommen vor allem Ehepaare?"
+   ],
+   [
+    "Herr Lorenz",
+    "Auch, aber viele Frauen reisen lieber mit der besten Freundin oder ganz allein."
+   ],
+   [
+    "Moderatorin",
+    "Und die Männer?"
+   ],
+   [
+    "Herr Lorenz",
+    "Die werden immer wichtiger. Es gibt extra Programme für sie, zum Beispiel Rückenmassagen für Manager oder Bier-Bäder."
+   ],
+   [
+    "Moderatorin",
+    "Bezahlt die Krankenkasse etwas dazu?"
+   ],
+   [
+    "Herr Lorenz",
+    "Manche Kassen geben einen kleinen Zuschuss für Gesundheitskurse. Das Hotel selbst muss man aber bezahlen."
+   ],
+   [
+    "Moderatorin",
+    "Herr Lorenz, vielen Dank für die Informationen."
+   ]
+  ]
+ },
+ "s70": {
+  "src": "audio/s70.mp3",
+  "script": [
+   [
+    "Reporterin",
+    "Es ist halb sieben auf dem Markt in Landau. Neben mir steht Franz Schumacher an seinem Gemüsestand. Herr Schumacher, viel los ist noch nicht."
+   ],
+   [
+    "Franz Schumacher",
+    "Um diese Zeit sehen Sie nur ein paar Frühaufsteher. Ab neun wird es voll."
+   ],
+   [
+    "Reporterin",
+    "Bauen Sie alles selbst an, was hier liegt?"
+   ],
+   [
+    "Franz Schumacher",
+    "Nicht alles. Tomaten und Salat sind von mir. Käse, Eier und Äpfel bekomme ich von anderen Bauern aus der Gegend."
+   ],
+   [
+    "Reporterin",
+    "Kennen Sie Ihre Kunden?"
+   ],
+   [
+    "Franz Schumacher",
+    "Fast alle. Neun von zehn kommen jede Woche, manche seit Jahren."
+   ],
+   [
+    "Reporterin",
+    "Worauf sind Sie besonders stolz? Auf die berühmten Pfälzer Kartoffeln?"
+   ],
+   [
+    "Franz Schumacher",
+    "Die sind gut, aber die hat hier jeder. Mein ganzer Stolz ist der Spargel."
+   ],
+   [
+    "Reporterin",
+    "Was halten Sie vom „Fachhändlerverein vom Rathausplatz“?"
+   ],
+   [
+    "Franz Schumacher",
+    "Ach, hören Sie auf! Die reden viel und tun nichts. Für uns Marktleute haben die noch nie etwas erreicht."
+   ],
+   [
+    "Reporterin",
+    "Kommen Sie so früh, um einen guten Platz zu bekommen?"
+   ],
+   [
+    "Franz Schumacher",
+    "Nein, die Plätze sind fest verteilt. Aber der Aufbau dauert fast zwei Stunden."
+   ],
+   [
+    "Reporterin",
+    "Wie lange haben Sie Ihren Stand schon?"
+   ],
+   [
+    "Franz Schumacher",
+    "Im Frühjahr waren es dreiundzwanzig Jahre."
+   ],
+   [
+    "Reporterin",
+    "Sie tragen eine rote Mütze. Ist Ihnen kalt?"
+   ],
+   [
+    "Franz Schumacher",
+    "Im Juni? Nein, die ist mein Markenzeichen. Daran erkennen mich die Leute schon von Weitem."
+   ],
+   [
+    "Reporterin",
+    "Und welche Pläne haben Sie?"
+   ],
+   [
+    "Franz Schumacher",
+    "Die Stadt will eine Markthalle bauen. Dort möchte ich einen zweiten Stand eröffnen, dann sind wir vom Wetter unabhängig."
+   ],
+   [
+    "Reporterin",
+    "Viel Erfolg dabei, Herr Schumacher."
+   ]
+  ]
+ },
+ "s71": {
+  "src": "audio/s71.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Das Kosmos Kino in Hanau wird hundert Jahre alt. Die Chefin, Frau Pesina, ist heute bei uns in Frankfurt. Hatten Sie eine gute Fahrt?"
+   ],
+   [
+    "Frau Pesina",
+    "Ja, danke. Von Hanau sind es mit dem Zug nur zwanzig Minuten."
+   ],
+   [
+    "Moderator",
+    "Wer hatte damals die Idee mit dem Kino?"
+   ],
+   [
+    "Frau Pesina",
+    "Mein Großonkel. Geplant war das aber nicht. Er hatte ein Gasthaus, und ein Gast konnte seine Rechnung nicht bezahlen. Statt Geld gab er ihm einen Filmprojektor."
+   ],
+   [
+    "Moderator",
+    "Und dann baute Ihr Großonkel einen Kinosaal?"
+   ],
+   [
+    "Frau Pesina",
+    "Nein, zuerst zeigte er die Filme einfach im Gastraum. Der richtige Saal kam erst zehn Jahre später."
+   ],
+   [
+    "Moderator",
+    "Und nach ihm haben Sie das Kino übernommen?"
+   ],
+   [
+    "Frau Pesina",
+    "Dazwischen war noch mein Vater, über dreißig Jahre lang. Ich habe damals bei einer Bank gearbeitet."
+   ],
+   [
+    "Moderator",
+    "Eine sichere Stelle! Denken Sie manchmal, Sie hätten dort bleiben sollen?"
+   ],
+   [
+    "Frau Pesina",
+    "Keine Sekunde. Das Kino ist mein Leben."
+   ],
+   [
+    "Moderator",
+    "Ist es immer noch ein Familienbetrieb?"
+   ],
+   [
+    "Frau Pesina",
+    "Ja, meine Schwägerin und meine zwei Schwestern sind dabei. Außerdem haben wir noch vier Angestellte."
+   ],
+   [
+    "Moderator",
+    "Läuft im Alltag alles glatt?"
+   ],
+   [
+    "Frau Pesina",
+    "Schön wäre es! Mal ist die Kasse kaputt, mal wird jemand krank, mal kommt der Film nicht an. Langweilig ist es nie."
+   ],
+   [
+    "Moderator",
+    "Entscheiden Sie allein, welche Filme laufen?"
+   ],
+   [
+    "Frau Pesina",
+    "Nein, wir setzen uns jeden Montag zusammen und stimmen ab. Da wird auch mal gestritten."
+   ],
+   [
+    "Moderator",
+    "Gibt es besondere Veranstaltungen?"
+   ],
+   [
+    "Frau Pesina",
+    "Ja, ab und zu machen wir einen Abend nur für Frauen, mit Sekt und einem passenden Film. Der ist immer schnell ausverkauft."
+   ],
+   [
+    "Moderator",
+    "Dann alles Gute zum Geburtstag, Frau Pesina!"
+   ]
+  ]
+ },
+ "s72": {
+  "src": "audio/s72.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Schnee mitten im Sommer! Ich bin jetzt mit Herrn Werner verbunden, der oben auf der Zugspitze arbeitet. Herr Werner, wie sieht es bei Ihnen aus?"
+   ],
+   [
+    "Herr Werner",
+    "Ganz weiß! Hier auf dem Gipfel liegt ungefähr ein Meter Schnee."
+   ],
+   [
+    "Moderatorin",
+    "Dann kann man ja Ski fahren!"
+   ],
+   [
+    "Herr Werner",
+    "Leider nicht. Die Lifte sind im Sommer geschlossen, und der Schnee ist viel zu nass."
+   ],
+   [
+    "Moderatorin",
+    "Hat es unten in Garmisch-Partenkirchen auch geschneit?"
+   ],
+   [
+    "Herr Werner",
+    "Nein, dort hat es nur geregnet."
+   ],
+   [
+    "Moderatorin",
+    "Kann man den Gipfel von unten überhaupt sehen? Oder ist alles voller Nebel?"
+   ],
+   [
+    "Herr Werner",
+    "Der Nebel hat sich heute Morgen aufgelöst. Man hat eine herrliche Sicht."
+   ],
+   [
+    "Moderatorin",
+    "Bleibt es so kalt?"
+   ],
+   [
+    "Herr Werner",
+    "Nein, es wird besser. Für die nächste Woche sind Sonne und angenehme Temperaturen angesagt. Ich freue mich schon darauf."
+   ],
+   [
+    "Moderatorin",
+    "Am Sonntag ist bei Ihnen etwas Besonderes geplant, nicht wahr?"
+   ],
+   [
+    "Herr Werner",
+    "Ja, an der Bergstation findet um elf Uhr ein Gottesdienst statt. Danach spielt eine Blaskapelle."
+   ],
+   [
+    "Moderatorin",
+    "Was machen die Urlauber in Garmisch, wenn das Wetter schlecht ist?"
+   ],
+   [
+    "Herr Werner",
+    "Da gibt es genug. Schwimmbad, Museen, Eishalle, Theater, langweilig wird es niemandem."
+   ],
+   [
+    "Moderatorin",
+    "Ist Schnee um diese Jahreszeit nicht völlig ungewöhnlich?"
+   ],
+   [
+    "Herr Werner",
+    "Eigentlich nicht. Auch in früheren Jahren hatten wir im Juni und sogar im August schon Schnee."
+   ],
+   [
+    "Moderatorin",
+    "Möchten Sie nicht manchmal lieber unten im Tal arbeiten?"
+   ],
+   [
+    "Herr Werner",
+    "Auf keinen Fall. Einen Arbeitsplatz mit so einer Aussicht finde ich nirgends sonst."
+   ],
+   [
+    "Moderatorin",
+    "Dann genießen Sie ihn. Vielen Dank, Herr Werner!"
+   ]
+  ]
+ },
+ "s73": {
+  "src": "audio/s73.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Hallo und willkommen! Unser Thema heute: Urlaub mit dem Wohnmobil. Und es gibt etwas zu gewinnen. Der erste Preis ist eine Reise durch Spanien, vier Wochen lang, mit einem Camper 500F. Außerdem verlosen wir Straßenkarten und Campingkocher. Bei mir ist Thomas Schilp. Sie arbeiten für einen Händler?"
+   ],
+   [
+    "Thomas Schilp",
+    "Nein, ich komme vom Deutschen Campingverband und verkaufe nichts."
+   ],
+   [
+    "Moderatorin",
+    "Braucht unser Gewinner für den Camper 500F einen besonderen Führerschein?"
+   ],
+   [
+    "Thomas Schilp",
+    "Nein, der normale Autoführerschein genügt."
+   ],
+   [
+    "Moderatorin",
+    "Wenn ich ein Wohnmobil mieten möchte, mache ich das besser erst im Urlaubsland?"
+   ],
+   [
+    "Thomas Schilp",
+    "Davon rate ich ab. Für Reisen in Europa mietet man es am besten schon zu Hause. Dann kennt man die Bedingungen und spart Zeit."
+   ],
+   [
+    "Moderatorin",
+    "Warum sind Wohnmobile so beliebt?"
+   ],
+   [
+    "Thomas Schilp",
+    "Wegen der Freiheit. Man fährt los, wann man will, und bleibt, wo es schön ist. Niemand schreibt einem etwas vor."
+   ],
+   [
+    "Moderatorin",
+    "Aber auf Luxus muss man verzichten, oder?"
+   ],
+   [
+    "Thomas Schilp",
+    "Das war einmal. Heute haben viele Fahrzeuge Dusche, Klimaanlage, Fernseher und bequeme Betten."
+   ],
+   [
+    "Moderatorin",
+    "Und wenn ich erst einmal ausprobieren möchte, ob mir das gefällt?"
+   ],
+   [
+    "Thomas Schilp",
+    "Dann kaufen Sie ein gebrauchtes Modell. Das können Sie später ohne großen Verlust wieder verkaufen."
+   ],
+   [
+    "Moderatorin",
+    "Was geben die Deutschen für ein neues Wohnmobil aus? Zweihunderttausend Euro?"
+   ],
+   [
+    "Thomas Schilp",
+    "So viel kosten nur die ganz großen. Im Durchschnitt sind es etwa siebzigtausend."
+   ],
+   [
+    "Moderatorin",
+    "Und das Mieten? Im Sommer ist das sicher teurer."
+   ],
+   [
+    "Thomas Schilp",
+    "Bei den meisten Anbietern, mit denen wir arbeiten, gilt das ganze Jahr derselbe Preis. Es kommt nur auf die Größe an."
+   ],
+   [
+    "Moderatorin",
+    "Danke, Herr Schilp. Und jetzt zu unserer Gewinnfrage!"
+   ]
+  ]
+ },
+ "s82": {
+  "src": "audio/s73.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Hallo und willkommen! Unser Thema heute: Urlaub mit dem Wohnmobil. Und es gibt etwas zu gewinnen. Der erste Preis ist eine Reise durch Spanien, vier Wochen lang, mit einem Camper 500F. Außerdem verlosen wir Straßenkarten und Campingkocher. Bei mir ist Thomas Schilp. Sie arbeiten für einen Händler?"
+   ],
+   [
+    "Thomas Schilp",
+    "Nein, ich komme vom Deutschen Campingverband und verkaufe nichts."
+   ],
+   [
+    "Moderatorin",
+    "Braucht unser Gewinner für den Camper 500F einen besonderen Führerschein?"
+   ],
+   [
+    "Thomas Schilp",
+    "Nein, der normale Autoführerschein genügt."
+   ],
+   [
+    "Moderatorin",
+    "Wenn ich ein Wohnmobil mieten möchte, mache ich das besser erst im Urlaubsland?"
+   ],
+   [
+    "Thomas Schilp",
+    "Davon rate ich ab. Für Reisen in Europa mietet man es am besten schon zu Hause. Dann kennt man die Bedingungen und spart Zeit."
+   ],
+   [
+    "Moderatorin",
+    "Warum sind Wohnmobile so beliebt?"
+   ],
+   [
+    "Thomas Schilp",
+    "Wegen der Freiheit. Man fährt los, wann man will, und bleibt, wo es schön ist. Niemand schreibt einem etwas vor."
+   ],
+   [
+    "Moderatorin",
+    "Aber auf Luxus muss man verzichten, oder?"
+   ],
+   [
+    "Thomas Schilp",
+    "Das war einmal. Heute haben viele Fahrzeuge Dusche, Klimaanlage, Fernseher und bequeme Betten."
+   ],
+   [
+    "Moderatorin",
+    "Und wenn ich erst einmal ausprobieren möchte, ob mir das gefällt?"
+   ],
+   [
+    "Thomas Schilp",
+    "Dann kaufen Sie ein gebrauchtes Modell. Das können Sie später ohne großen Verlust wieder verkaufen."
+   ],
+   [
+    "Moderatorin",
+    "Was geben die Deutschen für ein neues Wohnmobil aus? Zweihunderttausend Euro?"
+   ],
+   [
+    "Thomas Schilp",
+    "So viel kosten nur die ganz großen. Im Durchschnitt sind es etwa siebzigtausend."
+   ],
+   [
+    "Moderatorin",
+    "Und das Mieten? Im Sommer ist das sicher teurer."
+   ],
+   [
+    "Thomas Schilp",
+    "Bei den meisten Anbietern, mit denen wir arbeiten, gilt das ganze Jahr derselbe Preis. Es kommt nur auf die Größe an."
+   ],
+   [
+    "Moderatorin",
+    "Danke, Herr Schilp. Und jetzt zu unserer Gewinnfrage!"
+   ]
+  ]
+ },
+ "s74": {
+  "src": "audio/s74.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Frau Edler hilft seit vielen Jahren Kindern, die auf der Straße leben. Was haben Sie früher beruflich gemacht?"
+   ],
+   [
+    "Frau Edler",
+    "Ich war bei den Leipziger Verkehrsbetrieben und habe Straßenbahnen gefahren."
+   ],
+   [
+    "Moderator",
+    "Wann haben Sie zum ersten Mal Straßenkinder gesehen?"
+   ],
+   [
+    "Frau Edler",
+    "Das war bei einem Besuch in Frankfurt. Da saßen Zwölfjährige nachts am Bahnhof. Dieses Bild ging mir nicht mehr aus dem Kopf."
+   ],
+   [
+    "Moderator",
+    "Und dann haben Sie sofort den Kindern geholfen?"
+   ],
+   [
+    "Frau Edler",
+    "Nein, zuerst habe ich mich in Leipzig um erwachsene Obdachlose gekümmert. Die Kinder kamen später dazu."
+   ],
+   [
+    "Moderator",
+    "Haben Sie ihnen Geld gegeben?"
+   ],
+   [
+    "Frau Edler",
+    "Nie! Ich brachte warmes Essen und Kleidung. Sie hätten sich von dem Geld doch bloß Zigaretten gekauft."
+   ],
+   [
+    "Moderator",
+    "Wie haben Sie ihr Vertrauen gewonnen?"
+   ],
+   [
+    "Frau Edler",
+    "Mit viel Zeit. Ich habe sogar mit ihnen in verlassenen Häusern geschlafen, im Winter, auf alten Matratzen."
+   ],
+   [
+    "Moderator",
+    "Was sagten Ihre Kolleginnen dazu?"
+   ],
+   [
+    "Frau Edler",
+    "Am Anfang schüttelten sie nur den Kopf. Sie konnten nicht verstehen, warum ich das mache. Heute ist das anders."
+   ],
+   [
+    "Moderator",
+    "Jedes Jahr organisieren Sie eine Weihnachtsfeier. Kommen noch viele Kinder?"
+   ],
+   [
+    "Frau Edler",
+    "Leider immer mehr. Neunzehnhundertneunzig waren es zwanzig, im letzten Jahr über hundert."
+   ],
+   [
+    "Moderator",
+    "Woher bekommen Sie das Geld?"
+   ],
+   [
+    "Frau Edler",
+    "Von Spenden. Ich gehe bis heute mit meiner Büchse zu den früheren Kollegen in den Betriebshof."
+   ],
+   [
+    "Moderator",
+    "Ist Ihnen das nicht manchmal unangenehm?"
+   ],
+   [
+    "Frau Edler",
+    "Überhaupt nicht. Ich sammle ja nicht für mich. Warum sollte ich mich dafür schämen?"
+   ],
+   [
+    "Moderator",
+    "Frau Edler, ich danke Ihnen sehr."
+   ]
+  ]
+ },
+ "s75": {
+  "src": "audio/s75.mp3",
+  "script": [
+   [
+    "Moderatorin",
+    "Mein Gast ist Herr Blaschitz von der Jugendhilfe in Wien. Herr Blaschitz, wie viele Kinder in Österreich wachsen nicht bei ihren leiblichen Eltern auf?"
+   ],
+   [
+    "Herr Blaschitz",
+    "Es sind fast elftausendfünfhundert."
+   ],
+   [
+    "Moderatorin",
+    "Das ist viel. Gibt es heute mehr Gewalt in den Familien?"
+   ],
+   [
+    "Herr Blaschitz",
+    "Das kann man so nicht sagen. Früher erfuhr oft niemand davon, die Nachbarn schwiegen. Heute rufen sie uns an."
+   ],
+   [
+    "Moderatorin",
+    "Nehmen Sie die Kinder dann sofort aus der Familie?"
+   ],
+   [
+    "Herr Blaschitz",
+    "Nein, das ist der letzte Schritt. Zuerst versuchen wir, die Eltern zu unterstützen."
+   ],
+   [
+    "Moderatorin",
+    "Wie sieht diese Hilfe aus?"
+   ],
+   [
+    "Herr Blaschitz",
+    "Ganz praktisch. Manchmal hilft schon eine neue Waschmaschine, damit wieder Ruhe einkehrt. Oder wir organisieren für die Älteren einen Platz in der Nachmittagsbetreuung. Dafür zahlen die Eltern einen kleinen Beitrag."
+   ],
+   [
+    "Moderatorin",
+    "Machen andere Länder das besser?"
+   ],
+   [
+    "Herr Blaschitz",
+    "Ja, die skandinavischen. Dort werden Familien schon ab der Geburt begleitet. Davon sind wir weit entfernt."
+   ],
+   [
+    "Moderatorin",
+    "Warum sind viele Eltern heute so unsicher?"
+   ],
+   [
+    "Herr Blaschitz",
+    "Früher lebten mehrere Generationen zusammen. Man sah jeden Tag, wie Tanten und Großmütter mit Kindern umgingen, und lernte so das Erziehen. Das fehlt heute."
+   ],
+   [
+    "Moderatorin",
+    "Dürfen Kinder, die woanders leben, ihre Eltern noch sehen?"
+   ],
+   [
+    "Herr Blaschitz",
+    "Ja, wenn es irgendwie möglich ist. Dieser Kontakt ist sehr wichtig für sie."
+   ],
+   [
+    "Moderatorin",
+    "Und was passiert mit Jugendlichen?"
+   ],
+   [
+    "Herr Blaschitz",
+    "Für sie gibt es eigene Wohngemeinschaften. Dort werden sie von Fachleuten betreut und lernen, selbstständig zu werden."
+   ],
+   [
+    "Moderatorin",
+    "Was können unsere Hörer tun?"
+   ],
+   [
+    "Herr Blaschitz",
+    "Helfen Sie uns! Wir suchen dringend Pflegefamilien und freuen uns auch über Spenden."
+   ],
+   [
+    "Moderatorin",
+    "Vielen Dank, Herr Blaschitz."
+   ]
+  ]
+ },
+ "s76": {
+  "src": "audio/s76.mp3",
+  "script": [
+   [
+    "Moderator",
+    "Am vierundzwanzigsten April ist Fashion Revolution Day. Frau Berger organisiert dazu eine Veranstaltung. Was hat es mit dem Datum auf sich?"
+   ],
+   [
+    "Frau Berger",
+    "An diesem Tag stürzte in Bangladesch ein Fabrikgebäude ein, in dem Kleidung genäht wurde. Mehr als tausend Menschen starben, und über zweitausend wurden verletzt, viele davon schwer. Daran wollen wir erinnern."
+   ],
+   [
+    "Moderator",
+    "Trägt man deshalb an diesem Tag Schwarz?"
+   ],
+   [
+    "Frau Berger",
+    "Nein, wir tragen unsere Kleidung falsch herum. So sieht man das Etikett und fragt sich: Wer hat das eigentlich genäht?"
+   ],
+   [
+    "Moderator",
+    "Was verdient eine Näherin dort?"
+   ],
+   [
+    "Frau Berger",
+    "Etwa zwanzig Cent in der Stunde. Davon kann niemand leben."
+   ],
+   [
+    "Moderator",
+    "Wer setzt sich dagegen ein?"
+   ],
+   [
+    "Frau Berger",
+    "Zum Beispiel die Kampagne für Saubere Kleidung, auf Englisch Clean Clothes Campaign. Sie verlangt seit vielen Jahren einen Lohn, der zum Leben reicht."
+   ],
+   [
+    "Moderator",
+    "Faire Mode ist aber ziemlich teuer."
+   ],
+   [
+    "Frau Berger",
+    "Das liegt auch daran, dass nur kleine Mengen hergestellt werden. Je kleiner die Serie, desto höher der Preis pro Stück."
+   ],
+   [
+    "Moderator",
+    "Was erwartet uns bei Ihrer Veranstaltung?"
+   ],
+   [
+    "Frau Berger",
+    "Es gibt einen Kleidertausch und Informationsstände. Am Abend zeigen wir dann den Film „Traceable“."
+   ],
+   [
+    "Moderator",
+    "Und danach gehen alle nach Hause?"
+   ],
+   [
+    "Frau Berger",
+    "Hoffentlich nicht! Nach dem Film diskutieren wir mit einer Modedesignerin, und zum Schluss gibt es Musik."
+   ],
+   [
+    "Moderator",
+    "Wo findet man weitere Informationen? Gibt es eine Seite zum Film?"
+   ],
+   [
+    "Frau Berger",
+    "Schauen Sie besser auf die Seite unserer Gruppe, dort steht das ganze Programm. Auf der Filmseite findet man dazu nichts."
+   ],
+   [
+    "Moderator",
+    "Vielen Dank, Frau Berger."
+   ]
+  ]
  }
 }
