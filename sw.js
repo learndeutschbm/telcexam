@@ -1,5 +1,5 @@
 /* newest version from the network first; saved copy only when offline. Recordings are not stored. */
-const C='b2-v2', CORE=['./','hoertexte.json','sprechen.json','manifest.webmanifest','icons/icon-192.png'];
+const C='b2-v3', CORE=['./','hoertexte.json','sprechen.json','manifest.webmanifest','icons/icon-192.png?v=2'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(CORE)));});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('b2-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
